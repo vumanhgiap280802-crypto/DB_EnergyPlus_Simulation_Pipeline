@@ -1,0 +1,171 @@
+timestamp,hook,case_id,object_level,table_name,probe_scope,method_name,method_exists,probe_status,mutation_allowed,message
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,LoadFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,ImportFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,SaveToFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,SetCell,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,SetValue,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,AddRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,InsertRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,Copy,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,Clone,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,Duplicate,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,Commit,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,Apply,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,AddTable,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,AddTableFromFile,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,CopyTable,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,CopyTableToComponents,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,,owner,CopyTableToTemplates,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,owner_table,GetTable,yes,TABLE_READ_OK,no,Table read succeeded.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,LoadFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,ImportFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,SaveToFile,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,SetCell,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,SetValue,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,AddRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,InsertRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,Copy,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,Clone,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,Duplicate,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,Commit,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,Apply,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,AddRecord,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,RemoveRecordByIndex,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,RemoveRecordByHandle,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,AddField,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,table,GetUniqueId,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,record,LoadFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,record,ImportFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,record,SaveToFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,record,SetCell,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,record,SetValue,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,record,AddRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,record,InsertRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,record,Copy,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,record,Clone,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,record,Duplicate,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,record,Commit,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,record,Apply,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,record,GetKeyFromIndex,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,record,IncrementDataByValueAtIndex,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,LightingTemplates,record_write_test,RecordIndexerSameValue,yes,WRITE_PASS,yes,Same-value write/read-back succeeded for record cell Name.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,owner_table,GetTable,yes,TABLE_READ_OK,no,Table read succeeded.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,LoadFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,ImportFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,SaveToFile,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,SetCell,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,SetValue,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,AddRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,InsertRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,Copy,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,Clone,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,Duplicate,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,Commit,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,Apply,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,AddRecord,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,RemoveRecordByIndex,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,RemoveRecordByHandle,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,AddField,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,table,GetUniqueId,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,record,LoadFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,record,ImportFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,record,SaveToFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,record,SetCell,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,record,SetValue,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,record,AddRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,record,InsertRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,record,Copy,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,record,Clone,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,record,Duplicate,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,record,Commit,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,record,Apply,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,record,GetKeyFromIndex,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,record,IncrementDataByValueAtIndex,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,ActivityTemplates,record_write_test,RecordIndexerSameValue,yes,WRITE_PASS,yes,Same-value write/read-back succeeded for record cell Name.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,owner_table,GetTable,yes,TABLE_READ_OK,no,Table read succeeded.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,LoadFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,ImportFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,SaveToFile,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,SetCell,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,SetValue,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,AddRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,InsertRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,Copy,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,Clone,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,Duplicate,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,Commit,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,Apply,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,AddRecord,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,RemoveRecordByIndex,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,RemoveRecordByHandle,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,AddField,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,table,GetUniqueId,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,record,LoadFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,record,ImportFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,record,SaveToFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,record,SetCell,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,record,SetValue,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,record,AddRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,record,InsertRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,record,Copy,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,record,Clone,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,record,Duplicate,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,record,Commit,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,record,Apply,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,record,GetKeyFromIndex,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,record,IncrementDataByValueAtIndex,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Schedules,record_write_test,RecordIndexerSameValue,yes,WRITE_PASS,yes,Same-value write/read-back succeeded for record cell Name.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,owner_table,GetTable,yes,TABLE_READ_OK,no,Table read succeeded.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,LoadFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,ImportFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,SaveToFile,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,SetCell,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,SetValue,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,AddRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,InsertRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,Copy,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,Clone,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,Duplicate,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,Commit,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,Apply,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,AddRecord,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,RemoveRecordByIndex,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,RemoveRecordByHandle,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,AddField,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,table,GetUniqueId,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,record,LoadFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,record,ImportFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,record,SaveToFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,record,SetCell,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,record,SetValue,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,record,AddRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,record,InsertRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,record,Copy,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,record,Clone,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,record,Duplicate,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,record,Commit,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,record,Apply,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,record,GetKeyFromIndex,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,record,IncrementDataByValueAtIndex,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Site,Profiles,record_write_test,RecordIndexerSameValue,yes,WRITE_PASS,yes,Same-value write/read-back succeeded for record cell Name.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,LoadFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,ImportFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,SaveToFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,SetCell,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,SetValue,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,AddRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,InsertRow,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,Copy,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,Clone,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,Duplicate,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,Commit,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,Apply,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,AddTable,yes,METHOD_FOUND,no,Method is callable.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,AddTableFromFile,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,CopyTable,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,CopyTableToComponents,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,,owner,CopyTableToTemplates,no,METHOD_MISSING,no,Method is not present.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,LightingTemplates,owner_table,GetTable,no,TABLE_READ_FAIL,no,GetTable returned empty.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,ActivityTemplates,owner_table,GetTable,no,TABLE_READ_FAIL,no,GetTable returned empty.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,Schedules,owner_table,GetTable,no,TABLE_READ_FAIL,no,GetTable returned empty.
+2026-05-06T10:05:58,discover_designbuilder_write_methods,SAMPLE_1BR_S0,Building_1,Profiles,owner_table,GetTable,no,TABLE_READ_FAIL,no,GetTable returned empty.

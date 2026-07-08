@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "eplusout_mtr_output_record",
+  "type": "object",
+  "description": "File-level schema for EnergyPlus output `eplusout.mtr`.",
+  "x_workspace_role": "energyplus_output_schema",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "05_models/model_Apartment_C/baseline_results/designbuilder_baseline_eplusout/eplusout.mtr"
+  ],
+  "properties": {},
+  "required": [],
+  "additionalProperties": true
+}

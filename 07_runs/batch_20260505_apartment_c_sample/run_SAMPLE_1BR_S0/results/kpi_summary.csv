@@ -1,0 +1,9 @@
+case_id,run_id,kpi_name,value,unit,source_file,source_type,key_value,variable_or_meter,frequency,aggregation,status,message
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,electricity_facility_kwh,684.39055995,kWh,eplusout.sql,Meter,,Electricity:Facility,RunPeriod,sum,PASS,Calculated from 1 SQL rows.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,lighting_kwh,303.41523995,kWh,eplusout.sql,Meter,,InteriorLights:Electricity,RunPeriod,sum,PASS,Calculated from 1 SQL rows.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,equipment_kwh,380.97532,kWh,eplusout.sql,Meter,,InteriorEquipment:Electricity,RunPeriod,sum,PASS,Calculated from 1 SQL rows.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,eui_kwh_m2,20.88861976,kWh/m2,calculated,KPI,,electricity_facility_kwh / idf_total_floor_area,Annual,divide,PASS,Calculated from electricity_facility_kwh divided by SQL floor area 32.7638 m2.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,max_operative_temp_c,47.63185369,C,eplusout.sql,Variable,*,Zone Operative Temperature,Hourly,max,PASS,Calculated from 35040 SQL rows.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,max_cooling_rate_kw,4.12687792,kW,eplusout.sql,Variable,*,Zone Ideal Loads Supply Air Total Cooling Rate,Hourly,max,PASS,Calculated from 35040 SQL rows.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,fatal_count,0,count,eplusout.err,ErrorLog,,Fatal,n/a,count,PASS,Counted Fatal messages in eplusout.err.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,severe_count,0,count,eplusout.err,ErrorLog,,Severe,n/a,count,PASS,Counted Severe messages in eplusout.err.

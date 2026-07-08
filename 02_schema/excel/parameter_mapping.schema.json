@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "excel_parameter_mapping",
+  "type": "object",
+  "description": "Row schema for sheet `parameter_mapping` in `DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx`. Header row is row 4.",
+  "x_workspace_role": "excel_sheet_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "01_sources/excel/DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx"
+  ],
+  "properties": {
+    "patch_order": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `patch_order` from source data."
+    },
+    "data_sheet": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `data_sheet` from source data."
+    },
+    "data_key": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `data_key` from source data."
+    },
+    "target_object_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `target_object_type` from source data."
+    },
+    "target_object_lookup": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `target_object_lookup` from source data."
+    },
+    "target_field_or_action": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `target_field_or_action` from source data."
+    },
+    "method": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `method` from source data."
+    },
+    "required": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `required` from source data."
+    },
+    "note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "patch_order",
+    "data_sheet",
+    "data_key",
+    "target_object_type",
+    "target_object_lookup",
+    "target_field_or_action",
+    "method",
+    "required",
+    "note"
+  ],
+  "additionalProperties": false,
+  "x_excel_sheet_name": "parameter_mapping",
+  "x_header_row": 4,
+  "x_data_row_count": 9
+}

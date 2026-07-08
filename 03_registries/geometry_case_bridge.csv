@@ -1,0 +1,2 @@
+case_id,geometry_workspace,geometry_project_id,model_id,idf_output_path,geometry_output_root,status,notes
+CH_A_2BR_S0,DB_IDF_Workspace,apartment_a_new,model_CAN_HO_A,"C:\Users\ASUS\Desktop\Design Builder\Xu ly data\DB_IDF_Workspace\5_output\apartment_a_new\idf\Apartment_A_New_generated_from_bundle.idf","C:\Users\ASUS\Desktop\Design Builder\Xu ly data\DB_IDF_Workspace\5_output\apartment_a_new",ready,"Bridge from simulation case_id to CAD-to-IDF geometry project."

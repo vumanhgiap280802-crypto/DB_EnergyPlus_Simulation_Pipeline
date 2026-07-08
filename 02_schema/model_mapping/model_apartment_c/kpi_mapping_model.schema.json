@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "kpi_mapping_model",
+  "type": "object",
+  "description": "Row schema for 05_models/model_Apartment_C/mappings_model/kpi_mapping_model.csv.",
+  "x_workspace_role": "model_mapping_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "05_models/model_Apartment_C/mappings_model/kpi_mapping_model.csv"
+  ],
+  "properties": {
+    "model_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `model_id` from source data."
+    },
+    "dataset_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `dataset_id` from source data."
+    },
+    "kpi_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `kpi_name` from source data."
+    },
+    "source_file": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `source_file` from source data."
+    },
+    "source_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `source_type` from source data."
+    },
+    "key_value": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `key_value` from source data."
+    },
+    "variable_or_meter": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `variable_or_meter` from source data."
+    },
+    "frequency": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `frequency` from source data."
+    },
+    "aggregation": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `aggregation` from source data."
+    },
+    "unit_in": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `unit_in` from source data."
+    },
+    "unit_out": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `unit_out` from source data."
+    },
+    "conversion": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `conversion` from source data."
+    },
+    "source_available": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `source_available` from source data."
+    },
+    "found_in_sqlite_dictionary": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `found_in_sqlite_dictionary` from source data."
+    },
+    "note": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "model_id",
+    "dataset_id",
+    "kpi_name",
+    "source_file",
+    "source_type",
+    "key_value",
+    "variable_or_meter",
+    "frequency",
+    "aggregation",
+    "unit_in",
+    "unit_out",
+    "conversion",
+    "source_available",
+    "found_in_sqlite_dictionary",
+    "note"
+  ],
+  "additionalProperties": false
+}

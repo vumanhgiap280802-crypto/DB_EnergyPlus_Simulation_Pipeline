@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "mapping_build_report",
+  "type": "object",
+  "description": "Row schema for 05_models/model_Apartment_C/mappings_model/mapping_build_report.csv.",
+  "x_workspace_role": "model_mapping_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "05_models/model_Apartment_C/mappings_model/mapping_build_report.csv"
+  ],
+  "properties": {
+    "model_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `model_id` from source data."
+    },
+    "dataset_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `dataset_id` from source data."
+    },
+    "mapping_file": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `mapping_file` from source data."
+    },
+    "row_count": {
+      "type": [
+        "integer"
+      ],
+      "description": "Column `row_count` from source data."
+    },
+    "warning_count": {
+      "type": [
+        "integer"
+      ],
+      "description": "Column `warning_count` from source data."
+    },
+    "status": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `status` from source data."
+    },
+    "built_at": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `built_at` from source data."
+    }
+  },
+  "required": [
+    "model_id",
+    "dataset_id",
+    "mapping_file",
+    "row_count",
+    "warning_count",
+    "status",
+    "built_at"
+  ],
+  "additionalProperties": false
+}

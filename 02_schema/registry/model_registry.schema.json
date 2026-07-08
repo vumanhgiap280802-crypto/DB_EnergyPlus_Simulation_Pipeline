@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "model_registry",
+  "type": "object",
+  "description": "Row schema for 03_registries/model_registry.csv.",
+  "x_workspace_role": "registry_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "03_registries/model_registry.csv"
+  ],
+  "properties": {
+    "model_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `model_id` from source data."
+    },
+    "model_path": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `model_path` from source data."
+    },
+    "base_path": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `base_path` from source data."
+    },
+    "original_idf": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `original_idf` from source data."
+    },
+    "baseline_idf": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `baseline_idf` from source data."
+    },
+    "status": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `status` from source data."
+    },
+    "notes": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `notes` from source data."
+    }
+  },
+  "required": [
+    "model_id",
+    "model_path",
+    "base_path",
+    "original_idf",
+    "baseline_idf",
+    "status",
+    "notes"
+  ],
+  "additionalProperties": false
+}

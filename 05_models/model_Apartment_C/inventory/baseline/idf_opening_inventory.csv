@@ -1,0 +1,11 @@
+opening_name,opening_type,construction_name,parent_surface_name
+BLOCK1:APARTMENTXCXPB_Partition_2_0_0_0_0_0_Win,Window,IDF Perfectly Clear - 1002 wintype4 - 1001,BLOCK1:APARTMENTXCXPB_Partition_2_0_0
+BLOCK1:APARTMENTXCXPNXPK_Partition_4_0_0_0_0_0_Win_10002,Window,IDF Perfectly Clear - 1002 wintype4 - 1001,BLOCK1:APARTMENTXCXPNXPK_Partition_4_0_10000
+BLOCK1:APARTMENTXCXPB_Partition_3_0_0_0_0_0_Door,Door,IDF Project internal door - ctn3,BLOCK1:APARTMENTXCXPB_Partition_3_0_0
+BLOCK1:APARTMENTXCXLOGIA_Partition_5_0_0_0_0_0_Door_10004,Door,IDF Project internal door - ctn3_Rev,BLOCK1:APARTMENTXCXLOGIA_Partition_5_0_10002
+BLOCK1:APARTMENTXCXPB_Partition_5_0_0_0_0_0_Door,Door,Project internal door,BLOCK1:APARTMENTXCXPB_Partition_5_0_0
+BLOCK1:APARTMENTXCXWCX01_Partition_3_0_0_0_0_0_Door_10006,Door,Project internal door_Rev,BLOCK1:APARTMENTXCXWCX01_Partition_3_0_10004
+BLOCK1:APARTMENTXCXPNXPK_Partition_3_0_0_0_0_0_Win,Window,IDF Perfectly Clear - 1002 wintype3 - 1002,BLOCK1:APARTMENTXCXPNXPK_Partition_3_0_0
+BLOCK1:APARTMENTXCXLOGIA_Partition_6_0_0_0_0_0_Win_10008,Window,IDF Perfectly Clear - 1002 wintype3 - 1002,BLOCK1:APARTMENTXCXLOGIA_Partition_6_0_10006
+BLOCK1:APARTMENTXCXPNXPK_Wall_6_0_0_0_0_0_Door,Door,IDF Project external door - ctn4,BLOCK1:APARTMENTXCXPNXPK_Wall_6_0_0
+BLOCK1:APARTMENTXCXLOGIA_Wall_3_0_0_0_0_0_Win,Window,IDF Perfectly Clear - 1002 wintype4 - 1001,BLOCK1:APARTMENTXCXLOGIA_Wall_3_0_0

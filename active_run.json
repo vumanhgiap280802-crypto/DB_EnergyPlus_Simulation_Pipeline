@@ -1,0 +1,12 @@
+{
+  "active_batch_id": "batch_CH_A_S0_single_validation",
+  "active_case_id": "CH_A_2BR_S0",
+  "active_run_id": "run_CH_A_2BR_S0",
+  "mode": "single_case_validation",
+  "fail_fast": true,
+  "workspace_stage": "engine_build",
+  "notes": [
+    "This file tells DesignBuilder hooks and engine scripts which batch/case/run to use.",
+    "Do not store case data here; read case data from registries, data library, model inventory, and mappings."
+  ]
+}

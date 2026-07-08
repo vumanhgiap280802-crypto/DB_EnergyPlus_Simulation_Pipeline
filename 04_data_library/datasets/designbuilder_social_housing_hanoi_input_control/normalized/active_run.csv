@@ -1,0 +1,19 @@
+key,value,note
+workspace_stage,single_case_validation,First clean workbook after correcting source policy.
+project_id,social_housing_hanoi,From Excel project workbook.
+model_id,model_CAN_HO_A,Derived from CAN HO A.idf.
+dataset_id,designbuilder_social_housing_hanoi_input_control,Non-zone data source workbook.
+batch_id,batch_CH_A_S0_single_validation,One case only.
+active_case_id,CH_A_2BR_S0,Single active case.
+apartment_code,CH-A,From Excel UnitMix.
+layout,2BR + 2WC,From Excel UnitMix.
+unit_type,2BR,Derived from layout.
+scenario_id,S0,Baseline only; no 06_Scenarios matrix in this file.
+load_variant,load_CH_A_2BR_S0_excel,Excel Apartment_2BR load assumptions adapted to IDF zones.
+schedule_id,res_schedule_excel,Residential schedule from Excel 05_Schedules.
+weather_id,VNM_HANOI_IWEC,Found in IDF weather file comment.
+zone_source_policy,IDF_ZONE_ONLY,Only Zone/object inventory extracted from IDF.
+other_input_source_policy,EXCEL_INPUT_CONTROL,"Envelope, loads, HVAC, schedules from Excel workbook."
+fail_fast,1,Stop if required zone/object/output is missing.
+write_manifest,1,Each run writes generated/manifest.json.
+write_validation_report,1,Each run writes generated/validation_report.csv.

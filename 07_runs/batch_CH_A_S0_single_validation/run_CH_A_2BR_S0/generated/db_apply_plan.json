@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-05-12T16:45:53",
+  "plan_status": "WARN",
+  "active_run": {
+    "active_batch_id": "batch_CH_A_S0_single_validation",
+    "active_case_id": "CH_A_2BR_S0",
+    "active_run_id": "run_CH_A_2BR_S0",
+    "mode": "single_case_validation",
+    "fail_fast": true,
+    "workspace_stage": "engine_build"
+  },
+  "ids": {
+    "batch_id": "batch_CH_A_S0_single_validation",
+    "case_id": "CH_A_2BR_S0",
+    "run_id": "run_CH_A_2BR_S0",
+    "model_id": "model_CAN_HO_A",
+    "dataset_id": "designbuilder_social_housing_hanoi_input_control",
+    "mapping_set_id": "mapping_set_residential_sample"
+  },
+  "sources": {
+    "case_context": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated/case_context.json",
+    "preflight_status": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/validation/preflight_status.json",
+    "load_object_mapping": "05_models/model_CAN_HO_A/mappings_model/load_object_mapping.csv",
+    "schedule_mapping": "05_models/model_CAN_HO_A/mappings_model/schedule_mapping.csv",
+    "output_object_mapping": "05_models/model_CAN_HO_A/mappings_model/output_object_mapping.csv",
+    "kpi_mapping_model": "05_models/model_CAN_HO_A/mappings_model/kpi_mapping_model.csv",
+    "loads_setpoints": "04_data_library/datasets/designbuilder_social_housing_hanoi_input_control/normalized/loads_setpoints.csv",
+    "schedule_profile": "04_data_library/datasets/designbuilder_social_housing_hanoi_input_control/normalized/schedule_profile.csv",
+    "template_link_discovery": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated/db_template_link_discovery_report.csv"
+  },
+  "outputs": {
+    "zone_loads": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated/db_apply_tables/zone_loads_to_apply.csv",
+    "schedules": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated/db_apply_tables/schedules_to_apply.csv",
+    "template_links": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated/db_apply_tables/template_links_to_apply.csv",
+    "output_requests": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated/db_apply_tables/output_requests_to_apply.csv",
+    "kpis": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated/db_apply_tables/kpis_to_collect.csv",
+    "summary": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated/db_apply_tables/apply_plan_summary.csv",
+    "manifest": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated/db_apply_plan.json"
+  },
+  "counts": {
+    "zone_loads": 30,
+    "schedules": 8,
+    "template_links": 35,
+    "output_requests": 8,
+    "kpis": 8,
+    "loads_setpoints_source_rows": 7,
+    "schedule_profile_source_rows": 72,
+    "warnings": 3
+  },
+  "warnings": [
+    "Preflight has WARN rows; apply plan can be built for bootstrap review.",
+    "Template-aware lighting/schedule plan needs db_template_link_discovery_report.csv from DesignBuilder discovery.",
+    "Some template-aware rows still need DesignBuilder link discovery."
+  ],
+  "stages": {
+    "before_energy_idf_generation": [
+      "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated/db_apply_tables/zone_loads_to_apply.csv",
+      "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated/db_apply_tables/schedules_to_apply.csv",
+      "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated/db_apply_tables/template_links_to_apply.csv"
+    ],
+    "before_energy_simulation": [
+      "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated/db_apply_tables/output_requests_to_apply.csv"
+    ],
+    "after_energy_simulation": [
+      "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated/db_apply_tables/kpis_to_collect.csv"
+    ]
+  }
+}

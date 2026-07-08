@@ -1,0 +1,195 @@
+object_type,key_name,variable_or_meter_name,reporting_frequency
+Output:Table:SummaryReports,,AnnualBuildingUtilityPerformanceSummary|DemandEndUseComponentsSummary|SensibleHeatGainSummary|InputVerificationandResultsSummary|AdaptiveComfortSummary|Standard62.1Summary|ClimaticDataSummary|EquipmentSummary|EnvelopeSummary|LightingSummary|HVACSizingSummary|SystemSummary|ComponentSizingSummary|OutdoorAirSummary|ObjectCountSummary|EndUseEnergyConsumptionOtherFuelsMonthly|PeakEnergyEndUseOtherFuelsMonthly,
+Output:EnvironmentalImpactFactors,,Daily,
+Output:EnvironmentalImpactFactors,,Monthly,
+Output:EnvironmentalImpactFactors,,RunPeriod,
+Output:Meter,,Electricity:Facility,daily
+Output:Meter,,NATURALGAS:Facility,daily
+Output:Meter,,InteriorEquipment:Electricity,daily
+Output:Meter,,InteriorLights:Electricity,daily
+Output:Meter,,Electricity:Facility,monthly
+Output:Meter,,NATURALGAS:Facility,monthly
+Output:Meter,,InteriorEquipment:Electricity,monthly
+Output:Meter,,InteriorLights:Electricity,monthly
+Output:Meter,,Electricity:Facility,runperiod
+Output:Meter,,NATURALGAS:Facility,runperiod
+Output:Meter,,InteriorEquipment:Electricity,runperiod
+Output:Meter,,InteriorLights:Electricity,runperiod
+Output:Variable,*,Zone Mean Air Temperature,daily
+Output:Variable,*,Zone Mean Radiant Temperature,daily
+Output:Variable,*,Zone Operative Temperature,daily
+Output:Variable,*,Zone Air Relative Humidity,daily
+Output:Variable,*,Zone Mean Air Temperature,monthly
+Output:Variable,*,Zone Mean Radiant Temperature,monthly
+Output:Variable,*,Zone Operative Temperature,monthly
+Output:Variable,*,Zone Air Relative Humidity,monthly
+Output:Variable,*,Zone Mean Air Temperature,runperiod
+Output:Variable,*,Zone Mean Radiant Temperature,runperiod
+Output:Variable,*,Zone Operative Temperature,runperiod
+Output:Variable,*,Zone Air Relative Humidity,runperiod
+Output:Variable,*,Zone Infiltration Air Change Rate,daily
+Output:Variable,*,Zone Mechanical Ventilation Air Changes per Hour,daily
+Output:Variable,*,Zone Ventilation Air Change Rate,daily
+Output:Variable,*,Zone Infiltration Air Change Rate,monthly
+Output:Variable,*,Zone Mechanical Ventilation Air Changes per Hour,monthly
+Output:Variable,*,Zone Ventilation Air Change Rate,monthly
+Output:Variable,*,Zone Infiltration Air Change Rate,runperiod
+Output:Variable,*,Zone Mechanical Ventilation Air Changes per Hour,runperiod
+Output:Variable,*,Zone Ventilation Air Change Rate,runperiod
+Output:Variable,*,Zone Total Internal Latent Gain Energy,daily
+Output:Variable,*,Zone Total Internal Latent Gain Energy,monthly
+Output:Variable,*,Zone Total Internal Latent Gain Energy,runperiod
+Output:Variable,*,Zone Ideal Loads Supply Air Sensible Cooling Rate,daily
+Output:Variable,*,Zone Ideal Loads Supply Air Total Cooling Rate,daily
+Output:Variable,*,Zone Ideal Loads Supply Air Total Heating Rate,daily
+Output:Variable,*,Zone Ideal Loads Heat Recovery Sensible Heating Rate,daily
+Output:Variable,*,Zone Ideal Loads Heat Recovery Total Heating Rate,daily
+Output:Variable,*,Zone Ideal Loads Heat Recovery Sensible Cooling Rate,daily
+Output:Variable,*,Zone Ideal Loads Heat Recovery Total Cooling Rate,daily
+Output:Variable,*,Zone Ventilation Fan Electricity Energy,daily
+Output:Variable,*,Fan Electricity Rate,daily
+Output:Variable,*,Water Use Equipment Heating Rate,daily
+Output:Variable,*,Facility Total Produced Electricity Energy,daily
+Output:Variable,*,Zone Air System Sensible Heating Rate,daily
+Output:Variable,*,Zone Air System Sensible Cooling Rate,daily
+Output:Variable,*,Zone Radiant HVAC Heating Rate,daily
+Output:Variable,*,Zone Ideal Loads Supply Air Latent Heating Rate,daily
+Output:Variable,*,Zone Ideal Loads Supply Air Sensible Cooling Rate,monthly
+Output:Variable,*,Zone Ideal Loads Supply Air Total Cooling Rate,monthly
+Output:Variable,*,Zone Ideal Loads Supply Air Total Heating Rate,monthly
+Output:Variable,*,Zone Ideal Loads Heat Recovery Sensible Heating Rate,monthly
+Output:Variable,*,Zone Ideal Loads Heat Recovery Total Heating Rate,monthly
+Output:Variable,*,Zone Ideal Loads Heat Recovery Sensible Cooling Rate,monthly
+Output:Variable,*,Zone Ideal Loads Heat Recovery Total Cooling Rate,monthly
+Output:Variable,*,Zone Ventilation Fan Electricity Energy,monthly
+Output:Variable,*,Fan Electricity Rate,monthly
+Output:Variable,*,Water Use Equipment Heating Rate,monthly
+Output:Variable,*,Facility Total Produced Electricity Energy,monthly
+Output:Variable,*,Zone Air System Sensible Heating Rate,monthly
+Output:Variable,*,Zone Air System Sensible Cooling Rate,monthly
+Output:Variable,*,Zone Radiant HVAC Heating Rate,monthly
+Output:Variable,*,Zone Ideal Loads Supply Air Latent Heating Rate,monthly
+Output:Variable,*,Zone Ideal Loads Supply Air Sensible Cooling Rate,runperiod
+Output:Variable,*,Zone Ideal Loads Supply Air Total Cooling Rate,runperiod
+Output:Variable,*,Zone Ideal Loads Supply Air Total Heating Rate,runperiod
+Output:Variable,*,Zone Ideal Loads Heat Recovery Sensible Heating Rate,runperiod
+Output:Variable,*,Zone Ideal Loads Heat Recovery Total Heating Rate,runperiod
+Output:Variable,*,Zone Ideal Loads Heat Recovery Sensible Cooling Rate,runperiod
+Output:Variable,*,Zone Ideal Loads Heat Recovery Total Cooling Rate,runperiod
+Output:Variable,*,Zone Ventilation Fan Electricity Energy,runperiod
+Output:Variable,*,Fan Electricity Rate,runperiod
+Output:Variable,*,Water Use Equipment Heating Rate,runperiod
+Output:Variable,*,Facility Total Produced Electricity Energy,runperiod
+Output:Variable,*,Zone Air System Sensible Heating Rate,runperiod
+Output:Variable,*,Zone Air System Sensible Cooling Rate,runperiod
+Output:Variable,*,Zone Radiant HVAC Heating Rate,runperiod
+Output:Variable,*,Zone Ideal Loads Supply Air Latent Heating Rate,runperiod
+Output:Variable,*,Zone People Sensible Heating Rate,daily
+Output:Variable,*,Zone Windows Total Transmitted Solar Radiation Rate,daily
+Output:Variable,*,Zone Interior Windows Total Transmitted Diffuse Solar Radiation Rate,daily
+Output:Variable,*,Zone Interior Windows Total Transmitted Beam Solar Radiation Rate,daily
+Output:Variable,*,Zone Infiltration Sensible Heat Loss Energy,daily
+Output:Variable,*,Zone Infiltration Sensible Heat Gain Energy,daily
+Output:Variable,*,Zone Ventilation Sensible Heat Loss Energy,daily
+Output:Variable,*,Zone Ventilation Sensible Heat Gain Energy,daily
+Output:Variable,*,Zone Mixing Sensible Heat Loss Energy,daily
+Output:Variable,*,Zone Mixing Sensible Heat Gain Energy,daily
+Output:Variable,*,Zone Mixing Standard Density Volume Flow Rate,daily
+Output:Variable,*,Zone Ventilation Standard Density Volume Flow Rate,daily
+Output:Variable,*,Zone Mechanical Ventilation Standard Density Volume Flow Rate,daily
+Output:Variable,*,Other Equipment Total Heating Rate,daily
+Output:Variable,*,Other Equipment Lost Heat Rate,daily
+Output:Variable,*,Other Equipment Electricity Rate,daily
+Output:Variable,*,Other Equipment NaturalGas Rate,daily
+Output:Variable,*,Zone Lights Electric Power,daily
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPB#07:InteriorEquipment*,daily
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPB#GeneralLights*,daily
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPNXPK#07:InteriorEquipment*,daily
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPNXPK#GeneralLights*,daily
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXWCX01#07:InteriorEquipment*,daily
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXWCX01#GeneralLights*,daily
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXLOGIA#07:InteriorEquipment*,daily
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXLOGIA#GeneralLights*,daily
+Output:Variable,*,Site Outdoor Air Drybulb Temperature,daily
+Output:Variable,*,Site Outdoor Air Dewpoint Temperature,daily
+Output:Variable,*,Site Wind Speed,daily
+Output:Variable,*,Site Wind Direction,daily
+Output:Variable,*,Site Direct Solar Radiation Rate per Area,daily
+Output:Variable,*,Site Diffuse Solar Radiation Rate per Area,daily
+Output:Variable,*,Site Solar Azimuth Angle,daily
+Output:Variable,*,Site Solar Altitude Angle,daily
+Output:Variable,*,Site Outdoor Air Barometric Pressure,daily
+Output:Variable,*,Zone People Sensible Heating Rate,monthly
+Output:Variable,*,Zone Windows Total Transmitted Solar Radiation Rate,monthly
+Output:Variable,*,Zone Interior Windows Total Transmitted Diffuse Solar Radiation Rate,monthly
+Output:Variable,*,Zone Interior Windows Total Transmitted Beam Solar Radiation Rate,monthly
+Output:Variable,*,Zone Infiltration Sensible Heat Loss Energy,monthly
+Output:Variable,*,Zone Infiltration Sensible Heat Gain Energy,monthly
+Output:Variable,*,Zone Ventilation Sensible Heat Loss Energy,monthly
+Output:Variable,*,Zone Ventilation Sensible Heat Gain Energy,monthly
+Output:Variable,*,Zone Mixing Sensible Heat Loss Energy,monthly
+Output:Variable,*,Zone Mixing Sensible Heat Gain Energy,monthly
+Output:Variable,*,Zone Mixing Standard Density Volume Flow Rate,monthly
+Output:Variable,*,Zone Ventilation Standard Density Volume Flow Rate,monthly
+Output:Variable,*,Zone Mechanical Ventilation Standard Density Volume Flow Rate,monthly
+Output:Variable,*,Other Equipment Total Heating Rate,monthly
+Output:Variable,*,Other Equipment Lost Heat Rate,monthly
+Output:Variable,*,Other Equipment Electricity Rate,monthly
+Output:Variable,*,Other Equipment NaturalGas Rate,monthly
+Output:Variable,*,Zone Lights Electric Power,monthly
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPB#07:InteriorEquipment*,monthly
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPB#GeneralLights*,monthly
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPNXPK#07:InteriorEquipment*,monthly
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPNXPK#GeneralLights*,monthly
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXWCX01#07:InteriorEquipment*,monthly
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXWCX01#GeneralLights*,monthly
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXLOGIA#07:InteriorEquipment*,monthly
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXLOGIA#GeneralLights*,monthly
+Output:Variable,*,Site Outdoor Air Drybulb Temperature,monthly
+Output:Variable,*,Site Outdoor Air Dewpoint Temperature,monthly
+Output:Variable,*,Site Wind Speed,monthly
+Output:Variable,*,Site Wind Direction,monthly
+Output:Variable,*,Site Direct Solar Radiation Rate per Area,monthly
+Output:Variable,*,Site Diffuse Solar Radiation Rate per Area,monthly
+Output:Variable,*,Site Solar Azimuth Angle,monthly
+Output:Variable,*,Site Solar Altitude Angle,monthly
+Output:Variable,*,Site Outdoor Air Barometric Pressure,monthly
+Output:Variable,*,Zone People Sensible Heating Rate,runperiod
+Output:Variable,*,Zone Windows Total Transmitted Solar Radiation Rate,runperiod
+Output:Variable,*,Zone Interior Windows Total Transmitted Diffuse Solar Radiation Rate,runperiod
+Output:Variable,*,Zone Interior Windows Total Transmitted Beam Solar Radiation Rate,runperiod
+Output:Variable,*,Zone Infiltration Sensible Heat Loss Energy,runperiod
+Output:Variable,*,Zone Infiltration Sensible Heat Gain Energy,runperiod
+Output:Variable,*,Zone Ventilation Sensible Heat Loss Energy,runperiod
+Output:Variable,*,Zone Ventilation Sensible Heat Gain Energy,runperiod
+Output:Variable,*,Zone Mixing Sensible Heat Loss Energy,runperiod
+Output:Variable,*,Zone Mixing Sensible Heat Gain Energy,runperiod
+Output:Variable,*,Zone Mixing Standard Density Volume Flow Rate,runperiod
+Output:Variable,*,Zone Ventilation Standard Density Volume Flow Rate,runperiod
+Output:Variable,*,Zone Mechanical Ventilation Standard Density Volume Flow Rate,runperiod
+Output:Variable,*,Other Equipment Total Heating Rate,runperiod
+Output:Variable,*,Other Equipment Lost Heat Rate,runperiod
+Output:Variable,*,Other Equipment Electricity Rate,runperiod
+Output:Variable,*,Other Equipment NaturalGas Rate,runperiod
+Output:Variable,*,Zone Lights Electric Power,runperiod
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPB#07:InteriorEquipment*,runperiod
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPB#GeneralLights*,runperiod
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPNXPK#07:InteriorEquipment*,runperiod
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPNXPK#GeneralLights*,runperiod
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXWCX01#07:InteriorEquipment*,runperiod
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXWCX01#GeneralLights*,runperiod
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXLOGIA#07:InteriorEquipment*,runperiod
+Output:Meter,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXLOGIA#GeneralLights*,runperiod
+Output:Variable,*,Site Outdoor Air Drybulb Temperature,runperiod
+Output:Variable,*,Site Outdoor Air Dewpoint Temperature,runperiod
+Output:Variable,*,Site Wind Speed,runperiod
+Output:Variable,*,Site Wind Direction,runperiod
+Output:Variable,*,Site Direct Solar Radiation Rate per Area,runperiod
+Output:Variable,*,Site Diffuse Solar Radiation Rate per Area,runperiod
+Output:Variable,*,Site Solar Azimuth Angle,runperiod
+Output:Variable,*,Site Solar Altitude Angle,runperiod
+Output:Variable,*,Site Outdoor Air Barometric Pressure,runperiod
+Output:Surfaces:Drawing,,DXF|Triangulate3DFace,
+Output:Surfaces:List,,Details,
+Output:Constructions,,Constructions,
+Output:Diagnostics,,DisplayAdvancedReportVariables,

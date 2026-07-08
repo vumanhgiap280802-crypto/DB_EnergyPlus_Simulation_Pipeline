@@ -1,0 +1,13 @@
+material_name,object_type
+External Rendering_.025,Material
+MW Stone Wool (rolls)_.1025,Material
+Timber Flooring_.005,Material
+Cast Concrete (Dense)_.1,Material
+Painted Oak_.035,Material
+IBST_BRICK_CLAY_110_.11,Material
+IBST_CEMENT_MORTAR_15_.015,Material
+IBST_BRICK_CLAY_150_.15,Material
+3,WindowMaterial:Glazing
+44,WindowMaterial:Glazing
+100,WindowMaterial:Glazing
+1004,WindowMaterial:Gas

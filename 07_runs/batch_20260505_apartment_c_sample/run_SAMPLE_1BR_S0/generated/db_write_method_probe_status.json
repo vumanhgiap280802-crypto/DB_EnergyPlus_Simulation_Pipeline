@@ -1,0 +1,48 @@
+{
+  "ids": {
+    "mapping_set_id": "mapping_set_residential_sample", 
+    "case_id": "SAMPLE_1BR_S0", 
+    "run_id": "run_SAMPLE_1BR_S0", 
+    "dataset_id": "dataset_apartment_c_sample", 
+    "batch_id": "batch_20260505_apartment_c_sample", 
+    "model_id": "model_Apartment_C"
+  }, 
+  "overall_status": "PASS", 
+  "workspace_root": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace", 
+  "report_path": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_write_method_probe_report.csv", 
+  "notes": [
+    "This probe discovers candidate DesignBuilder methods for template and schedule table writes.", 
+    "Dry-run mode does not access the DesignBuilder API.", 
+    "Rows marked WRITE_GUARDED mean no model mutation was attempted.", 
+    "Use --allow-write only on a copied .dsb model; the write probe writes an existing record cell back to the same value.", 
+    "Do not update before_energy_idf_generation.py to write lighting/schedule templates until this probe confirms the method path in DesignBuilder."
+  ], 
+  "generated_at": "2026-05-06T10:05:58", 
+  "hook": "discover_designbuilder_write_methods", 
+  "allow_write": true, 
+  "target_tables": [
+    "LightingTemplates", 
+    "ActivityTemplates", 
+    "Schedules", 
+    "Profiles"
+  ], 
+  "active_run": {
+    "active_case_id": "SAMPLE_1BR_S0", 
+    "active_run_id": "run_SAMPLE_1BR_S0", 
+    "active_batch_id": "batch_20260505_apartment_c_sample", 
+    "notes": [
+      "This file tells DesignBuilder hooks and engine scripts which batch/case/run to use.", 
+      "Do not store case data here; read case data from registries, data library, model inventory, and mappings."
+    ], 
+    "fail_fast": true, 
+    "mode": "sample", 
+    "workspace_stage": "engine_build"
+  }, 
+  "status_counts": {
+    "WRITE_PASS": 4, 
+    "TABLE_READ_OK": 4, 
+    "TABLE_READ_FAIL": 4, 
+    "METHOD_FOUND": 38, 
+    "METHOD_MISSING": 120
+  }
+}

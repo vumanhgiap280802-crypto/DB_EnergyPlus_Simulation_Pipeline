@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "excel_readme",
+  "type": "object",
+  "description": "Row schema for sheet `README` in `DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx`. Header row is row 4.",
+  "x_workspace_role": "excel_sheet_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "01_sources/excel/DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx"
+  ],
+  "properties": {
+    "item": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `item` from source data."
+    },
+    "value": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `value` from source data."
+    }
+  },
+  "required": [
+    "item",
+    "value"
+  ],
+  "additionalProperties": false,
+  "x_excel_sheet_name": "README",
+  "x_header_row": 4,
+  "x_data_row_count": 9
+}

@@ -1,0 +1,11 @@
+timestamp,hook,category,target,action,status,message
+2026-05-09T17:11:41,after_energy_simulation,hook,07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/results,load_run_context,PASS,Loaded active run run_CH_A_2BR_S0.
+2026-05-09T17:11:42,after_energy_simulation,copy_output,eplusout.sql,copy_to_results,COPIED,Copied to C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_CH_A_S0_single_validation\run_CH_A_2BR_S0\results\eplusout.sql.
+2026-05-09T17:11:42,after_energy_simulation,copy_output,eplustbl.csv,copy_to_results,COPIED,Copied to C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_CH_A_S0_single_validation\run_CH_A_2BR_S0\results\eplustbl.csv.
+2026-05-09T17:11:42,after_energy_simulation,copy_output,eplusout.err,copy_to_results,COPIED,Copied to C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_CH_A_S0_single_validation\run_CH_A_2BR_S0\results\eplusout.err.
+2026-05-09T17:11:42,after_energy_simulation,copy_output,eplusout.end,copy_to_results,COPIED,Copied to C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_CH_A_S0_single_validation\run_CH_A_2BR_S0\results\eplusout.end.
+2026-05-09T17:11:42,after_energy_simulation,validate,eplusout.sql,check_freshness,PASS,eplusout.sql timestamp matches the current simulation output window.
+2026-05-09T17:11:42,after_energy_simulation,validate,in.idf,check_output_sqlite,PASS,Current in.idf contains exactly one Output:SQLite object.
+2026-05-09T17:11:42,after_energy_simulation,normalize,eplusout.err,write_err_messages_csv,PASS,Normalized EnergyPlus error messages.
+2026-05-09T17:11:43,after_energy_simulation,normalize,eplusout.sql,write_sql_output_dictionary,PASS,Wrote 555 dictionary rows.
+2026-05-09T17:11:43,after_energy_simulation,normalize,eplustbl.csv,write_eplustbl_normalized,PASS,Wrote 3113 tabular rows from SQL view.

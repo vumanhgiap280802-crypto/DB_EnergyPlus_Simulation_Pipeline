@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "excel_case_matrix",
+  "type": "object",
+  "description": "Row schema for sheet `case_matrix` in `DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx`. Header row is row 4.",
+  "x_workspace_role": "excel_sheet_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "01_sources/excel/DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx"
+  ],
+  "properties": {
+    "case_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `case_id` from source data."
+    },
+    "project_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `project_id` from source data."
+    },
+    "model_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `model_id` from source data."
+    },
+    "dataset_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `dataset_id` from source data."
+    },
+    "unit_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `unit_type` from source data."
+    },
+    "scenario_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `scenario_id` from source data."
+    },
+    "load_variant": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `load_variant` from source data."
+    },
+    "schedule_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `schedule_id` from source data."
+    },
+    "weather_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `weather_id` from source data."
+    },
+    "status": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `status` from source data."
+    },
+    "note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "case_id",
+    "project_id",
+    "model_id",
+    "dataset_id",
+    "unit_type",
+    "scenario_id",
+    "load_variant",
+    "schedule_id",
+    "weather_id",
+    "status",
+    "note"
+  ],
+  "additionalProperties": false,
+  "x_excel_sheet_name": "case_matrix",
+  "x_header_row": 4,
+  "x_data_row_count": 1
+}

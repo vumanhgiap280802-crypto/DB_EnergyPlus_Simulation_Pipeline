@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "excel_result_kpi_mapping",
+  "type": "object",
+  "description": "Row schema for sheet `result_kpi_mapping` in `DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx`. Header row is row 4.",
+  "x_workspace_role": "excel_sheet_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "01_sources/excel/DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx"
+  ],
+  "properties": {
+    "kpi_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `kpi_name` from source data."
+    },
+    "source_file": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `source_file` from source data."
+    },
+    "source_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `source_type` from source data."
+    },
+    "key_value": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `key_value` from source data."
+    },
+    "variable_or_meter": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `variable_or_meter` from source data."
+    },
+    "frequency": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `frequency` from source data."
+    },
+    "aggregation": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `aggregation` from source data."
+    },
+    "unit_in": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `unit_in` from source data."
+    },
+    "unit_out": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `unit_out` from source data."
+    },
+    "conversion": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `conversion` from source data."
+    },
+    "note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "kpi_name",
+    "source_file",
+    "source_type",
+    "key_value",
+    "variable_or_meter",
+    "frequency",
+    "aggregation",
+    "unit_in",
+    "unit_out",
+    "conversion",
+    "note"
+  ],
+  "additionalProperties": false,
+  "x_excel_sheet_name": "result_kpi_mapping",
+  "x_header_row": 4,
+  "x_data_row_count": 8
+}

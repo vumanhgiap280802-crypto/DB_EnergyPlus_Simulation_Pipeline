@@ -1,0 +1,119 @@
+timestamp,hook,category,target,action,status,message
+2026-05-13T09:32:24,before_energy_simulation,hook,07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated,load_idf_and_apply_plan,PASS,Loaded IDF C:\Users\ASUS\AppData\Local\DesignBuilder\EnergyPlus\in.idf with 437 parsed objects for case CH_A_2BR_S0.
+2026-05-13T09:32:24,before_energy_simulation,adiabatic_construction,IBST_CEMENT_MORTAR_15_.015,append_missing_material,PATCHED,Material/layer object will be added from handoff IDF.
+2026-05-13T09:32:24,before_energy_simulation,adiabatic_construction,IBST_BRICK_CLAY_150_.15,append_missing_material,PATCHED,Material/layer object will be added from handoff IDF.
+2026-05-13T09:32:24,before_energy_simulation,adiabatic_construction,IBST_W180_PL15_BR150_PL15,append_missing_construction,PATCHED,Construction object will be added from handoff IDF.
+2026-05-13T09:32:24,before_energy_simulation,adiabatic_construction,explicit_adiabatic_wall_count,verify_handoff_manifest,PASS,"Handoff manifest lists 6 explicit Adiabatic wall surfaces; construction fallback only, no surface boundary rewrite."
+2026-05-13T09:32:24,before_energy_simulation,input_schedule,res_schedule_excel_occupancy,replace_or_create_schedule_compact,PATCHED,Replaced existing Schedule:Compact.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule,res_schedule_excel_lighting,replace_or_create_schedule_compact,PATCHED,Replaced existing Schedule:Compact.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule,res_schedule_excel_equipment,replace_or_create_schedule_compact,PATCHED,Replaced existing Schedule:Compact.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule,res_schedule_excel_cooling_availability,replace_or_create_schedule_compact,PATCHED,Created new Schedule:Compact.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule,res_schedule_excel_dhw,replace_or_create_schedule_compact,PATCHED,Replaced existing Schedule:Compact.
+2026-05-13T09:32:24,before_energy_simulation,input_setpoint,BLOCK1:APARTMENTXAXNEWXPKXP Cooling SP Sch,replace_or_create_schedule_compact,PATCHED,Replaced existing Schedule:Compact.
+2026-05-13T09:32:24,before_energy_simulation,input_setpoint,BLOCK1:APARTMENTXAXNEWXPNX0 Cooling SP Sch,replace_or_create_schedule_compact,PATCHED,Replaced existing Schedule:Compact.
+2026-05-13T09:32:24,before_energy_simulation,input_setpoint,BLOCK1:APARTMENTXAXNEWXPNX0Q1 Cooling SP Sch,replace_or_create_schedule_compact,PATCHED,Replaced existing Schedule:Compact.
+2026-05-13T09:32:24,before_energy_simulation,input_load,People BLOCK1:APARTMENTXAXNEWXPKXP,set_people_calculation_method,SKIPPED,Already set to People/Area.
+2026-05-13T09:32:24,before_energy_simulation,input_load,People BLOCK1:APARTMENTXAXNEWXPKXP,set_people_per_m2,PATCHED,Changed .047127 to 0.047127.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,People BLOCK1:APARTMENTXAXNEWXPKXP,set_occupancy_schedule,SKIPPED,Already set to res_schedule_excel_occupancy.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPKXP General lighting,set_lighting_calculation_method,SKIPPED,Already set to Watts/Area.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPKXP General lighting,set_lighting_w_m2,SKIPPED,Already set to 4.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXPKXP General lighting,set_lighting_schedule,SKIPPED,Already set to res_schedule_excel_lighting.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPKXP Equipment gain,set_equipment_calculation_method,SKIPPED,Already set to Watts/Area.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPKXP Equipment gain,set_equipment_w_m2,SKIPPED,Already set to 4.5.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXPKXP Equipment gain,set_equipment_schedule,SKIPPED,Already set to res_schedule_excel_equipment.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPKXP Infiltration,set_infiltration_calculation_method,PATCHED,Changed Flow/zone to AirChanges/Hour.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPKXP Infiltration,set_infiltration_ach,PATCHED,Changed  to 0.5.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPKXP,set_fresh_air_m3_s_person,PATCHED,Changed .0075 to 0.0075.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXPKXP,set_fresh_air_schedule,SKIPPED,Already set to res_schedule_excel_occupancy.
+2026-05-13T09:32:24,before_energy_simulation,input_load,People BLOCK1:APARTMENTXAXNEWXPNX0,set_people_calculation_method,SKIPPED,Already set to People/Area.
+2026-05-13T09:32:24,before_energy_simulation,input_load,People BLOCK1:APARTMENTXAXNEWXPNX0,set_people_per_m2,PATCHED,Changed .047127 to 0.047127.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,People BLOCK1:APARTMENTXAXNEWXPNX0,set_occupancy_schedule,SKIPPED,Already set to res_schedule_excel_occupancy.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPNX0 General lighting,set_lighting_calculation_method,SKIPPED,Already set to Watts/Area.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPNX0 General lighting,set_lighting_w_m2,SKIPPED,Already set to 4.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXPNX0 General lighting,set_lighting_schedule,SKIPPED,Already set to res_schedule_excel_lighting.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPNX0 Equipment gain,set_equipment_calculation_method,SKIPPED,Already set to Watts/Area.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPNX0 Equipment gain,set_equipment_w_m2,SKIPPED,Already set to 4.5.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXPNX0 Equipment gain,set_equipment_schedule,SKIPPED,Already set to res_schedule_excel_equipment.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPNX0 Infiltration,set_infiltration_calculation_method,PATCHED,Changed Flow/zone to AirChanges/Hour.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPNX0 Infiltration,set_infiltration_ach,PATCHED,Changed  to 0.5.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPNX0,set_fresh_air_m3_s_person,PATCHED,Changed .0075 to 0.0075.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXPNX0,set_fresh_air_schedule,SKIPPED,Already set to res_schedule_excel_occupancy.
+2026-05-13T09:32:24,before_energy_simulation,input_load,People BLOCK1:APARTMENTXAXNEWXPNX0Q1,set_people_calculation_method,SKIPPED,Already set to People/Area.
+2026-05-13T09:32:24,before_energy_simulation,input_load,People BLOCK1:APARTMENTXAXNEWXPNX0Q1,set_people_per_m2,PATCHED,Changed .047127 to 0.047127.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,People BLOCK1:APARTMENTXAXNEWXPNX0Q1,set_occupancy_schedule,SKIPPED,Already set to res_schedule_excel_occupancy.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPNX0Q1 General lighting,set_lighting_calculation_method,SKIPPED,Already set to Watts/Area.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPNX0Q1 General lighting,set_lighting_w_m2,SKIPPED,Already set to 4.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXPNX0Q1 General lighting,set_lighting_schedule,SKIPPED,Already set to res_schedule_excel_lighting.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPNX0Q1 Equipment gain,set_equipment_calculation_method,SKIPPED,Already set to Watts/Area.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPNX0Q1 Equipment gain,set_equipment_w_m2,SKIPPED,Already set to 4.5.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXPNX0Q1 Equipment gain,set_equipment_schedule,SKIPPED,Already set to res_schedule_excel_equipment.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPNX0Q1 Infiltration,set_infiltration_calculation_method,PATCHED,Changed Flow/zone to AirChanges/Hour.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPNX0Q1 Infiltration,set_infiltration_ach,PATCHED,Changed  to 0.5.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXPNX0Q1,set_fresh_air_m3_s_person,PATCHED,Changed .0075 to 0.0075.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXPNX0Q1,set_fresh_air_schedule,SKIPPED,Already set to res_schedule_excel_occupancy.
+2026-05-13T09:32:24,before_energy_simulation,input_load,People BLOCK1:APARTMENTXAXNEWXWCX0,set_people_calculation_method,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_load,People BLOCK1:APARTMENTXAXNEWXWCX0,set_people_per_m2,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,People BLOCK1:APARTMENTXAXNEWXWCX0,set_occupancy_schedule,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXWCX0 General lighting,set_lighting_calculation_method,SKIPPED,Already set to Watts/Area.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXWCX0 General lighting,set_lighting_w_m2,SKIPPED,Already set to 2.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXWCX0 General lighting,set_lighting_schedule,SKIPPED,Already set to res_schedule_excel_lighting.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXWCX0 Equipment gain,set_equipment_calculation_method,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXWCX0 Equipment gain,set_equipment_w_m2,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXWCX0 Equipment gain,set_equipment_schedule,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXWCX0 Infiltration,set_infiltration_calculation_method,PATCHED,Changed Flow/zone to AirChanges/Hour.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXWCX0 Infiltration,set_infiltration_ach,PATCHED,Changed  to 0.5.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXWCX0,set_fresh_air_m3_s_person,SKIPPED,Already set to 0.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXWCX0,set_fresh_air_schedule,PATCHED,Changed Office_OpenOff_Occ to res_schedule_excel_occupancy.
+2026-05-13T09:32:24,before_energy_simulation,input_load,People BLOCK1:APARTMENTXAXNEWXWCX0Q1,set_people_calculation_method,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_load,People BLOCK1:APARTMENTXAXNEWXWCX0Q1,set_people_per_m2,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,People BLOCK1:APARTMENTXAXNEWXWCX0Q1,set_occupancy_schedule,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXWCX0Q1 General lighting,set_lighting_calculation_method,SKIPPED,Already set to Watts/Area.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXWCX0Q1 General lighting,set_lighting_w_m2,SKIPPED,Already set to 2.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXWCX0Q1 General lighting,set_lighting_schedule,SKIPPED,Already set to res_schedule_excel_lighting.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXWCX0Q1 Equipment gain,set_equipment_calculation_method,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXWCX0Q1 Equipment gain,set_equipment_w_m2,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXWCX0Q1 Equipment gain,set_equipment_schedule,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXWCX0Q1 Infiltration,set_infiltration_calculation_method,PATCHED,Changed Flow/zone to AirChanges/Hour.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXWCX0Q1 Infiltration,set_infiltration_ach,PATCHED,Changed  to 0.5.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXWCX0Q1,set_fresh_air_m3_s_person,SKIPPED,Already set to 0.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXWCX0Q1,set_fresh_air_schedule,PATCHED,Changed Office_OpenOff_Occ to res_schedule_excel_occupancy.
+2026-05-13T09:32:24,before_energy_simulation,input_load,People BLOCK1:APARTMENTXAXNEWXLOGI,set_people_calculation_method,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_load,People BLOCK1:APARTMENTXAXNEWXLOGI,set_people_per_m2,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,People BLOCK1:APARTMENTXAXNEWXLOGI,set_occupancy_schedule,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXLOGI General lighting,set_lighting_calculation_method,SKIPPED,Already set to Watts/Area.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXLOGI General lighting,set_lighting_w_m2,PATCHED,Changed 15 to 0.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXLOGI General lighting,set_lighting_schedule,SKIPPED,Already set to res_schedule_excel_lighting.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXLOGI Equipment gain,set_equipment_calculation_method,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXLOGI Equipment gain,set_equipment_w_m2,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXLOGI Equipment gain,set_equipment_schedule,WARN,Target IDF object was not found.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXLOGI Infiltration,set_infiltration_calculation_method,PATCHED,Changed Flow/zone to AirChanges/Hour.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXLOGI Infiltration,set_infiltration_ach,PATCHED,Changed  to 0.5.
+2026-05-13T09:32:24,before_energy_simulation,input_load,BLOCK1:APARTMENTXAXNEWXLOGI,set_fresh_air_m3_s_person,SKIPPED,Already set to 0.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXLOGI,set_fresh_air_schedule,PATCHED,Changed Office_OpenOff_Occ to res_schedule_excel_occupancy.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,DHW BLOCK1:APARTMENTXAXNEWXLOGI,set_dhw_schedule,SKIPPED,Already set to res_schedule_excel_dhw.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,DHW BLOCK1:APARTMENTXAXNEWXPKXP,set_dhw_schedule,SKIPPED,Already set to res_schedule_excel_dhw.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,DHW BLOCK1:APARTMENTXAXNEWXPNX0,set_dhw_schedule,SKIPPED,Already set to res_schedule_excel_dhw.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,DHW BLOCK1:APARTMENTXAXNEWXPNX0Q1,set_dhw_schedule,SKIPPED,Already set to res_schedule_excel_dhw.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,DHW BLOCK1:APARTMENTXAXNEWXWCX0,set_dhw_schedule,SKIPPED,Already set to res_schedule_excel_dhw.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,DHW BLOCK1:APARTMENTXAXNEWXWCX0Q1,set_dhw_schedule,SKIPPED,Already set to res_schedule_excel_dhw.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule,DBWS_Always_Off,replace_or_create_schedule_compact,PATCHED,Created new Schedule:Compact.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXLOGI Ideal Loads Air,set_heating_availability_off_for_blank_setpoint,PATCHED,Changed BLOCK1:APARTMENTXAXNEWXLOGI Heating Availability Sch to DBWS_Always_Off.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXLOGI Ideal Loads Air,set_cooling_availability_off_for_blank_setpoint,PATCHED,Changed BLOCK1:APARTMENTXAXNEWXLOGI Cooling Availability Sch to DBWS_Always_Off.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXPKXP Ideal Loads Air,set_heating_availability_off_for_blank_setpoint,PATCHED,Changed BLOCK1:APARTMENTXAXNEWXPKXP Heating Availability Sch to DBWS_Always_Off.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXPKXP Ideal Loads Air,set_cooling_availability_schedule,PATCHED,Changed BLOCK1:APARTMENTXAXNEWXPKXP Cooling Availability Sch to res_schedule_excel_cooling_availability.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXPNX0 Ideal Loads Air,set_heating_availability_off_for_blank_setpoint,PATCHED,Changed BLOCK1:APARTMENTXAXNEWXPNX0 Heating Availability Sch to DBWS_Always_Off.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXPNX0 Ideal Loads Air,set_cooling_availability_schedule,PATCHED,Changed BLOCK1:APARTMENTXAXNEWXPNX0 Cooling Availability Sch to res_schedule_excel_cooling_availability.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXPNX0Q1 Ideal Loads Air,set_heating_availability_off_for_blank_setpoint,PATCHED,Changed BLOCK1:APARTMENTXAXNEWXPNX0Q1 Heating Availability Sch to DBWS_Always_Off.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXPNX0Q1 Ideal Loads Air,set_cooling_availability_schedule,PATCHED,Changed BLOCK1:APARTMENTXAXNEWXPNX0Q1 Cooling Availability Sch to res_schedule_excel_cooling_availability.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXWCX0 Ideal Loads Air,set_heating_availability_off_for_blank_setpoint,PATCHED,Changed BLOCK1:APARTMENTXAXNEWXWCX0 Heating Availability Sch to DBWS_Always_Off.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXWCX0 Ideal Loads Air,set_cooling_availability_off_for_blank_setpoint,PATCHED,Changed BLOCK1:APARTMENTXAXNEWXWCX0 Cooling Availability Sch to DBWS_Always_Off.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXWCX0Q1 Ideal Loads Air,set_heating_availability_off_for_blank_setpoint,PATCHED,Changed BLOCK1:APARTMENTXAXNEWXWCX0Q1 Heating Availability Sch to DBWS_Always_Off.
+2026-05-13T09:32:24,before_energy_simulation,input_schedule_link,BLOCK1:APARTMENTXAXNEWXWCX0Q1 Ideal Loads Air,set_cooling_availability_off_for_blank_setpoint,PATCHED,Changed BLOCK1:APARTMENTXAXNEWXWCX0Q1 Cooling Availability Sch to DBWS_Always_Off.
+2026-05-13T09:32:24,before_energy_simulation,output_request,Output:SQLite:SimpleAndTabular,add_if_missing,PATCHED,Updated existing Output:SQLite from Simple to SimpleAndTabular.
+2026-05-13T09:32:24,before_energy_simulation,output_request,Output:Variable:Zone Mean Air Temperature,add_hourly_if_missing,PATCHED,Output request will be added if missing.
+2026-05-13T09:32:24,before_energy_simulation,output_request,Output:Variable:Zone Operative Temperature,add_hourly_if_missing,PATCHED,Output request will be added if missing.
+2026-05-13T09:32:24,before_energy_simulation,output_request,Output:Variable:Zone Ideal Loads Supply Air Total Cooling Rate,add_hourly_if_missing,PATCHED,Output request will be added if missing.
+2026-05-13T09:32:24,before_energy_simulation,output_request,Output:Meter:Electricity:Facility,ensure,PATCHED,Output request will be added if missing.
+2026-05-13T09:32:24,before_energy_simulation,output_request,Output:Meter:InteriorLights:Electricity,ensure,PATCHED,Output request will be added if missing.
+2026-05-13T09:32:24,before_energy_simulation,output_request,Output:Meter:InteriorEquipment:Electricity,ensure,PATCHED,Output request will be added if missing.
+2026-05-13T09:32:24,before_energy_simulation,output_request,Output:VariableDictionary:IDF,add_if_discovery_run,SKIPPED,Set DB_OUTPUT_DISCOVERY_RUN=1 to add this discovery object.

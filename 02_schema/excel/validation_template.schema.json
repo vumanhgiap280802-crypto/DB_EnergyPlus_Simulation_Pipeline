@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "excel_validation_template",
+  "type": "object",
+  "description": "Row schema for sheet `validation_template` in `DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx`. Header row is row 4.",
+  "x_workspace_role": "excel_sheet_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "01_sources/excel/DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx"
+  ],
+  "properties": {
+    "stage": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `stage` from source data."
+    },
+    "check_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `check_id` from source data."
+    },
+    "check_description": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `check_description` from source data."
+    },
+    "expected_result": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `expected_result` from source data."
+    },
+    "required": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `required` from source data."
+    },
+    "status": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `status` from source data."
+    },
+    "note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "stage",
+    "check_id",
+    "check_description",
+    "expected_result",
+    "required",
+    "status",
+    "note"
+  ],
+  "additionalProperties": false,
+  "x_excel_sheet_name": "validation_template",
+  "x_header_row": 4,
+  "x_data_row_count": 9
+}

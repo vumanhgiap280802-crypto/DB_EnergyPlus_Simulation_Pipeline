@@ -1,0 +1,4 @@
+dataset_id,scope,model_id,case_id,dataset_path,source_file,status,notes
+dataset_apartment_c_sample,sample,model_Apartment_C,SAMPLE_1BR_S0,04_data_library/datasets/dataset_apartment_c_sample,01_sources/excel/DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx,ready,Initial Apartment C sample dataset normalized for hook build
+designbuilder_social_housing_hanoi_input_control,case,model_CAN_HO_A,CH_A_2BR_S0,04_data_library/datasets/designbuilder_social_housing_hanoi_input_control,01_sources/excel/DB_CAN_HO_A_SCRIPT.xlsx,ready,CAN HO A input-control dataset imported from new Excel workbook
+dataset_TEMPLATE,template,model_TEMPLATE,case_TEMPLATE,04_data_library/datasets/dataset_TEMPLATE,,template,Template dataset folder; copy before creating a real dataset

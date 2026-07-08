@@ -1,0 +1,10 @@
+patch_order,data_sheet,data_key,target_object_type,target_object_lookup,target_field_or_action,method,required,note
+1,schedule_profile,res_weekday_sample,Schedule:Compact,schedule_id,create_or_replace occupancy/lights/equipment schedules,generate_from_24h_profile,yes,Create residential schedules before assigning them to loads.
+2,loads_setpoints,people_per_m2,People,zone_mapping.idf_zone_name → People.Zone Name,Number of People Calculation Method = People/Area; People per Zone Floor Area,patch_existing_object,yes,Set zero for non-occupied zones.
+3,loads_setpoints,schedule_id,People,zone_mapping.idf_zone_name → People.Zone Name,Number of People Schedule Name,patch_existing_object,yes,Use residential occupancy schedule.
+4,loads_setpoints,lighting_w_m2,Lights,zone_mapping.idf_zone_name → Lights.Zone Name,Design Level Calculation Method = Watts/Area; Watts per Zone Floor Area,patch_existing_object,yes,Replace existing office 15 W/m².
+5,loads_setpoints,equipment_w_m2,OtherEquipment,zone_mapping.idf_zone_name → OtherEquipment.Zone Name,Design Level Calculation Method = Watts/Area; Watts per Zone Floor Area,patch_existing_object,yes,Replace existing office equipment load.
+6,loads_setpoints,infiltration_ach,ZoneInfiltration:DesignFlowRate,zone_mapping.idf_zone_name → Infiltration.Zone Name,Design Flow Rate Calculation Method = AirChanges/Hour; ACH field,patch_existing_object,yes,Alternatively use infiltration_flow_m3s if script keeps Flow/Zone method.
+7,loads_setpoints,heating_setpoint_c,Schedule:Compact,zone_mapping heating_setpoint_schedule,constant occupied value or schedule values,patch_existing_schedule,no,Skip zones with apply_setpoint=no.
+8,loads_setpoints,cooling_setpoint_c,Schedule:Compact,zone_mapping cooling_setpoint_schedule,constant occupied value or schedule values,patch_existing_schedule,no,Sample target from Excel is 26°C.
+9,output_mapping,all rows,Output:*,IDF global,ensure required outputs,add_if_missing,yes,Output:SQLite is missing in the uploaded IDF and must be added.

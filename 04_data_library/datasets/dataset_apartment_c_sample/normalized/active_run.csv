@@ -1,0 +1,14 @@
+key,value,note
+workspace_stage,sample_initial_run,Use this sample before expanding workspace to more models/cases.
+project_id,social_housing_hanoi_sample,Registry key for project.
+model_id,model_Apartment_C,Derived from Apartment_C_SAMPLE.idf.
+dataset_id,dataset_apartment_c_sample,"Derived from uploaded Excel, reduced to 1BR/S0."
+batch_id,batch_20260505_apartment_c_sample,Initial validation batch.
+active_case_id,SAMPLE_1BR_S0,Single sample case.
+unit_type,1BR,Apartment C sample maps to 1BR data.
+scenario_id,S0,Baseline only.
+weather_id,Hanoi_IWEC_DB_setting,"Weather selected in DesignBuilder/IDF, not forced by script."
+run_mode,before_after_simulation_sample,No EMS/C# in this sample.
+fail_fast,1,Stop if required zone/object/output is missing.
+write_manifest,1,Each run writes generated/manifest.json.
+write_validation_report,1,Each run writes generated/validation_report.csv.

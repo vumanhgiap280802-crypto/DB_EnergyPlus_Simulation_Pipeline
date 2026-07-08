@@ -1,0 +1,11 @@
+status,check_group,check_name,source_file,message,details
+PASS,handoff_files,manifest_exists,C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_CH_A_S0_single_validation\run_CH_A_2BR_S0\generated\idf_handoff_manifest.json,Copied handoff manifest exists.,
+PASS,handoff_files,idf_exists,C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_CH_A_S0_single_validation\run_CH_A_2BR_S0\generated\geometry_input.idf,Copied geometry IDF exists.,
+PASS,registry,bridge_case_match,C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\03_registries\geometry_case_bridge.csv,Bridge row matches active case_id.,
+PASS,registry,case_registry_match,C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\03_registries\case_registry.csv,Case registry row matches active case_id.,
+PASS,registry,dataset_registry_match,C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\03_registries\dataset_registry.csv,Dataset registry row matches active case_id.,
+PASS,manifest,case_id,C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_CH_A_S0_single_validation\run_CH_A_2BR_S0\generated\idf_handoff_manifest.json,Manifest case_id matches active case_id.,
+PASS,manifest,geometry_project_id,C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_CH_A_S0_single_validation\run_CH_A_2BR_S0\generated\idf_handoff_manifest.json,Manifest geometry_project_id matches bridge.,
+PASS,manifest,model_id,C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_CH_A_S0_single_validation\run_CH_A_2BR_S0\generated\idf_handoff_manifest.json,Manifest model_id matches bridge.,
+PASS,manifest,adiabatic_wall_count,C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_CH_A_S0_single_validation\run_CH_A_2BR_S0\generated\idf_handoff_manifest.json,Manifest has adiabatic wall targets.,
+PASS,manifest,idf_sha256,C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_CH_A_S0_single_validation\run_CH_A_2BR_S0\generated\geometry_input.idf,Copied IDF checksum matches manifest.,

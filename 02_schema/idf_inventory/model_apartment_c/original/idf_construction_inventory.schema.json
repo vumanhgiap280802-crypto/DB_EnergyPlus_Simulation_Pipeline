@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "idf_construction_inventory",
+  "type": "object",
+  "description": "Row schema for 05_models/model_Apartment_C/inventory/original/idf_construction_inventory.csv.",
+  "x_workspace_role": "idf_inventory_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "05_models/model_Apartment_C/inventory/original/idf_construction_inventory.csv"
+  ],
+  "properties": {
+    "construction_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `construction_name` from source data."
+    },
+    "object_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `object_type` from source data."
+    },
+    "layer_count": {
+      "type": [
+        "integer"
+      ],
+      "description": "Column `layer_count` from source data."
+    }
+  },
+  "required": [
+    "construction_name",
+    "object_type",
+    "layer_count"
+  ],
+  "additionalProperties": false
+}

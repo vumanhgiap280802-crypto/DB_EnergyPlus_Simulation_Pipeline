@@ -1,0 +1,16 @@
+{
+  "batch_id": "batch_CH_A_S0_single_validation",
+  "model_id": "model_CAN_HO_A",
+  "dataset_id": "designbuilder_social_housing_hanoi_input_control",
+  "mapping_set_id": "mapping_set_residential_sample",
+  "batch_path": "07_runs/batch_CH_A_S0_single_validation",
+  "case_ids": [
+    "CH_A_2BR_S0"
+  ],
+  "status": "ready",
+  "created_at": "2026-05-08",
+  "notes": [
+    "Batch folder for the CH_A_2BR_S0 model and dataset.",
+    "Case run folders should be created by 06_scripts/setup/init_case_run.py."
+  ]
+}

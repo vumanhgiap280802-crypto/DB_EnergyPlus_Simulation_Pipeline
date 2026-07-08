@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "idf_object_dictionary",
+  "type": "object",
+  "description": "Row schema for 04_data_library/common/idf_object_dictionary.csv.",
+  "x_workspace_role": "data_library_common_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "04_data_library/common/idf_object_dictionary.csv"
+  ],
+  "properties": {
+    "idf_object_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `idf_object_type` from source data."
+    },
+    "category": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `category` from source data."
+    },
+    "note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "idf_object_type",
+    "category",
+    "note"
+  ],
+  "additionalProperties": false
+}

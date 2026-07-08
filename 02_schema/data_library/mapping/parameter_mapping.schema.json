@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "parameter_mapping",
+  "type": "object",
+  "description": "Shared row schema for parameter_mapping.",
+  "x_workspace_role": "global_mapping_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "04_data_library/mappings_global/mapping_set_residential_sample/parameter_mapping.csv",
+    "04_data_library/mappings_global/mapping_set_TEMPLATE/parameter_mapping.csv"
+  ],
+  "properties": {
+    "parameter_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `parameter_id` from source data."
+    },
+    "canonical_table": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `canonical_table` from source data."
+    },
+    "canonical_field": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `canonical_field` from source data."
+    },
+    "idf_object_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `idf_object_type` from source data."
+    },
+    "idf_object_name_field": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `idf_object_name_field` from source data."
+    },
+    "idf_target_field": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `idf_target_field` from source data."
+    },
+    "unit": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `unit` from source data."
+    },
+    "note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "parameter_id",
+    "canonical_table",
+    "canonical_field",
+    "idf_object_type",
+    "idf_object_name_field",
+    "idf_target_field",
+    "unit",
+    "note"
+  ],
+  "additionalProperties": false
+}

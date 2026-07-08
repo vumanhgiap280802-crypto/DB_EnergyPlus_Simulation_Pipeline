@@ -1,0 +1,6 @@
+timestamp,hook,category,target,action,status,message
+2026-05-08T13:55:32,after_energy_simulation,hook,07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/results,load_run_context,PASS,Loaded active run run_SAMPLE_1BR_S0.
+2026-05-08T13:55:32,after_energy_simulation,copy_output,eplusout.sql,copy_to_results,DRY_RUN,Would copy to C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_20260505_apartment_c_sample\run_SAMPLE_1BR_S0\results\eplusout.sql.
+2026-05-08T13:55:32,after_energy_simulation,copy_output,eplustbl.csv,copy_to_results,DRY_RUN,Would copy to C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_20260505_apartment_c_sample\run_SAMPLE_1BR_S0\results\eplustbl.csv.
+2026-05-08T13:55:32,after_energy_simulation,copy_output,eplusout.err,copy_to_results,DRY_RUN,Would copy to C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_20260505_apartment_c_sample\run_SAMPLE_1BR_S0\results\eplusout.err.
+2026-05-08T13:55:32,after_energy_simulation,copy_output,eplusout.end,copy_to_results,DRY_RUN,Would copy to C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_20260505_apartment_c_sample\run_SAMPLE_1BR_S0\results\eplusout.end.

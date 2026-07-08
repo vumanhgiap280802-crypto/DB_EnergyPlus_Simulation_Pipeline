@@ -1,0 +1,8 @@
+check_name,inventory_file,left_count,right_count,count_delta,status
+Zone,idf_zone_inventory.csv,6,6,0,same_count
+Surface,idf_surface_inventory.csv,45,49,4,different_count
+Opening,idf_opening_inventory.csv,15,15,0,same_count
+Construction,idf_construction_inventory.csv,13,19,6,different_count
+Schedule,idf_schedule_inventory.csv,0,77,77,different_count
+Load object,idf_load_inventory.csv,0,30,30,different_count
+Output:SQLite present,idf_output_inventory.csv,0,0,0,missing

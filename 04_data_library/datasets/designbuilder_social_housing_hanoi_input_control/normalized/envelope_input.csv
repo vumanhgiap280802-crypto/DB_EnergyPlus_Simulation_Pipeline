@@ -1,0 +1,15 @@
+parameter,selected_value,unit,db_input_target,note
+Overall WWR,0.19120000000000001,fraction,DesignBuilder envelope/openings/construction input,EDGE report page 12. Baseline overall WWR = 19.12%; improved proposal = 18% with reduced west glazing. Value stored as fraction; 0.1912 = 19.12%.
+Glazing U-value,4.5,W/m²K,DesignBuilder envelope/openings/construction input,EDGE report page 12.
+Glazing SHGC,0.57999999999999996,-,DesignBuilder envelope/openings/construction input,EDGE report page 12.
+Visible transmittance,0.45,-,DesignBuilder envelope/openings/construction input,EDGE report page 12; proposal noted as 6 mm glass.
+Exterior wall SRI,45,-,DesignBuilder envelope/openings/construction input,EDGE report page 13. Proposal assumes reflective white finish.
+Roof U-value,3.99,W/m²K,DesignBuilder envelope/openings/construction input,EDGE report page 14. Verify detailed build-up in DB.
+Ground / raised floor U-value,1.99,W/m²K,DesignBuilder envelope/openings/construction input,EDGE report page 14.
+External wall U-value,1.88,W/m²K,DesignBuilder envelope/openings/construction input,EDGE report page 14.
+RC slab thickness,300,mm,DesignBuilder envelope/openings/construction input,EDGE report page 22. Thickness stays at 300 mm; carbon strategy is steel + concrete optimization.
+Steel intensity target,35,kg/m²,DesignBuilder envelope/openings/construction input,EDGE report page 22.
+Onsite PV annual generation,0,kWh/year,DesignBuilder envelope/openings/construction input,EDGE report page 27 (advanced scenario).
+Internal wall reference,Solid brick + plaster,,Baseline S0 from Excel.,EDGE report page 23 + Knauf proposal.
+External wall reference,"Solid brick + plaster, 200 mm",,Baseline S0 from Excel.,EDGE report page 23.
+Concrete strategy,Standard RC,,Baseline S0 from Excel.,EDGE report page 22.

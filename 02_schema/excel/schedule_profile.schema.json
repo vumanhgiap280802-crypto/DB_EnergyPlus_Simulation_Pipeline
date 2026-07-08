@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "excel_schedule_profile",
+  "type": "object",
+  "description": "Row schema for sheet `schedule_profile` in `DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx`. Header row is row 4.",
+  "x_workspace_role": "excel_sheet_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "01_sources/excel/DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx"
+  ],
+  "properties": {
+    "schedule_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `schedule_id` from source data."
+    },
+    "day_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `day_type` from source data."
+    },
+    "hour": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `hour` from source data."
+    },
+    "occupancy_fraction": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `occupancy_fraction` from source data."
+    },
+    "lighting_fraction": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `lighting_fraction` from source data."
+    },
+    "equipment_fraction": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `equipment_fraction` from source data."
+    },
+    "cooling_available_fraction": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `cooling_available_fraction` from source data."
+    },
+    "dhw_fraction": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `dhw_fraction` from source data."
+    },
+    "note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "schedule_id",
+    "day_type",
+    "hour",
+    "occupancy_fraction",
+    "lighting_fraction",
+    "equipment_fraction",
+    "cooling_available_fraction",
+    "dhw_fraction",
+    "note"
+  ],
+  "additionalProperties": false,
+  "x_excel_sheet_name": "schedule_profile",
+  "x_header_row": 4,
+  "x_data_row_count": 24
+}

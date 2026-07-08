@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "batch_registry",
+  "type": "object",
+  "description": "Row schema for 03_registries/batch_registry.csv.",
+  "x_workspace_role": "registry_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "03_registries/batch_registry.csv"
+  ],
+  "properties": {
+    "batch_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `batch_id` from source data."
+    },
+    "model_id": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `model_id` from source data."
+    },
+    "dataset_id": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `dataset_id` from source data."
+    },
+    "mapping_set_id": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `mapping_set_id` from source data."
+    },
+    "batch_path": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `batch_path` from source data."
+    },
+    "status": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `status` from source data."
+    },
+    "notes": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `notes` from source data."
+    }
+  },
+  "required": [
+    "batch_id",
+    "model_id",
+    "dataset_id",
+    "mapping_set_id",
+    "batch_path",
+    "status",
+    "notes"
+  ],
+  "additionalProperties": false
+}

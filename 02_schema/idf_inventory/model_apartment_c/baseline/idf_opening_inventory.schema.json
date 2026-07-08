@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "idf_opening_inventory",
+  "type": "object",
+  "description": "Row schema for 05_models/model_Apartment_C/inventory/baseline/idf_opening_inventory.csv.",
+  "x_workspace_role": "idf_inventory_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "05_models/model_Apartment_C/inventory/baseline/idf_opening_inventory.csv"
+  ],
+  "properties": {
+    "opening_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `opening_name` from source data."
+    },
+    "opening_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `opening_type` from source data."
+    },
+    "construction_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `construction_name` from source data."
+    },
+    "parent_surface_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `parent_surface_name` from source data."
+    }
+  },
+  "required": [
+    "opening_name",
+    "opening_type",
+    "construction_name",
+    "parent_surface_name"
+  ],
+  "additionalProperties": false
+}

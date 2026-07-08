@@ -1,0 +1,2 @@
+case_id,project_id,model_id,dataset_id,apartment_code,unit_type,scenario_id,load_variant,schedule_id,weather_id,status,note
+CH_A_2BR_S0,social_housing_hanoi,model_CAN_HO_A,designbuilder_social_housing_hanoi_input_control,CH-A,2BR,S0,load_CH_A_2BR_S0_excel,res_schedule_excel,VNM_HANOI_IWEC,ready,Zone geometry from IDF; all other model inputs from Excel.

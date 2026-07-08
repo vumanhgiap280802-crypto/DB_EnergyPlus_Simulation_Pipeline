@@ -1,0 +1,2 @@
+case_id,case_name,model_id,dataset_id,mapping_set_id,status,notes
+case_TEMPLATE,Template case,model_TEMPLATE,dataset_TEMPLATE,mapping_set_TEMPLATE,template,Replace this row before running a real case

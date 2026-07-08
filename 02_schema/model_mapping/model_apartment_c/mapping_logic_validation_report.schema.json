@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "mapping_logic_validation_report",
+  "type": "object",
+  "description": "Row schema for 05_models/model_Apartment_C/mappings_model/mapping_logic_validation_report.csv.",
+  "x_workspace_role": "model_mapping_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "05_models/model_Apartment_C/mappings_model/mapping_logic_validation_report.csv"
+  ],
+  "properties": {
+    "status": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `status` from source data."
+    },
+    "check_group": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `check_group` from source data."
+    },
+    "check_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `check_name` from source data."
+    },
+    "source_file": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `source_file` from source data."
+    },
+    "row_count": {
+      "type": [
+        "integer"
+      ],
+      "description": "Column `row_count` from source data."
+    },
+    "message": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `message` from source data."
+    },
+    "details": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `details` from source data."
+    }
+  },
+  "required": [
+    "status",
+    "check_group",
+    "check_name",
+    "source_file",
+    "row_count",
+    "message",
+    "details"
+  ],
+  "additionalProperties": false
+}

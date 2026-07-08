@@ -1,0 +1,6 @@
+model_id,dataset_id,mapping_file,row_count,warning_count,status,built_at
+model_CAN_HO_A,designbuilder_social_housing_hanoi_input_control,zone_mapping.csv,6,0,ready,2026-05-08T15:53:33
+model_CAN_HO_A,designbuilder_social_housing_hanoi_input_control,load_object_mapping.csv,30,0,ready,2026-05-08T15:53:33
+model_CAN_HO_A,designbuilder_social_housing_hanoi_input_control,schedule_mapping.csv,8,0,ready,2026-05-08T15:53:33
+model_CAN_HO_A,designbuilder_social_housing_hanoi_input_control,output_object_mapping.csv,8,5,ready,2026-05-08T15:53:33
+model_CAN_HO_A,designbuilder_social_housing_hanoi_input_control,kpi_mapping_model.csv,8,0,ready,2026-05-08T15:53:33

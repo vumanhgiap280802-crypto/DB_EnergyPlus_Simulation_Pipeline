@@ -1,0 +1,21 @@
+construction_name,object_type,layer_count
+LinearBridgingConstruction,Construction,1
+IRTSurface,Construction,1
+IDF Project external floor - ctn1,Construction,3
+IDF Project external floor - ctn1_Rev,Construction,3
+IDF Project internal floor_Reversed - ctn2,Construction,1
+IDF Project internal floor_Reversed - ctn2_Rev,Construction,1
+IDF IBST_W140_PL15_BR110_PL15 - ctn6,Construction,3
+IDF IBST_W140_PL15_BR110_PL15 - ctn6_Rev,Construction,3
+IDF Project internal door - ctn3,Construction,1
+IDF Project internal door - ctn3_Rev,Construction,1
+IDF IBST_W180_PL15_BR150_PL15 - ctn7,Construction,3
+IDF IBST_W180_PL15_BR150_PL15 - ctn7_Rev,Construction,3
+Project internal door,Construction,1
+Project internal door_Rev,Construction,1
+IDF Project external door - ctn4,Construction,1
+IDF Project external door - ctn4_Rev,Construction,1
+IDF IBST_W250_PL15_BR110_BR110_PL15 - ctn5,Construction,4
+IDF IBST_W250_PL15_BR110_BR110_PL15 - ctn5_Rev,Construction,4
+IDF Perfectly Clear - 1002 wintype4 - 1001,Construction,1
+IDF Perfectly Clear - 1002 wintype3 - 1002,Construction,1

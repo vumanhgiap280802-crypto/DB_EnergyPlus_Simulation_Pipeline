@@ -1,0 +1,40 @@
+{
+  "ids": {
+    "mapping_set_id": "mapping_set_residential_sample", 
+    "case_id": "SAMPLE_1BR_S0", 
+    "run_id": "run_SAMPLE_1BR_S0", 
+    "dataset_id": "dataset_apartment_c_sample", 
+    "batch_id": "batch_20260505_apartment_c_sample", 
+    "model_id": "model_Apartment_C"
+  }, 
+  "workspace_root": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace", 
+  "log_path": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_log.csv", 
+  "hook": "before_energy_idf_generation", 
+  "notes": [
+    "This hook applies only confirmed DesignBuilder API attributes and output flags.", 
+    "Profile schedules are written to DesignBuilder Profiles/Schedules tables when the API exposes writable tables.", 
+    "Schedule links and lighting power are applied to DesignBuilder zones when read-back verification succeeds.", 
+    "Mechanical ventilation, cooling availability, and always-off HVAC schedule links are attempted before IDF generation.", 
+    "Rows that cannot be verified here remain available for IDF patch fallback in before_energy_simulation.py.", 
+    "After SetAttribute succeeds, this hook reads the same attribute back with GetAttribute and compares it with the planned input.", 
+    "Output requests, IAQ, EMS, detailed EnergyPlus objects, and unverified links are still deferred to before_energy_simulation.py."
+  ], 
+  "generated_at": "2026-05-07T12:14:05", 
+  "overall_status": "WARN", 
+  "status_counts": {
+    "VERIFIED": 56, 
+    "APPLIED": 56, 
+    "SKIPPED": 3, 
+    "WARN": 1, 
+    "PASS": 1, 
+    "APPLIED_TO_DESIGNBUILDER_TABLE": 12
+  }, 
+  "active_run": {
+    "active_case_id": "SAMPLE_1BR_S0", 
+    "active_run_id": "run_SAMPLE_1BR_S0", 
+    "active_batch_id": "batch_20260505_apartment_c_sample", 
+    "fail_fast": true, 
+    "mode": "sample", 
+    "workspace_stage": "engine_build"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "output_mapping",
+  "type": "object",
+  "description": "Row schema for 04_data_library/datasets/dataset_apartment_c_sample/normalized/output_mapping.csv.",
+  "x_workspace_role": "dataset_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "04_data_library/datasets/dataset_apartment_c_sample/normalized/output_mapping.csv"
+  ],
+  "properties": {
+    "object_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `object_type` from source data."
+    },
+    "key_value": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `key_value` from source data."
+    },
+    "variable_or_option": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `variable_or_option` from source data."
+    },
+    "frequency": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `frequency` from source data."
+    },
+    "required": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `required` from source data."
+    },
+    "idf_current_status": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `idf_current_status` from source data."
+    },
+    "script_action": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `script_action` from source data."
+    },
+    "note": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "object_type",
+    "key_value",
+    "variable_or_option",
+    "frequency",
+    "required",
+    "idf_current_status",
+    "script_action",
+    "note"
+  ],
+  "additionalProperties": false
+}

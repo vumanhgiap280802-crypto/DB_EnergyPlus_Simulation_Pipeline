@@ -1,0 +1,13 @@
+{
+  "dataset_id": "dataset_TEMPLATE",
+  "model_id": "model_TEMPLATE",
+  "source_file": "",
+  "scope": "template",
+  "case_id": "case_TEMPLATE",
+  "status": "template",
+  "notes": [
+    "Copy this folder to create a real dataset.",
+    "Replace TEMPLATE values before using the dataset in a run.",
+    "Register the copied dataset in 03_registries/dataset_registry.csv."
+  ]
+}

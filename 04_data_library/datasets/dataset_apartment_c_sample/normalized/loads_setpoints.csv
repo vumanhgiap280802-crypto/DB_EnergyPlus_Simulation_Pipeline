@@ -1,0 +1,5 @@
+load_variant,unit_type,zone_group,idf_zone_name,target_people_per_zone,people_per_m2,lighting_w_m2,equipment_w_m2,infiltration_ach,infiltration_flow_m3s,fresh_air_l_s_person,heating_setpoint_c,cooling_setpoint_c,schedule_id,note
+load_1br_s0_idf_adapted,1BR,service_pb,BLOCK1:APARTMENTXCXPB,0,0,4,2,0.5,0.0029976,0,20,26,res_weekday_sample,PB zone from IDF; keep low equipment for sample.
+load_1br_s0_idf_adapted,1BR,living_bedroom,BLOCK1:APARTMENTXCXPNXPK,1,0.052016,4,4,0.5,0.0088114,7.5,20,26,res_weekday_sample,Main 1BR zone; 1 person distributed here to fit IDF area.
+load_1br_s0_idf_adapted,1BR,bathroom_wc,BLOCK1:APARTMENTXCXWCX01,0,0,2,0,0.5,0.0016138,0,20,26,res_weekday_sample,Set people/equipment to zero; simple light load only.
+load_1br_s0_idf_adapted,1BR,logia,BLOCK1:APARTMENTXCXLOGIA,0,0,0,0,0.5,0.0015939,0,,,res_weekday_sample,Semi-outdoor/logia; zero internal load for sample.

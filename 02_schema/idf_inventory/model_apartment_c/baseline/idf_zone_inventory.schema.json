@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "idf_zone_inventory",
+  "type": "object",
+  "description": "Row schema for 05_models/model_Apartment_C/inventory/baseline/idf_zone_inventory.csv.",
+  "x_workspace_role": "idf_inventory_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "05_models/model_Apartment_C/inventory/baseline/idf_zone_inventory.csv"
+  ],
+  "properties": {
+    "idf_zone_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `idf_zone_name` from source data."
+    }
+  },
+  "required": [
+    "idf_zone_name"
+  ],
+  "additionalProperties": false
+}

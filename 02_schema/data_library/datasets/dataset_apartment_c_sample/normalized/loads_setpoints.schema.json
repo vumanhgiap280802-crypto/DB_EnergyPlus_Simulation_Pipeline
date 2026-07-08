@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "loads_setpoints",
+  "type": "object",
+  "description": "Row schema for 04_data_library/datasets/dataset_apartment_c_sample/normalized/loads_setpoints.csv.",
+  "x_workspace_role": "dataset_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "04_data_library/datasets/dataset_apartment_c_sample/normalized/loads_setpoints.csv"
+  ],
+  "properties": {
+    "load_variant": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `load_variant` from source data."
+    },
+    "unit_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `unit_type` from source data."
+    },
+    "zone_group": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `zone_group` from source data."
+    },
+    "idf_zone_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `idf_zone_name` from source data."
+    },
+    "target_people_per_zone": {
+      "type": [
+        "integer"
+      ],
+      "description": "Column `target_people_per_zone` from source data."
+    },
+    "people_per_m2": {
+      "type": [
+        "number"
+      ],
+      "description": "Column `people_per_m2` from source data."
+    },
+    "lighting_w_m2": {
+      "type": [
+        "integer"
+      ],
+      "description": "Column `lighting_w_m2` from source data."
+    },
+    "equipment_w_m2": {
+      "type": [
+        "integer"
+      ],
+      "description": "Column `equipment_w_m2` from source data."
+    },
+    "infiltration_ach": {
+      "type": [
+        "number"
+      ],
+      "description": "Column `infiltration_ach` from source data."
+    },
+    "infiltration_flow_m3s": {
+      "type": [
+        "number"
+      ],
+      "description": "Column `infiltration_flow_m3s` from source data."
+    },
+    "fresh_air_l_s_person": {
+      "type": [
+        "number"
+      ],
+      "description": "Column `fresh_air_l_s_person` from source data."
+    },
+    "heating_setpoint_c": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Column `heating_setpoint_c` from source data."
+    },
+    "cooling_setpoint_c": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Column `cooling_setpoint_c` from source data."
+    },
+    "schedule_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `schedule_id` from source data."
+    },
+    "note": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "load_variant",
+    "unit_type",
+    "zone_group",
+    "idf_zone_name",
+    "target_people_per_zone",
+    "people_per_m2",
+    "lighting_w_m2",
+    "equipment_w_m2",
+    "infiltration_ach",
+    "infiltration_flow_m3s",
+    "fresh_air_l_s_person",
+    "heating_setpoint_c",
+    "cooling_setpoint_c",
+    "schedule_id",
+    "note"
+  ],
+  "additionalProperties": false
+}

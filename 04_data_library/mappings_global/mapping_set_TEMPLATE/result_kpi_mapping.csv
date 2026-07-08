@@ -1,0 +1,2 @@
+kpi_id,source_type,source_name,aggregation,source_unit,target_unit,conversion_factor,note
+kpi_TEMPLATE,,,,,,,Replace this row with a real KPI mapping

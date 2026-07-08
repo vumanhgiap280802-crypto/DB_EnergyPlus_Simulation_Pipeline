@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "parameter_mapping",
+  "type": "object",
+  "description": "Row schema for 04_data_library/datasets/dataset_apartment_c_sample/normalized/parameter_mapping.csv.",
+  "x_workspace_role": "dataset_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "04_data_library/datasets/dataset_apartment_c_sample/normalized/parameter_mapping.csv"
+  ],
+  "properties": {
+    "patch_order": {
+      "type": [
+        "integer"
+      ],
+      "description": "Column `patch_order` from source data."
+    },
+    "data_sheet": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `data_sheet` from source data."
+    },
+    "data_key": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `data_key` from source data."
+    },
+    "target_object_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `target_object_type` from source data."
+    },
+    "target_object_lookup": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `target_object_lookup` from source data."
+    },
+    "target_field_or_action": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `target_field_or_action` from source data."
+    },
+    "method": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `method` from source data."
+    },
+    "required": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `required` from source data."
+    },
+    "note": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "patch_order",
+    "data_sheet",
+    "data_key",
+    "target_object_type",
+    "target_object_lookup",
+    "target_field_or_action",
+    "method",
+    "required",
+    "note"
+  ],
+  "additionalProperties": false
+}

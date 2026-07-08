@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "excel_zone_mapping",
+  "type": "object",
+  "description": "Row schema for sheet `zone_mapping` in `DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx`. Header row is row 4.",
+  "x_workspace_role": "excel_sheet_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "01_sources/excel/DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx"
+  ],
+  "properties": {
+    "model_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `model_id` from source data."
+    },
+    "unit_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `unit_type` from source data."
+    },
+    "zone_group": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `zone_group` from source data."
+    },
+    "zone_function": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `zone_function` from source data."
+    },
+    "idf_zone_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `idf_zone_name` from source data."
+    },
+    "floor_area_m2": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `floor_area_m2` from source data."
+    },
+    "volume_m3": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `volume_m3` from source data."
+    },
+    "apply_people": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `apply_people` from source data."
+    },
+    "apply_lights": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `apply_lights` from source data."
+    },
+    "apply_equipment": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `apply_equipment` from source data."
+    },
+    "apply_infiltration": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `apply_infiltration` from source data."
+    },
+    "apply_setpoint": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `apply_setpoint` from source data."
+    },
+    "note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "model_id",
+    "unit_type",
+    "zone_group",
+    "zone_function",
+    "idf_zone_name",
+    "floor_area_m2",
+    "volume_m3",
+    "apply_people",
+    "apply_lights",
+    "apply_equipment",
+    "apply_infiltration",
+    "apply_setpoint",
+    "note"
+  ],
+  "additionalProperties": false,
+  "x_excel_sheet_name": "zone_mapping",
+  "x_header_row": 4,
+  "x_data_row_count": 4
+}

@@ -1,0 +1,4 @@
+batch_id,model_id,dataset_id,mapping_set_id,batch_path,status,notes
+batch_20260505_apartment_c_sample,model_Apartment_C,dataset_apartment_c_sample,mapping_set_residential_sample,07_runs/batch_20260505_apartment_c_sample,ready,Batch folder created for current sample case SAMPLE_1BR_S0; waiting for engine/simulation run
+batch_CH_A_S0_single_validation,model_CAN_HO_A,designbuilder_social_housing_hanoi_input_control,mapping_set_residential_sample,07_runs/batch_CH_A_S0_single_validation,ready,Batch for CH_A_2BR_S0 model and Excel dataset
+batch_TEMPLATE,,,,07_runs/batch_TEMPLATE,template,Template batch folder; copy or replace with a real batch id before running

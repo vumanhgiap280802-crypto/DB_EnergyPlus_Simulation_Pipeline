@@ -1,0 +1,19 @@
+case_id,run_id,check_name,target,status,value,message
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,source_folder_exists,C:\Users\ASUS\AppData\Local\DesignBuilder\EnergyPlus,PASS,C:\Users\ASUS\AppData\Local\DesignBuilder\EnergyPlus,EnergyPlus output folder exists.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,source_file_exists,eplusout.sql,PASS,eplusout.sql,Source file exists.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,source_file_exists,eplustbl.csv,PASS,eplustbl.csv,Source file exists.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,source_file_exists,eplusout.err,PASS,eplusout.err,Source file exists.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,source_file_exists,eplusout.end,PASS,eplusout.end,Source file exists.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,sqlite_freshness,eplusout.sql,PASS,2026-05-07T12:14:19,eplusout.sql timestamp matches the current simulation output window.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,idf_output_sqlite,in.idf,PASS,1,Current in.idf contains exactly one Output:SQLite object.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,fatal_count,eplusout.err,PASS,0,No fatal errors.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,severe_count,eplusout.err,PASS,0,No severe errors.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,warning_count,eplusout.err,PASS,35,Warnings should be reviewed but do not fail this run.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,kpi_calculated,electricity_facility_kwh,PASS,684.39055995,Calculated from 1 SQL rows.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,kpi_calculated,lighting_kwh,PASS,303.41523995,Calculated from 1 SQL rows.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,kpi_calculated,equipment_kwh,PASS,380.97532,Calculated from 1 SQL rows.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,kpi_calculated,eui_kwh_m2,PASS,20.88861976,Calculated from electricity_facility_kwh divided by SQL floor area 32.7638 m2.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,kpi_calculated,max_operative_temp_c,PASS,47.63185369,Calculated from 35040 SQL rows.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,kpi_calculated,max_cooling_rate_kw,PASS,4.12687792,Calculated from 35040 SQL rows.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,kpi_calculated,fatal_count,PASS,0,Counted Fatal messages in eplusout.err.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,kpi_calculated,severe_count,PASS,0,Counted Severe messages in eplusout.err.

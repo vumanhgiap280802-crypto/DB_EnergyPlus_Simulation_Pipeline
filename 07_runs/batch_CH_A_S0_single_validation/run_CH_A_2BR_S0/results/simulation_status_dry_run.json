@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-05-12T16:46:33",
+  "hook": "after_energy_simulation",
+  "overall_status": "PASS",
+  "status_counts": {
+    "PASS": 6,
+    "DRY_RUN": 4
+  },
+  "source_dir": "C:\\Users\\ASUS\\AppData\\Local\\DesignBuilder\\EnergyPlus",
+  "results_path": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/results",
+  "source_output_mtimes": {
+    "eplusout.sql": "2026-05-09T17:11:30",
+    "eplustbl.csv": "2026-05-12T13:36:28",
+    "eplusout.err": "2026-05-12T13:36:29",
+    "eplusout.end": "2026-05-12T13:36:29",
+    "in.idf": "2026-05-12T16:17:07"
+  },
+  "dry_run": true
+}

@@ -1,0 +1,62 @@
+timestamp,hook,category,target,action,status,value,unit,message
+2026-05-08T13:55:18,before_energy_idf_generation,hook,07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated,load_apply_plan,WARN,,,Loaded apply plan for case SAMPLE_1BR_S0.
+2026-05-08T13:55:18,before_energy_idf_generation,designbuilder_api,api_environment,detect,DRY_RUN,,,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,schedule_db_table,res_weekday_sample_occupancy,create_or_update_schedule_profile_table,DRY_RUN,,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,schedule_db_table,res_weekday_sample_lighting,create_or_update_schedule_profile_table,DRY_RUN,,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,schedule_db_table,res_weekday_sample_equipment,create_or_update_schedule_profile_table,DRY_RUN,,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,schedule_db_table,res_weekday_sample_cooling_availability,create_or_update_schedule_profile_table,DRY_RUN,,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,schedule_db_table,res_weekday_sample_dhw,create_or_update_schedule_profile_table,DRY_RUN,,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,schedule_db_table,DBWS_Always_Off,create_or_update_schedule_profile_table,DRY_RUN,,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_load,BLOCK1:APARTMENTXCXPB,SetAttribute:OccupancyValue,DRY_RUN,0,people/m2,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,lighting_power,BLOCK1:APARTMENTXCXPB General lighting,SetAttribute:FluorescentLightingValue,DRY_RUN,4,W/m2,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_load,BLOCK1:APARTMENTXCXPB,SetAttribute:EquipmentValue,DRY_RUN,2,W/m2,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_load,BLOCK1:APARTMENTXCXPB,SetAttribute:InfiltrationValue,DRY_RUN,0.5,ACH,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_load,BLOCK1:APARTMENTXCXPB,SetAttribute:MinFreshAir,DRY_RUN,0,L/s-person,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_load,BLOCK1:APARTMENTXCXPNXPK,SetAttribute:OccupancyValue,DRY_RUN,0.052016,people/m2,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,lighting_power,BLOCK1:APARTMENTXCXPNXPK General lighting,SetAttribute:FluorescentLightingValue,DRY_RUN,4,W/m2,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_load,BLOCK1:APARTMENTXCXPNXPK,SetAttribute:EquipmentValue,DRY_RUN,4,W/m2,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_load,BLOCK1:APARTMENTXCXPNXPK,SetAttribute:InfiltrationValue,DRY_RUN,0.5,ACH,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_load,BLOCK1:APARTMENTXCXPNXPK,SetAttribute:MinFreshAir,DRY_RUN,7.5,L/s-person,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_load,BLOCK1:APARTMENTXCXWCX01,SetAttribute:OccupancyValue,DRY_RUN,0,people/m2,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,lighting_power,BLOCK1:APARTMENTXCXWCX01 General lighting,SetAttribute:FluorescentLightingValue,DRY_RUN,2,W/m2,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_load,BLOCK1:APARTMENTXCXWCX01,SetAttribute:EquipmentValue,DRY_RUN,0,W/m2,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_load,BLOCK1:APARTMENTXCXWCX01,SetAttribute:InfiltrationValue,DRY_RUN,0.5,ACH,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_load,BLOCK1:APARTMENTXCXWCX01,SetAttribute:MinFreshAir,DRY_RUN,0,L/s-person,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_load,BLOCK1:APARTMENTXCXLOGIA,SetAttribute:OccupancyValue,DRY_RUN,0,people/m2,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,lighting_power,BLOCK1:APARTMENTXCXLOGIA General lighting,SetAttribute:FluorescentLightingValue,DRY_RUN,0,W/m2,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_load,BLOCK1:APARTMENTXCXLOGIA,SetAttribute:EquipmentValue,DRY_RUN,0,W/m2,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_load,BLOCK1:APARTMENTXCXLOGIA,SetAttribute:InfiltrationValue,DRY_RUN,0.5,ACH,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_load,BLOCK1:APARTMENTXCXLOGIA,SetAttribute:MinFreshAir,DRY_RUN,0,L/s-person,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXPB:res_weekday_sample_occupancy,SetAttribute:OccupancySchedule,DRY_RUN,res_weekday_sample_occupancy,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXPNXPK:res_weekday_sample_occupancy,SetAttribute:OccupancySchedule,DRY_RUN,res_weekday_sample_occupancy,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXWCX01:res_weekday_sample_occupancy,SetAttribute:OccupancySchedule,DRY_RUN,res_weekday_sample_occupancy,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXLOGIA:res_weekday_sample_occupancy,SetAttribute:OccupancySchedule,DRY_RUN,res_weekday_sample_occupancy,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXPB:res_weekday_sample_lighting,SetAttribute:FluorescentLightingSchedule,DRY_RUN,res_weekday_sample_lighting,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXPNXPK:res_weekday_sample_lighting,SetAttribute:FluorescentLightingSchedule,DRY_RUN,res_weekday_sample_lighting,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXWCX01:res_weekday_sample_lighting,SetAttribute:FluorescentLightingSchedule,DRY_RUN,res_weekday_sample_lighting,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXLOGIA:res_weekday_sample_lighting,SetAttribute:FluorescentLightingSchedule,DRY_RUN,res_weekday_sample_lighting,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXPB:res_weekday_sample_equipment,SetAttribute:EquipmentSchedule,DRY_RUN,res_weekday_sample_equipment,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXPNXPK:res_weekday_sample_equipment,SetAttribute:EquipmentSchedule,DRY_RUN,res_weekday_sample_equipment,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXWCX01:res_weekday_sample_equipment,SetAttribute:EquipmentSchedule,DRY_RUN,res_weekday_sample_equipment,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXLOGIA:res_weekday_sample_equipment,SetAttribute:EquipmentSchedule,DRY_RUN,res_weekday_sample_equipment,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,res_weekday_sample_cooling_availability,skip_template_aware_schedule,SKIPPED,res_weekday_sample_cooling_availability,fraction,This schedule is applied through a verified zone attribute later in this hook.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXPB:res_weekday_sample_dhw,SetAttribute:DHWSchedule,DRY_RUN,res_weekday_sample_dhw,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXPNXPK:res_weekday_sample_dhw,SetAttribute:DHWSchedule,DRY_RUN,res_weekday_sample_dhw,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXWCX01:res_weekday_sample_dhw,SetAttribute:DHWSchedule,DRY_RUN,res_weekday_sample_dhw,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXLOGIA:res_weekday_sample_dhw,SetAttribute:DHWSchedule,DRY_RUN,res_weekday_sample_dhw,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,setpoint,BLOCK1:APARTMENTXCXPB,set_existing_setpoint_schedule,DRY_RUN,20,C,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,setpoint,BLOCK1:APARTMENTXCXPB,set_existing_setpoint_schedule,DRY_RUN,26,C,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,setpoint,BLOCK1:APARTMENTXCXPNXPK,set_existing_setpoint_schedule,DRY_RUN,20,C,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,setpoint,BLOCK1:APARTMENTXCXPNXPK,set_existing_setpoint_schedule,DRY_RUN,26,C,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,setpoint,BLOCK1:APARTMENTXCXWCX01,set_existing_setpoint_schedule,DRY_RUN,20,C,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,setpoint,BLOCK1:APARTMENTXCXWCX01,set_existing_setpoint_schedule,DRY_RUN,26,C,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,setpoint,BLOCK1:APARTMENTXCXLOGIA,set_existing_setpoint_schedule,SKIPPED,,C,No target setpoint value for this zone.
+2026-05-08T13:55:18,before_energy_idf_generation,setpoint,BLOCK1:APARTMENTXCXLOGIA,set_existing_setpoint_schedule,SKIPPED,,C,No target setpoint value for this zone.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXPNXPK:res_weekday_sample_occupancy,SetAttribute:MechanicalVentilationSchedule,DRY_RUN,res_weekday_sample_occupancy,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXPB:res_weekday_sample_cooling_availability,SetAttribute:ChillerSchedule,DRY_RUN,res_weekday_sample_cooling_availability,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXPNXPK:res_weekday_sample_cooling_availability,SetAttribute:ChillerSchedule,DRY_RUN,res_weekday_sample_cooling_availability,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXWCX01:res_weekday_sample_cooling_availability,SetAttribute:ChillerSchedule,DRY_RUN,res_weekday_sample_cooling_availability,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXLOGIA:DBWS_Always_Off,SetAttribute:ChillerSchedule,DRY_RUN,DBWS_Always_Off,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,zone_schedule_link,BLOCK1:APARTMENTXCXLOGIA:DBWS_Always_Off,SetAttribute:BoilerSchedule,DRY_RUN,DBWS_Always_Off,fraction,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,hvac_mode,BLOCK1:APARTMENTXCXLOGIA,SetAttribute:HeatingOn,DRY_RUN,0,,DesignBuilder API is not available.
+2026-05-08T13:55:18,before_energy_idf_generation,hvac_mode,BLOCK1:APARTMENTXCXLOGIA,SetAttribute:ActiveCoolingOn,DRY_RUN,0,,DesignBuilder API is not available.

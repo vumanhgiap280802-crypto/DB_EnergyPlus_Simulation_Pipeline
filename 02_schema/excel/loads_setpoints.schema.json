@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "excel_loads_setpoints",
+  "type": "object",
+  "description": "Row schema for sheet `loads_setpoints` in `DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx`. Header row is row 4.",
+  "x_workspace_role": "excel_sheet_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "01_sources/excel/DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx"
+  ],
+  "properties": {
+    "load_variant": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `load_variant` from source data."
+    },
+    "unit_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `unit_type` from source data."
+    },
+    "zone_group": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `zone_group` from source data."
+    },
+    "idf_zone_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `idf_zone_name` from source data."
+    },
+    "target_people_per_zone": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `target_people_per_zone` from source data."
+    },
+    "people_per_m2": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `people_per_m2` from source data."
+    },
+    "lighting_w_m2": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `lighting_w_m2` from source data."
+    },
+    "equipment_w_m2": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `equipment_w_m2` from source data."
+    },
+    "infiltration_ach": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `infiltration_ach` from source data."
+    },
+    "infiltration_flow_m3s": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `infiltration_flow_m3s` from source data."
+    },
+    "fresh_air_l_s_person": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `fresh_air_l_s_person` from source data."
+    },
+    "heating_setpoint_c": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `heating_setpoint_c` from source data."
+    },
+    "cooling_setpoint_c": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `cooling_setpoint_c` from source data."
+    },
+    "schedule_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `schedule_id` from source data."
+    },
+    "note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "load_variant",
+    "unit_type",
+    "zone_group",
+    "idf_zone_name",
+    "target_people_per_zone",
+    "people_per_m2",
+    "lighting_w_m2",
+    "equipment_w_m2",
+    "infiltration_ach",
+    "infiltration_flow_m3s",
+    "fresh_air_l_s_person",
+    "heating_setpoint_c",
+    "cooling_setpoint_c",
+    "schedule_id",
+    "note"
+  ],
+  "additionalProperties": false,
+  "x_excel_sheet_name": "loads_setpoints",
+  "x_header_row": 4,
+  "x_data_row_count": 4
+}

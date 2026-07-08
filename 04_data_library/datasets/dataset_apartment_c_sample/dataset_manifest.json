@@ -1,0 +1,13 @@
+{
+  "dataset_id": "dataset_apartment_c_sample",
+  "model_id": "model_Apartment_C",
+  "source_file": "01_sources/excel/DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx",
+  "scope": "sample",
+  "case_id": "SAMPLE_1BR_S0",
+  "status": "ready",
+  "notes": [
+    "Initial dataset folder for Apartment_C sample data.",
+    "source_snapshot stores copied source files used to create normalized data.",
+    "normalized, cases, and validation are populated by importer/validation scripts."
+  ]
+}

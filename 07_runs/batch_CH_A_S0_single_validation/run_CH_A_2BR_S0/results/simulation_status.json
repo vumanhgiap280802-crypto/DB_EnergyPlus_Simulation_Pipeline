@@ -1,0 +1,59 @@
+{
+  "error_counts": {
+    "Severe": 0, 
+    "Fatal": 0, 
+    "Warning": 42
+  }, 
+  "ids": {
+    "mapping_set_id": "mapping_set_residential_sample", 
+    "case_id": "CH_A_2BR_S0", 
+    "run_id": "run_CH_A_2BR_S0", 
+    "dataset_id": "designbuilder_social_housing_hanoi_input_control", 
+    "batch_id": "batch_CH_A_S0_single_validation", 
+    "model_id": "model_CAN_HO_A"
+  }, 
+  "raw_outputs": {
+    "eplusout.end": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/results/eplusout.end", 
+    "eplustbl.csv": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/results/eplustbl.csv", 
+    "eplusout.err": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/results/eplusout.err", 
+    "eplusout.sql": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/results/eplusout.sql"
+  }, 
+  "source_output_mtimes": {
+    "eplusout.sql": "2026-05-09T17:11:30", 
+    "eplusout.end": "2026-05-09T17:11:30", 
+    "in.idf": "2026-05-09T17:11:17", 
+    "eplustbl.csv": "2026-05-09T17:11:30", 
+    "eplusout.err": "2026-05-09T17:11:30"
+  }, 
+  "results_path": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/results", 
+  "overall_status": "PASS", 
+  "source_dir": "C:\\Users\\ASUS\\AppData\\Local\\DesignBuilder\\EnergyPlus", 
+  "generated_at": "2026-05-09T17:11:46", 
+  "status_counts": {
+    "PASS": 32, 
+    "COPIED": 4
+  }, 
+  "sql_is_fresh": true, 
+  "current_idf_output_sqlite_count": 1, 
+  "workspace_root": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace", 
+  "hook": "after_energy_simulation", 
+  "outputs": {
+    "eplustbl_normalized": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/results/eplustbl_normalized.csv", 
+    "eplusout_err_messages": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/results/eplusout_err_messages.csv", 
+    "kpi_summary": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/results/kpi_summary.csv", 
+    "sql_output_dictionary": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/results/sql_output_dictionary.csv", 
+    "result_validation_report": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/results/result_validation_report.csv"
+  }, 
+  "active_run": {
+    "active_case_id": "CH_A_2BR_S0", 
+    "active_run_id": "run_CH_A_2BR_S0", 
+    "active_batch_id": "batch_CH_A_S0_single_validation", 
+    "notes": [
+      "This file tells DesignBuilder hooks and engine scripts which batch/case/run to use.", 
+      "Do not store case data here; read case data from registries, data library, model inventory, and mappings."
+    ], 
+    "fail_fast": true, 
+    "mode": "single_case_validation", 
+    "workspace_stage": "engine_build"
+  }
+}

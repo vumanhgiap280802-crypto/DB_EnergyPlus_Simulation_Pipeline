@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "idf_diff_summary",
+  "type": "object",
+  "description": "Row schema for 05_models/model_Apartment_C/inventory/baseline/comparison/idf_diff_summary.csv.",
+  "x_workspace_role": "idf_inventory_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "05_models/model_Apartment_C/inventory/baseline/comparison/idf_diff_summary.csv"
+  ],
+  "properties": {
+    "check_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `check_name` from source data."
+    },
+    "inventory_file": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `inventory_file` from source data."
+    },
+    "left_count": {
+      "type": [
+        "integer"
+      ],
+      "description": "Column `left_count` from source data."
+    },
+    "right_count": {
+      "type": [
+        "integer"
+      ],
+      "description": "Column `right_count` from source data."
+    },
+    "count_delta": {
+      "type": [
+        "integer"
+      ],
+      "description": "Column `count_delta` from source data."
+    },
+    "status": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `status` from source data."
+    }
+  },
+  "required": [
+    "check_name",
+    "inventory_file",
+    "left_count",
+    "right_count",
+    "count_delta",
+    "status"
+  ],
+  "additionalProperties": false
+}

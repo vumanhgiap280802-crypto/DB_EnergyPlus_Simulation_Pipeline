@@ -1,0 +1,40 @@
+{
+  "created_at": "2026-05-12T16:46:16",
+  "overall_status": "PASS",
+  "case_id": "CH_A_2BR_S0",
+  "batch_id": "batch_CH_A_S0_single_validation",
+  "run_id": "run_CH_A_2BR_S0",
+  "bridge_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\03_registries\\geometry_case_bridge.csv",
+  "source_manifest": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Xu ly data\\DB_IDF_Workspace\\5_output\\apartment_a_new\\reports\\idf_handoff_manifest.json",
+  "copied_manifest": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_CH_A_S0_single_validation\\run_CH_A_2BR_S0\\generated\\idf_handoff_manifest.json",
+  "source_idf": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Xu ly data\\DB_IDF_Workspace\\5_output\\apartment_a_new\\idf\\Apartment_A_New_generated_from_bundle.idf",
+  "copied_idf": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_CH_A_S0_single_validation\\run_CH_A_2BR_S0\\generated\\geometry_input.idf",
+  "copied_idf_sha256": "f1557882f36db6a9186c2a81070d05825c5354b815146f60a2612c771a32121e",
+  "checks": [
+    {
+      "name": "case_id",
+      "status": "PASS",
+      "message": "Manifest case_id must match active_run case_id."
+    },
+    {
+      "name": "geometry_project_id",
+      "status": "PASS",
+      "message": "Manifest geometry_project_id must match bridge."
+    },
+    {
+      "name": "model_id",
+      "status": "PASS",
+      "message": "Manifest model_id must match bridge."
+    },
+    {
+      "name": "idf_exists",
+      "status": "PASS",
+      "message": "Source IDF must exist: C:\\Users\\ASUS\\Desktop\\Design Builder\\Xu ly data\\DB_IDF_Workspace\\5_output\\apartment_a_new\\idf\\Apartment_A_New_generated_from_bundle.idf"
+    },
+    {
+      "name": "idf_sha256",
+      "status": "PASS",
+      "message": "Source IDF checksum must match manifest."
+    }
+  ]
+}

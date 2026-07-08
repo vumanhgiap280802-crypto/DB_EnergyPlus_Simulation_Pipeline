@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "result_kpi_mapping",
+  "type": "object",
+  "description": "Shared row schema for result_kpi_mapping.",
+  "x_workspace_role": "global_mapping_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "04_data_library/mappings_global/mapping_set_residential_sample/result_kpi_mapping.csv",
+    "04_data_library/mappings_global/mapping_set_TEMPLATE/result_kpi_mapping.csv"
+  ],
+  "properties": {
+    "kpi_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `kpi_id` from source data."
+    },
+    "source_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `source_type` from source data."
+    },
+    "source_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `source_name` from source data."
+    },
+    "aggregation": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `aggregation` from source data."
+    },
+    "source_unit": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `source_unit` from source data."
+    },
+    "target_unit": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `target_unit` from source data."
+    },
+    "conversion_factor": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `conversion_factor` from source data."
+    },
+    "note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "kpi_id",
+    "source_type",
+    "source_name",
+    "aggregation",
+    "source_unit",
+    "target_unit",
+    "conversion_factor",
+    "note"
+  ],
+  "additionalProperties": false
+}

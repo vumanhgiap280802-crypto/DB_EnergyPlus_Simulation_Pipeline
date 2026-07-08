@@ -1,0 +1,6 @@
+case_id,run_id,check_name,target,status,value,message
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,source_folder_exists,C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_20260505_apartment_c_sample\run_SAMPLE_1BR_S0\results,PASS,C:\Users\ASUS\Desktop\Design Builder\Script\DB_Generic_Simulation_Workspace\07_runs\batch_20260505_apartment_c_sample\run_SAMPLE_1BR_S0\results,EnergyPlus output folder exists.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,source_file_exists,eplusout.sql,PASS,eplusout.sql,Source file exists.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,source_file_exists,eplustbl.csv,PASS,eplustbl.csv,Source file exists.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,source_file_exists,eplusout.err,PASS,eplusout.err,Source file exists.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,source_file_exists,eplusout.end,PASS,eplusout.end,Source file exists.

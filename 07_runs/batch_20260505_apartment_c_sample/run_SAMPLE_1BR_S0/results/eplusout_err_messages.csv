@@ -1,0 +1,36 @@
+case_id,run_id,line_number,severity,message
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,2,Warning,Timestep: Requested number (2) is less than the suggested minimum of 4.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,5,Warning,GetSurfaceData: Entered Zone Floor Areas differ from calculated Zone Floor Area(s).
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,8,Warning,Entered Zone Volumes differ from calculated zone volume(s).
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,10,Warning,CheckUsedConstructions: There are 7 nominally unused constructions in input.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,12,Warning,"GetInternalHeatGains: People=""PEOPLE BLOCK1:APARTMENTXCXPNXPK"" has comfort related schedules but no thermal comfort model selected."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,16,Warning,Calculated design cooling load for zone=BLOCK1:APARTMENTXCXLOGIA is zero.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,18,Warning,Calculated design heating load for zone=BLOCK1:APARTMENTXCXLOGIA is zero.
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,20,Warning,"Calculated partial vapor pressure is greater than the barometric pressure, so that calculated humidity ratio is invalid (PsyWFnTdpPb)."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,24,Warning,Temperature out of range [-100. to 200.] (PsyPsatFnTemp)
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,27,Warning,InitPurchasedAir: In ZoneHVAC:IdealLoadsAirSystem = BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,31,Warning,SizePurchasedAir: In ZoneHVAC:IdealLoadsAirSystem = BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,35,Warning,InitPurchasedAir: In ZoneHVAC:IdealLoadsAirSystem = BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,39,Warning,SizePurchasedAir: In ZoneHVAC:IdealLoadsAirSystem = BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,43,Warning,"Output:Meter: invalid Key Name=""NATURALGAS:FACILITY"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,44,Warning,"Output:Meter: invalid Key Name=""NATURALGAS:FACILITY"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,45,Warning,"Output:Meter: invalid Key Name=""NATURALGAS:FACILITY"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,46,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPB#07:INTERIOREQUIPMENT*"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,47,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPNXPK#07:INTERIOREQUIPMENT*"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,48,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXWCX01#07:INTERIOREQUIPMENT*"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,49,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXLOGIA#07:INTERIOREQUIPMENT*"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,50,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXLOGIA#GENERALLIGHTS*"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,51,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPB#07:INTERIOREQUIPMENT*"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,52,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPNXPK#07:INTERIOREQUIPMENT*"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,53,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXWCX01#07:INTERIOREQUIPMENT*"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,54,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXLOGIA#07:INTERIOREQUIPMENT*"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,55,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXLOGIA#GENERALLIGHTS*"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,56,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPB#07:INTERIOREQUIPMENT*"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,57,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPNXPK#07:INTERIOREQUIPMENT*"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,58,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXWCX01#07:INTERIOREQUIPMENT*"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,59,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXLOGIA#07:INTERIOREQUIPMENT*"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,60,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXLOGIA#GENERALLIGHTS*"" - not found."
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,69,Warning,Processing Monthly Tabular Reports: Variable names not valid for this simulation
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,72,Warning,The following Report Variables were requested but not generated -- check.rdd file
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,121,Warning,Entered Humidity Ratio invalid (PsyWFnTdpPb)
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,127,Warning,Temperature out of range [-100. to 200.] (PsyPsatFnTemp)

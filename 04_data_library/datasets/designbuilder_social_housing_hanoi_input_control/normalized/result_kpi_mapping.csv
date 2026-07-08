@@ -1,0 +1,10 @@
+﻿kpi_name,source_file,source_type,key_value,variable_or_meter,frequency,aggregation,unit_in,unit_out,conversion,note
+electricity_facility_kwh,eplusout.sql,Meter,,Electricity:Facility,RunPeriod,sum,J,kWh,/3600000,Main energy KPI.
+lighting_kwh,eplusout.sql,Meter,,InteriorLights:Electricity,RunPeriod,sum,J,kWh,/3600000,Lighting end use.
+equipment_kwh,eplusout.sql,Meter,,InteriorEquipment:Electricity,RunPeriod,sum,J,kWh,/3600000,Equipment end use.
+eui_kwh_m2,calculated,KPI,,electricity_facility_kwh / idf_total_floor_area,Annual,divide,kWh and mÂ²,kWh/mÂ²,energy / 32.7638,Use IDF total floor area for sample.
+max_operative_temp_c,eplusout.sql,Variable,*,Zone Operative Temperature,Hourly,max,C,C,none,Debug thermal output.
+max_cooling_rate_kw,eplusout.sql,Variable,*,Zone Ideal Loads Supply Air Total Cooling Rate,Hourly,max,W,kW,/1000,Optional; output requested hourly.
+fatal_count,eplusout.err,ErrorLog,,Fatal,n/a,count,count,count,none,Pass/fail validation.
+severe_count,eplusout.err,ErrorLog,,Severe,n/a,count,count,count,none,Review required if >0.
+

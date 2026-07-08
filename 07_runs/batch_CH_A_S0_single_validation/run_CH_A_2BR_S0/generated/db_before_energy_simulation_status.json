@@ -1,0 +1,36 @@
+{
+  "ids": {
+    "mapping_set_id": "mapping_set_residential_sample", 
+    "case_id": "CH_A_2BR_S0", 
+    "run_id": "run_CH_A_2BR_S0", 
+    "dataset_id": "designbuilder_social_housing_hanoi_input_control", 
+    "batch_id": "batch_CH_A_S0_single_validation", 
+    "model_id": "model_CAN_HO_A"
+  }, 
+  "overall_status": "WARN", 
+  "log_path": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated/db_before_energy_simulation_log.csv", 
+  "workspace_root": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace", 
+  "notes": [
+    "This hook patches generated IDF input data from db_apply_plan when DesignBuilder API assignment is unavailable or unverified.", 
+    "It creates/replaces planned Schedule:Compact objects, patches mapped loads/setpoints, then applies output requests.", 
+    "Dry-run mode plans the output patch and writes log/status only; it does not modify the IDF."
+  ], 
+  "idf_path": "C:\\Users\\ASUS\\AppData\\Local\\DesignBuilder\\EnergyPlus\\in.idf", 
+  "generated_at": "2026-05-13T09:32:24", 
+  "hook": "before_energy_simulation", 
+  "patched_idf_path": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated/patched_input.idf", 
+  "active_run": {
+    "active_case_id": "CH_A_2BR_S0", 
+    "active_run_id": "run_CH_A_2BR_S0", 
+    "active_batch_id": "batch_CH_A_S0_single_validation", 
+    "fail_fast": true, 
+    "mode": "single_case_validation", 
+    "workspace_stage": "engine_build"
+  }, 
+  "status_counts": {
+    "WARN": 18, 
+    "PASS": 2, 
+    "PATCHED": 53, 
+    "SKIPPED": 45
+  }
+}

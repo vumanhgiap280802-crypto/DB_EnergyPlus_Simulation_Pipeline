@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-05-12T16:45:53",
+  "overall_status": "WARN",
+  "status_counts": {
+    "PASS": 45,
+    "WARN": 7
+  },
+  "active_run": {
+    "active_batch_id": "batch_CH_A_S0_single_validation",
+    "active_case_id": "CH_A_2BR_S0",
+    "active_run_id": "run_CH_A_2BR_S0",
+    "mode": "single_case_validation",
+    "fail_fast": true,
+    "workspace_stage": "engine_build"
+  },
+  "ids": {
+    "batch_id": "batch_CH_A_S0_single_validation",
+    "case_id": "CH_A_2BR_S0",
+    "run_id": "run_CH_A_2BR_S0",
+    "model_id": "model_CAN_HO_A",
+    "dataset_id": "designbuilder_social_housing_hanoi_input_control",
+    "mapping_set_id": "mapping_set_residential_sample"
+  },
+  "report_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_CH_A_S0_single_validation\\run_CH_A_2BR_S0\\validation\\preflight_report.csv"
+}

@@ -1,0 +1,19 @@
+case_id,run_id,check_name,target,status,value,message
+CH_A_2BR_S0,run_CH_A_2BR_S0,source_folder_exists,C:\Users\ASUS\AppData\Local\DesignBuilder\EnergyPlus,PASS,C:\Users\ASUS\AppData\Local\DesignBuilder\EnergyPlus,EnergyPlus output folder exists.
+CH_A_2BR_S0,run_CH_A_2BR_S0,source_file_exists,eplusout.sql,PASS,eplusout.sql,Source file exists.
+CH_A_2BR_S0,run_CH_A_2BR_S0,source_file_exists,eplustbl.csv,PASS,eplustbl.csv,Source file exists.
+CH_A_2BR_S0,run_CH_A_2BR_S0,source_file_exists,eplusout.err,PASS,eplusout.err,Source file exists.
+CH_A_2BR_S0,run_CH_A_2BR_S0,source_file_exists,eplusout.end,PASS,eplusout.end,Source file exists.
+CH_A_2BR_S0,run_CH_A_2BR_S0,sqlite_freshness,eplusout.sql,PASS,2026-05-09T17:11:30,eplusout.sql timestamp matches the current simulation output window.
+CH_A_2BR_S0,run_CH_A_2BR_S0,idf_output_sqlite,in.idf,PASS,1,Current in.idf contains exactly one Output:SQLite object.
+CH_A_2BR_S0,run_CH_A_2BR_S0,fatal_count,eplusout.err,PASS,0,No fatal errors.
+CH_A_2BR_S0,run_CH_A_2BR_S0,severe_count,eplusout.err,PASS,0,No severe errors.
+CH_A_2BR_S0,run_CH_A_2BR_S0,warning_count,eplusout.err,PASS,42,Warnings should be reviewed but do not fail this run.
+CH_A_2BR_S0,run_CH_A_2BR_S0,kpi_calculated,electricity_facility_kwh,PASS,524.33533046,Calculated from 1 SQL rows.
+CH_A_2BR_S0,run_CH_A_2BR_S0,kpi_calculated,lighting_kwh,PASS,524.33533046,Calculated from 1 SQL rows.
+CH_A_2BR_S0,run_CH_A_2BR_S0,kpi_calculated,equipment_kwh,PASS,0,Calculated from 1 SQL rows.
+CH_A_2BR_S0,run_CH_A_2BR_S0,kpi_calculated,eui_kwh_m2,PASS,10.14551301,Calculated from electricity_facility_kwh divided by SQL floor area 51.6815 m2.
+CH_A_2BR_S0,run_CH_A_2BR_S0,kpi_calculated,max_operative_temp_c,PASS,45.26625168,Calculated from 52560 SQL rows.
+CH_A_2BR_S0,run_CH_A_2BR_S0,kpi_calculated,max_cooling_rate_kw,PASS,3.55437484,Calculated from 52560 SQL rows.
+CH_A_2BR_S0,run_CH_A_2BR_S0,kpi_calculated,fatal_count,PASS,0,Counted Fatal messages in eplusout.err.
+CH_A_2BR_S0,run_CH_A_2BR_S0,kpi_calculated,severe_count,PASS,0,Counted Severe messages in eplusout.err.

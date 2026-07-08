@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "schedule_type_dictionary",
+  "type": "object",
+  "description": "Row schema for 04_data_library/common/schedule_type_dictionary.csv.",
+  "x_workspace_role": "data_library_common_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "04_data_library/common/schedule_type_dictionary.csv"
+  ],
+  "properties": {
+    "schedule_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `schedule_type` from source data."
+    },
+    "expected_value_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `expected_value_type` from source data."
+    },
+    "note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "schedule_type",
+    "expected_value_type",
+    "note"
+  ],
+  "additionalProperties": false
+}

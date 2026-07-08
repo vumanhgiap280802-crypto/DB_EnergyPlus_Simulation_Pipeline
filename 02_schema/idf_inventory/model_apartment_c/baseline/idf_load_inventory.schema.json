@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "idf_load_inventory",
+  "type": "object",
+  "description": "Row schema for 05_models/model_Apartment_C/inventory/baseline/idf_load_inventory.csv.",
+  "x_workspace_role": "idf_inventory_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "05_models/model_Apartment_C/inventory/baseline/idf_load_inventory.csv"
+  ],
+  "properties": {
+    "object_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `object_type` from source data."
+    },
+    "object_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `object_name` from source data."
+    },
+    "zone_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `zone_name` from source data."
+    },
+    "schedule_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `schedule_name` from source data."
+    }
+  },
+  "required": [
+    "object_type",
+    "object_name",
+    "zone_name",
+    "schedule_name"
+  ],
+  "additionalProperties": false
+}

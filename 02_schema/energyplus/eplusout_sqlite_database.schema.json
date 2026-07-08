@@ -1,0 +1,3343 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "eplusout_sqlite_database_schema_catalog",
+  "type": "object",
+  "description": "Schema catalog for tables and views in eplusout.sql.",
+  "x_workspace_role": "energyplus_sqlite_schema_catalog",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "05_models/model_Apartment_C/baseline_results/designbuilder_baseline_eplusout/eplusout.sql"
+  ],
+  "database_objects": [
+    {
+      "type": "table",
+      "name": "ComponentSizes",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ComponentSizesIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "CompType",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "CompName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "Description",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "Value",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "Units",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "ConstructionLayers",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ConstructionLayersIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ConstructionIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "LayerIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "MaterialIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "Constructions",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ConstructionIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "Name",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "TotalLayers",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "TotalSolidLayers",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "TotalGlassLayers",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "InsideAbsorpVis",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "OutsideAbsorpVis",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "InsideAbsorpSolar",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "OutsideAbsorpSolar",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "InsideAbsorpThermal",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 10,
+          "name": "OutsideAbsorpThermal",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 11,
+          "name": "OutsideRoughness",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 12,
+          "name": "TypeIsWindow",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 13,
+          "name": "Uvalue",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "DaylightMapHourlyData",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "HourlyDataIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "HourlyReportIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "X",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "Y",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "Illuminance",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "DaylightMapHourlyReports",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "HourlyReportIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "MapNumber",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "Year",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "Month",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "DayOfMonth",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "Hour",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "DaylightMaps",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "MapNumber",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "MapName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "Environment",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "Zone",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "ReferencePt1",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "ReferencePt2",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "Z",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "EnvironmentPeriods",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "EnvironmentPeriodIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "SimulationIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "EnvironmentName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "EnvironmentType",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "Errors",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ErrorIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "SimulationIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ErrorType",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "ErrorMessage",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "Count",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "Materials",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "MaterialIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "Name",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "MaterialType",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "Roughness",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "Conductivity",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "Density",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "IsoMoistCap",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "Porosity",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "Resistance",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "ROnly",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 10,
+          "name": "SpecHeat",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 11,
+          "name": "ThermGradCoef",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 12,
+          "name": "Thickness",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 13,
+          "name": "VaporDiffus",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "NominalBaseboardHeaters",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "NominalBaseboardHeaterIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ObjectName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ZoneIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "ScheduleIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "CapatLowTemperature",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "LowTemperature",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "CapatHighTemperature",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "HighTemperature",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "FractionRadiant",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "FractionConvected",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 10,
+          "name": "EndUseSubcategory",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "NominalElectricEquipment",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "NominalElectricEquipmentIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ObjectName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ZoneIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "ScheduleIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "DesignLevel",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "FractionLatent",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "FractionRadiant",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "FractionLost",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "FractionConvected",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "EndUseSubcategory",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "NominalGasEquipment",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "NominalGasEquipmentIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ObjectName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ZoneIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "ScheduleIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "DesignLevel",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "FractionLatent",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "FractionRadiant",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "FractionLost",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "FractionConvected",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "EndUseSubcategory",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "NominalHotWaterEquipment",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "NominalHotWaterEquipmentIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ObjectName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ZoneIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "SchedNo",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "DesignLevel",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "FractionLatent",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "FractionRadiant",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "FractionLost",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "FractionConvected",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "EndUseSubcategory",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "NominalInfiltration",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "NominalInfiltrationIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ObjectName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ZoneIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "ScheduleIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "DesignLevel",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "NominalLighting",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "NominalLightingIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ObjectName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ZoneIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "ScheduleIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "DesignLevel",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "FractionReturnAir",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "FractionRadiant",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "FractionShortWave",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "FractionReplaceable",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "FractionConvected",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 10,
+          "name": "EndUseSubcategory",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "NominalOtherEquipment",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "NominalOtherEquipmentIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ObjectName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ZoneIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "ScheduleIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "DesignLevel",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "FractionLatent",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "FractionRadiant",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "FractionLost",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "FractionConvected",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "EndUseSubcategory",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "NominalPeople",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "NominalPeopleIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ObjectName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ZoneIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "NumberOfPeople",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "NumberOfPeopleScheduleIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "ActivityScheduleIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "FractionRadiant",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "FractionConvected",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "WorkEfficiencyScheduleIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "ClothingEfficiencyScheduleIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 10,
+          "name": "AirVelocityScheduleIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 11,
+          "name": "Fanger",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 12,
+          "name": "Pierce",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 13,
+          "name": "KSU",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 14,
+          "name": "MRTCalcType",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 15,
+          "name": "SurfaceIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 16,
+          "name": "AngleFactorListName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 17,
+          "name": "AngleFactorList",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 18,
+          "name": "UserSpecifeidSensibleFraction",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 19,
+          "name": "Show55Warning",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "NominalSteamEquipment",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "NominalSteamEquipmentIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ObjectName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ZoneIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "ScheduleIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "DesignLevel",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "FractionLatent",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "FractionRadiant",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "FractionLost",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "FractionConvected",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "EndUseSubcategory",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "NominalVentilation",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "NominalVentilationIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ObjectName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ZoneIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "ScheduleIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "DesignLevel",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "ReportData",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ReportDataIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "TimeIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ReportDataDictionaryIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "Value",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "ReportDataDictionary",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ReportDataDictionaryIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "IsMeter",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "Type",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "IndexGroup",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "TimestepType",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "KeyValue",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "Name",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "ReportingFrequency",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "ScheduleName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "Units",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "ReportExtendedData",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ReportExtendedDataIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ReportDataIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "MaxValue",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "MaxMonth",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "MaxDay",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "MaxHour",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "MaxStartMinute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "MaxMinute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "MinValue",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "MinMonth",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 10,
+          "name": "MinDay",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 11,
+          "name": "MinHour",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 12,
+          "name": "MinStartMinute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 13,
+          "name": "MinMinute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "RoomAirModels",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ZoneIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "AirModelName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "AirModelType",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "TempCoupleScheme",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "SimAirModel",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "Schedules",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ScheduleIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ScheduleName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ScheduleType",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "ScheduleMinimum",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "ScheduleMaximum",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "Simulations",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "SimulationIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "EnergyPlusVersion",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "TimeStamp",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "NumTimestepsPerHour",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "Completed",
+          "sqlite_type": "BOOL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "CompletedSuccessfully",
+          "sqlite_type": "BOOL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "Surfaces",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "SurfaceIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "SurfaceName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ConstructionIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "ClassName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "Area",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "GrossArea",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "Perimeter",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "Azimuth",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "Height",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "Reveal",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 10,
+          "name": "Shape",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 11,
+          "name": "Sides",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 12,
+          "name": "Tilt",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 13,
+          "name": "Width",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 14,
+          "name": "HeatTransferSurf",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 15,
+          "name": "BaseSurfaceIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 16,
+          "name": "ZoneIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 17,
+          "name": "ExtBoundCond",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 18,
+          "name": "ExtSolar",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 19,
+          "name": "ExtWind",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "SystemSizes",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "SystemSizesIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "SystemName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "LoadType",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "PeakLoadType",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "UserDesCap",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "CalcDesVolFlow",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "UserDesVolFlow",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "DesDayName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "PeakHrMin",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "Time",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "TimeIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "Year",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "Month",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "Day",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "Hour",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "Minute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "Dst",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "Interval",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "IntervalType",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "SimulationDays",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 10,
+          "name": "DayType",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 11,
+          "name": "EnvironmentPeriodIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 12,
+          "name": "WarmupFlag",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "ZoneGroups",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ZoneGroupIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ZoneGroupName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ZoneListIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "ZoneListMultiplier",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "ZoneInfoZoneLists",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ZoneListIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": true,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ZoneIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": true,
+          "default_value": null,
+          "primary_key_position": 2
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "ZoneLists",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ZoneListIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "Name",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "ZoneSizes",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ZoneSizesIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ZoneName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "LoadType",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "CalcDesLoad",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "UserDesLoad",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "CalcDesFlow",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "UserDesFlow",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "DesDayName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "PeakHrMin",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "PeakTemp",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 10,
+          "name": "PeakHumRat",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 11,
+          "name": "CalcOutsideAirFlow",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 12,
+          "name": "DOASHeatAddRate",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "Zones",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ZoneIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 1
+        },
+        {
+          "cid": 1,
+          "name": "ZoneName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "RelNorth",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "OriginX",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "OriginY",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "OriginZ",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "CentroidX",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "CentroidY",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "CentroidZ",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "OfType",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 10,
+          "name": "Multiplier",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 11,
+          "name": "ListMultiplier",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 12,
+          "name": "MinimumX",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 13,
+          "name": "MaximumX",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 14,
+          "name": "MinimumY",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 15,
+          "name": "MaximumY",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 16,
+          "name": "MinimumZ",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 17,
+          "name": "MaximumZ",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 18,
+          "name": "CeilingHeight",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 19,
+          "name": "Volume",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 20,
+          "name": "InsideConvectionAlgo",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 21,
+          "name": "OutsideConvectionAlgo",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 22,
+          "name": "FloorArea",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 23,
+          "name": "ExtGrossWallArea",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 24,
+          "name": "ExtNetWallArea",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 25,
+          "name": "ExtWindowArea",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 26,
+          "name": "IsPartOfTotalArea",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "view",
+      "name": "ReportMeterData",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "rowid",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 1,
+          "name": "TimeIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ReportMeterDataDictionaryIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "VariableValue",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "ReportVariableExtendedDataIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "view",
+      "name": "ReportMeterDataDictionary",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ReportMeterDataDictionaryIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 1,
+          "name": "VariableType",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "IndexGroup",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "TimestepType",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "KeyValue",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "VariableName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "ReportingFrequency",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "ScheduleName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "VariableUnits",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "view",
+      "name": "ReportMeterExtendedData",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ReportMeterExtendedDataIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 1,
+          "name": "MaxValue",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "MaxMonth",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "MaxDay",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "MaxStartMinute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "MaxMinute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "MinValue",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "MinMonth",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "MinDay",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "MinStartMinute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 10,
+          "name": "MinMinute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "view",
+      "name": "ReportVariableData",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "rowid",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 1,
+          "name": "TimeIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ReportVariableDataDictionaryIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "VariableValue",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "ReportVariableExtendedDataIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "view",
+      "name": "ReportVariableDataDictionary",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ReportVariableDataDictionaryIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 1,
+          "name": "VariableType",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "IndexGroup",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "TimestepType",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "KeyValue",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "VariableName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "ReportingFrequency",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "ScheduleName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "VariableUnits",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "view",
+      "name": "ReportVariableExtendedData",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ReportVariableExtendedDataIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 1,
+          "name": "MaxValue",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "MaxMonth",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "MaxDay",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "MaxStartMinute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "MaxMinute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "MinValue",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "MinMonth",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "MinDay",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "MinStartMinute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 10,
+          "name": "MinMinute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    },
+    {
+      "type": "view",
+      "name": "ReportVariableWithTime",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ReportDataIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 1,
+          "name": "TimeIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 2,
+          "name": "ReportDataDictionaryIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 3,
+          "name": "ReportExtendedDataIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 4,
+          "name": "Value",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 5,
+          "name": "Month",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 6,
+          "name": "Day",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 7,
+          "name": "Hour",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 8,
+          "name": "Minute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 9,
+          "name": "Dst",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 10,
+          "name": "Interval",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 11,
+          "name": "IntervalType",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 12,
+          "name": "SimulationDays",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 13,
+          "name": "DayType",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 14,
+          "name": "EnvironmentPeriodIndex",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 15,
+          "name": "WarmupFlag",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 16,
+          "name": "IsMeter",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 17,
+          "name": "Type",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 18,
+          "name": "IndexGroup",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 19,
+          "name": "TimestepType",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 20,
+          "name": "KeyValue",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 21,
+          "name": "Name",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 22,
+          "name": "ReportingFrequency",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 23,
+          "name": "ScheduleName",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 24,
+          "name": "Units",
+          "sqlite_type": "TEXT",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 25,
+          "name": "MaxValue",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 26,
+          "name": "MaxMonth",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 27,
+          "name": "MaxDay",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 28,
+          "name": "MaxStartMinute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 29,
+          "name": "MaxMinute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 30,
+          "name": "MinValue",
+          "sqlite_type": "REAL",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 31,
+          "name": "MinMonth",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 32,
+          "name": "MinDay",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 33,
+          "name": "MinStartMinute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        },
+        {
+          "cid": 34,
+          "name": "MinMinute",
+          "sqlite_type": "INTEGER",
+          "not_null": false,
+          "default_value": null,
+          "primary_key_position": 0
+        }
+      ]
+    }
+  ],
+  "table_count": 33,
+  "view_count": 7
+}

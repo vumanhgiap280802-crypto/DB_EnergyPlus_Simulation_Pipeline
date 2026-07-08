@@ -1,0 +1,12 @@
+sheet_name,target_folder,target_file,row_count,status,note,imported_at
+README,,,9,skipped,Documentation sheet is not imported.,2026-05-07T08:40:27
+active_run,04_data_library/datasets/dataset_apartment_c_sample/normalized,04_data_library/datasets/dataset_apartment_c_sample/normalized/active_run.csv,13,imported,,2026-05-07T08:40:27
+case_matrix,04_data_library/datasets/dataset_apartment_c_sample/cases,04_data_library/datasets/dataset_apartment_c_sample/cases/case_matrix.csv,1,imported,,2026-05-07T08:40:27
+idf_zone_inventory,04_data_library/datasets/dataset_apartment_c_sample/normalized,04_data_library/datasets/dataset_apartment_c_sample/normalized/idf_zone_inventory.csv,4,imported,,2026-05-07T08:40:27
+zone_mapping,04_data_library/datasets/dataset_apartment_c_sample/normalized,04_data_library/datasets/dataset_apartment_c_sample/normalized/zone_mapping.csv,4,imported,,2026-05-07T08:40:27
+loads_setpoints,04_data_library/datasets/dataset_apartment_c_sample/normalized,04_data_library/datasets/dataset_apartment_c_sample/normalized/loads_setpoints.csv,4,imported,,2026-05-07T08:40:27
+schedule_profile,04_data_library/datasets/dataset_apartment_c_sample/normalized,04_data_library/datasets/dataset_apartment_c_sample/normalized/schedule_profile.csv,24,imported,,2026-05-07T08:40:27
+parameter_mapping,04_data_library/datasets/dataset_apartment_c_sample/normalized,04_data_library/datasets/dataset_apartment_c_sample/normalized/parameter_mapping.csv,9,imported,,2026-05-07T08:40:27
+output_mapping,04_data_library/datasets/dataset_apartment_c_sample/normalized,04_data_library/datasets/dataset_apartment_c_sample/normalized/output_mapping.csv,8,imported,,2026-05-07T08:40:27
+result_kpi_mapping,04_data_library/datasets/dataset_apartment_c_sample/normalized,04_data_library/datasets/dataset_apartment_c_sample/normalized/result_kpi_mapping.csv,8,imported,,2026-05-07T08:40:27
+validation_template,04_data_library/datasets/dataset_apartment_c_sample/validation,04_data_library/datasets/dataset_apartment_c_sample/validation/validation_template.csv,9,imported,,2026-05-07T08:40:27

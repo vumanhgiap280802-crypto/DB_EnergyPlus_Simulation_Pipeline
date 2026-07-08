@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "dataset_manifest",
+  "type": "object",
+  "description": "JSON object schema for dataset_manifest.json.",
+  "x_workspace_role": "dataset_manifest_json",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "04_data_library/datasets/dataset_apartment_c_sample/dataset_manifest.json",
+    "04_data_library/datasets/dataset_TEMPLATE/dataset_manifest.json"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string",
+      "description": "Field `case_id` from source JSON."
+    },
+    "dataset_id": {
+      "type": "string",
+      "description": "Field `dataset_id` from source JSON."
+    },
+    "model_id": {
+      "type": "string",
+      "description": "Field `model_id` from source JSON."
+    },
+    "notes": {
+      "type": "array",
+      "description": "Field `notes` from source JSON."
+    },
+    "scope": {
+      "type": "string",
+      "description": "Field `scope` from source JSON."
+    },
+    "source_file": {
+      "type": "string",
+      "description": "Field `source_file` from source JSON."
+    },
+    "status": {
+      "type": "string",
+      "description": "Field `status` from source JSON."
+    }
+  },
+  "required": [
+    "case_id",
+    "dataset_id",
+    "model_id",
+    "notes",
+    "scope",
+    "source_file",
+    "status"
+  ],
+  "additionalProperties": false
+}

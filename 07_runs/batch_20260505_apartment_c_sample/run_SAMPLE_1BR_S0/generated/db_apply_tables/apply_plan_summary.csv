@@ -1,0 +1,6 @@
+plan_file,row_count,designbuilder_stage,status,notes
+07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_tables/zone_loads_to_apply.csv,20,before_energy_idf_generation,PASS,"Loads, people, lights, equipment, infiltration, and fresh air values to apply."
+07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_tables/schedules_to_apply.csv,13,before_energy_idf_generation,PASS,Schedule profiles and setpoint values to apply; profile schedules are resolved through template links.
+07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_tables/template_links_to_apply.csv,24,before_energy_idf_generation,PASS,Template-aware lighting and schedule links discovered from DesignBuilder.
+07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_tables/output_requests_to_apply.csv,8,before_energy_simulation,PASS,EnergyPlus output objects to ensure in the generated IDF.
+07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_tables/kpis_to_collect.csv,8,after_energy_simulation,PASS,KPIs to collect after simulation.

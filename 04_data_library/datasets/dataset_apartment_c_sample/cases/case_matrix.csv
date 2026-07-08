@@ -1,0 +1,2 @@
+case_id,project_id,model_id,dataset_id,unit_type,scenario_id,load_variant,schedule_id,weather_id,status,note
+SAMPLE_1BR_S0,social_housing_hanoi_sample,model_Apartment_C,dataset_apartment_c_sample,1BR,S0,load_1br_s0_idf_adapted,res_weekday_sample,Hanoi_IWEC_DB_setting,ready,First sample case; do not add 2BR/S1-S4 here.

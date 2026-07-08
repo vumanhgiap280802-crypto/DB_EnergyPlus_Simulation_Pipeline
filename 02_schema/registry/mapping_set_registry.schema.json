@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "mapping_set_registry",
+  "type": "object",
+  "description": "Row schema for 03_registries/mapping_set_registry.csv.",
+  "x_workspace_role": "registry_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "03_registries/mapping_set_registry.csv"
+  ],
+  "properties": {
+    "mapping_set_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `mapping_set_id` from source data."
+    },
+    "scope": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `scope` from source data."
+    },
+    "mapping_path": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `mapping_path` from source data."
+    },
+    "parameter_mapping": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `parameter_mapping` from source data."
+    },
+    "output_mapping": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `output_mapping` from source data."
+    },
+    "result_kpi_mapping": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `result_kpi_mapping` from source data."
+    },
+    "status": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `status` from source data."
+    },
+    "notes": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `notes` from source data."
+    }
+  },
+  "required": [
+    "mapping_set_id",
+    "scope",
+    "mapping_path",
+    "parameter_mapping",
+    "output_mapping",
+    "result_kpi_mapping",
+    "status",
+    "notes"
+  ],
+  "additionalProperties": false
+}

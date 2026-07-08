@@ -1,0 +1,13 @@
+construction_name,object_type,layer_count
+Project external floor,Construction,3
+Project internal floor_Reversed,Construction,1
+Project internal door,Construction,1
+Project internal door_Rev,Construction,1
+Project external door,Construction,1
+Dbl LoE (e2=.1) Tint 6mm/13mm Arg - 1001,Construction,3
+Perfectly Clear - 1002,Construction,1
+IBST_W250_PL15_BR110_BR110_PL15,Construction,4
+IBST_W250_PL15_BR110_BR110_PL15_Rev,Construction,4
+IBST_W140_PL15_BR110_PL15,Construction,3
+IBST_W140_PL15_BR110_PL15_Rev,Construction,3
+IBST_W180_PL15_BR150_PL15,Construction,3

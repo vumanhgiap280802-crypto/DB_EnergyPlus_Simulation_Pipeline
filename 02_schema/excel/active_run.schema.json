@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "excel_active_run",
+  "type": "object",
+  "description": "Row schema for sheet `active_run` in `DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx`. Header row is row 4.",
+  "x_workspace_role": "excel_sheet_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "01_sources/excel/DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx"
+  ],
+  "properties": {
+    "key": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `key` from source data."
+    },
+    "value": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `value` from source data."
+    },
+    "note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "key",
+    "value",
+    "note"
+  ],
+  "additionalProperties": false,
+  "x_excel_sheet_name": "active_run",
+  "x_header_row": 4,
+  "x_data_row_count": 13
+}

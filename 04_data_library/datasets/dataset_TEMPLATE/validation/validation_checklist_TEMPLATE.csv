@@ -1,0 +1,2 @@
+check_id,check_name,target_file,expected_result,status,notes
+check_TEMPLATE,Template validation check,,Replace with expected validation rule,template,Replace this row before validating a real dataset

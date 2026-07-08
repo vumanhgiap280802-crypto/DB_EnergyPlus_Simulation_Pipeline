@@ -1,0 +1,215 @@
+{
+  "generated_at": "2026-05-12T16:45:53",
+  "active_run": {
+    "active_batch_id": "batch_CH_A_S0_single_validation",
+    "active_case_id": "CH_A_2BR_S0",
+    "active_run_id": "run_CH_A_2BR_S0",
+    "mode": "single_case_validation",
+    "fail_fast": true,
+    "workspace_stage": "engine_build"
+  },
+  "ids": {
+    "batch_id": "batch_CH_A_S0_single_validation",
+    "case_id": "CH_A_2BR_S0",
+    "run_id": "run_CH_A_2BR_S0",
+    "model_id": "model_CAN_HO_A",
+    "dataset_id": "designbuilder_social_housing_hanoi_input_control",
+    "mapping_set_id": "mapping_set_residential_sample"
+  },
+  "registry": {
+    "batch": {
+      "batch_id": "batch_CH_A_S0_single_validation",
+      "model_id": "model_CAN_HO_A",
+      "dataset_id": "designbuilder_social_housing_hanoi_input_control",
+      "mapping_set_id": "mapping_set_residential_sample",
+      "batch_path": "07_runs/batch_CH_A_S0_single_validation",
+      "status": "ready",
+      "notes": "Batch for CH_A_2BR_S0 model and Excel dataset"
+    },
+    "case": {
+      "case_id": "CH_A_2BR_S0",
+      "batch_id": "batch_CH_A_S0_single_validation",
+      "model_id": "model_CAN_HO_A",
+      "dataset_id": "designbuilder_social_housing_hanoi_input_control",
+      "mapping_set_id": "mapping_set_residential_sample",
+      "run_path": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0",
+      "status": "ready",
+      "notes": "Case created by init_case_run.py."
+    },
+    "model": {
+      "model_id": "model_CAN_HO_A",
+      "model_path": "05_models/model_CAN_HO_A",
+      "base_path": "05_models/model_CAN_HO_A/base",
+      "original_idf": "original.idf",
+      "baseline_idf": "baseline_export_from_DB.idf",
+      "status": "ready",
+      "notes": "CAN HO A model from new DesignBuilder input IDFs"
+    },
+    "dataset": {
+      "dataset_id": "designbuilder_social_housing_hanoi_input_control",
+      "scope": "case",
+      "model_id": "model_CAN_HO_A",
+      "case_id": "CH_A_2BR_S0",
+      "dataset_path": "04_data_library/datasets/designbuilder_social_housing_hanoi_input_control",
+      "source_file": "01_sources/excel/DB_CAN_HO_A_SCRIPT.xlsx",
+      "status": "ready",
+      "notes": "CAN HO A input-control dataset imported from new Excel workbook"
+    },
+    "mapping_set": {
+      "mapping_set_id": "mapping_set_residential_sample",
+      "scope": "residential",
+      "mapping_path": "04_data_library/mappings_global/mapping_set_residential_sample",
+      "parameter_mapping": "parameter_mapping.csv",
+      "output_mapping": "output_mapping.csv",
+      "result_kpi_mapping": "result_kpi_mapping.csv",
+      "status": "ready",
+      "notes": "Sample residential global mapping set validated for hook build"
+    }
+  },
+  "dataset_manifest": {
+    "dataset_id": "designbuilder_social_housing_hanoi_input_control",
+    "model_id": "model_CAN_HO_A",
+    "source_file": "01_sources/excel/DB_CAN_HO_A_SCRIPT.xlsx",
+    "scope": "case",
+    "case_id": "CH_A_2BR_S0",
+    "status": "ready",
+    "notes": [
+      "Dataset folder for CH_A_2BR_S0.",
+      "source_snapshot stores copied source files used to create normalized data.",
+      "normalized, cases, and validation are populated by import_excel_dataset.py."
+    ]
+  },
+  "dataset_case": {
+    "match_method": "exact_case_id",
+    "row": {
+      "case_id": "CH_A_2BR_S0",
+      "project_id": "social_housing_hanoi",
+      "model_id": "model_CAN_HO_A",
+      "dataset_id": "designbuilder_social_housing_hanoi_input_control",
+      "apartment_code": "CH-A",
+      "unit_type": "2BR",
+      "scenario_id": "S0",
+      "load_variant": "load_CH_A_2BR_S0_excel",
+      "schedule_id": "res_schedule_excel",
+      "weather_id": "VNM_HANOI_IWEC",
+      "status": "ready",
+      "note": "Zone geometry from IDF; all other model inputs from Excel."
+    }
+  },
+  "paths": {
+    "workspace_root": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace",
+    "batch_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_CH_A_S0_single_validation",
+    "run_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_CH_A_S0_single_validation\\run_CH_A_2BR_S0",
+    "batch_path_relative": "07_runs/batch_CH_A_S0_single_validation",
+    "run_path_relative": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0",
+    "generated_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_CH_A_S0_single_validation\\run_CH_A_2BR_S0\\generated",
+    "generated_path_relative": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated",
+    "results_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_CH_A_S0_single_validation\\run_CH_A_2BR_S0\\results",
+    "results_path_relative": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/results",
+    "logs_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_CH_A_S0_single_validation\\run_CH_A_2BR_S0\\logs",
+    "logs_path_relative": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/logs",
+    "validation_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_CH_A_S0_single_validation\\run_CH_A_2BR_S0\\validation",
+    "validation_path_relative": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/validation",
+    "model_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\05_models\\model_CAN_HO_A",
+    "model_path_relative": "05_models/model_CAN_HO_A",
+    "base_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\05_models\\model_CAN_HO_A\\base",
+    "base_path_relative": "05_models/model_CAN_HO_A/base",
+    "original_idf_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\05_models\\model_CAN_HO_A\\base\\original.idf",
+    "original_idf_path_relative": "05_models/model_CAN_HO_A/base/original.idf",
+    "baseline_idf_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\05_models\\model_CAN_HO_A\\base\\baseline_export_from_DB.idf",
+    "baseline_idf_path_relative": "05_models/model_CAN_HO_A/base/baseline_export_from_DB.idf",
+    "inventory_original_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\05_models\\model_CAN_HO_A\\inventory\\original",
+    "inventory_original_path_relative": "05_models/model_CAN_HO_A/inventory/original",
+    "inventory_baseline_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\05_models\\model_CAN_HO_A\\inventory\\baseline",
+    "inventory_baseline_path_relative": "05_models/model_CAN_HO_A/inventory/baseline",
+    "mappings_model_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\05_models\\model_CAN_HO_A\\mappings_model",
+    "mappings_model_path_relative": "05_models/model_CAN_HO_A/mappings_model",
+    "baseline_results_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\05_models\\model_CAN_HO_A\\baseline_results\\designbuilder_baseline_eplusout",
+    "baseline_results_path_relative": "05_models/model_CAN_HO_A/baseline_results/designbuilder_baseline_eplusout",
+    "dataset_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\04_data_library\\datasets\\designbuilder_social_housing_hanoi_input_control",
+    "dataset_path_relative": "04_data_library/datasets/designbuilder_social_housing_hanoi_input_control",
+    "dataset_manifest_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\04_data_library\\datasets\\designbuilder_social_housing_hanoi_input_control\\dataset_manifest.json",
+    "dataset_manifest_path_relative": "04_data_library/datasets/designbuilder_social_housing_hanoi_input_control/dataset_manifest.json",
+    "dataset_source_file_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\01_sources\\excel\\DB_CAN_HO_A_SCRIPT.xlsx",
+    "dataset_source_file_path_relative": "01_sources/excel/DB_CAN_HO_A_SCRIPT.xlsx",
+    "normalized_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\04_data_library\\datasets\\designbuilder_social_housing_hanoi_input_control\\normalized",
+    "normalized_path_relative": "04_data_library/datasets/designbuilder_social_housing_hanoi_input_control/normalized",
+    "dataset_cases_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\04_data_library\\datasets\\designbuilder_social_housing_hanoi_input_control\\cases",
+    "dataset_cases_path_relative": "04_data_library/datasets/designbuilder_social_housing_hanoi_input_control/cases",
+    "dataset_validation_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\04_data_library\\datasets\\designbuilder_social_housing_hanoi_input_control\\validation",
+    "dataset_validation_path_relative": "04_data_library/datasets/designbuilder_social_housing_hanoi_input_control/validation",
+    "case_matrix_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\04_data_library\\datasets\\designbuilder_social_housing_hanoi_input_control\\cases\\case_matrix.csv",
+    "case_matrix_path_relative": "04_data_library/datasets/designbuilder_social_housing_hanoi_input_control/cases/case_matrix.csv",
+    "mapping_set_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\04_data_library\\mappings_global\\mapping_set_residential_sample",
+    "mapping_set_path_relative": "04_data_library/mappings_global/mapping_set_residential_sample",
+    "parameter_mapping_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\04_data_library\\mappings_global\\mapping_set_residential_sample\\parameter_mapping.csv",
+    "parameter_mapping_path_relative": "04_data_library/mappings_global/mapping_set_residential_sample/parameter_mapping.csv",
+    "output_mapping_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\04_data_library\\mappings_global\\mapping_set_residential_sample\\output_mapping.csv",
+    "output_mapping_path_relative": "04_data_library/mappings_global/mapping_set_residential_sample/output_mapping.csv",
+    "result_kpi_mapping_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\04_data_library\\mappings_global\\mapping_set_residential_sample\\result_kpi_mapping.csv",
+    "result_kpi_mapping_path_relative": "04_data_library/mappings_global/mapping_set_residential_sample/result_kpi_mapping.csv"
+  },
+  "files": {
+    "original_idf": {
+      "path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\05_models\\model_CAN_HO_A\\base\\original.idf",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "baseline_idf": {
+      "path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\05_models\\model_CAN_HO_A\\base\\baseline_export_from_DB.idf",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "dataset_manifest": {
+      "path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\04_data_library\\datasets\\designbuilder_social_housing_hanoi_input_control\\dataset_manifest.json",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "dataset_source_file": {
+      "path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\01_sources\\excel\\DB_CAN_HO_A_SCRIPT.xlsx",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "case_matrix": {
+      "path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\04_data_library\\datasets\\designbuilder_social_housing_hanoi_input_control\\cases\\case_matrix.csv",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "parameter_mapping": {
+      "path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\04_data_library\\mappings_global\\mapping_set_residential_sample\\parameter_mapping.csv",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "output_mapping": {
+      "path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\04_data_library\\mappings_global\\mapping_set_residential_sample\\output_mapping.csv",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "result_kpi_mapping": {
+      "path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\04_data_library\\mappings_global\\mapping_set_residential_sample\\result_kpi_mapping.csv",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "mappings_model": {
+      "path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\05_models\\model_CAN_HO_A\\mappings_model",
+      "exists": true,
+      "is_file": false,
+      "is_dir": true
+    },
+    "baseline_results": {
+      "path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\05_models\\model_CAN_HO_A\\baseline_results\\designbuilder_baseline_eplusout",
+      "exists": true,
+      "is_file": false,
+      "is_dir": true
+    }
+  },
+  "warnings": []
+}

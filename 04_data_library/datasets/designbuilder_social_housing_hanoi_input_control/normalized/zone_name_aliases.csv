@@ -1,0 +1,7 @@
+source_idf_zone_name,target_idf_zone_name,note
+BLOCK1:PKXPB,BLOCK1:APARTMENTXAXNEWXPKXP,DesignBuilder-generated IDF name for living_kitchen.
+BLOCK1:PN01,BLOCK1:APARTMENTXAXNEWXPNX0,DesignBuilder-generated IDF name for bedroom_1.
+BLOCK1:PN02,BLOCK1:APARTMENTXAXNEWXPNX0Q1,DesignBuilder-generated IDF name for bedroom_2.
+BLOCK1:WC01,BLOCK1:APARTMENTXAXNEWXWCX0,DesignBuilder-generated IDF name for bathroom_wc_01.
+BLOCK1:WC02,BLOCK1:APARTMENTXAXNEWXWCX0Q1,DesignBuilder-generated IDF name for bathroom_wc_02.
+BLOCK1:LOGIA,BLOCK1:APARTMENTXAXNEWXLOGI,DesignBuilder-generated IDF name for logia.

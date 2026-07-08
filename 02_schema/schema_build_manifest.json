@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-05-05T17:08:20",
+  "workspace_root": "DB_Generic_Simulation_Workspace",
+  "schema_root": "02_schema",
+  "schema_file_count": 75,
+  "sqlite_table_count_inside_eplusout_sql": 33,
+  "sqlite_view_count_inside_eplusout_sql": 7,
+  "expanded_schema_definition_count_counting_sqlite_tables_and_views": 114,
+  "unbuildable_schema_count": 3,
+  "schema_groups": [
+    "data_library_common",
+    "dataset",
+    "dataset_manifest",
+    "dataset_template",
+    "energyplus",
+    "energyplus_sqlite",
+    "excel",
+    "idf_inventory",
+    "mapping",
+    "model_mapping",
+    "registry"
+  ],
+  "notes": [
+    "Schemas describe structure, columns, and normalized record shapes only.",
+    "Schemas intentionally do not hard-code current zone names, surface names, or object counts.",
+    "Model-specific counts and names remain in 05_models/<model_id>/inventory and mappings_model."
+  ]
+}

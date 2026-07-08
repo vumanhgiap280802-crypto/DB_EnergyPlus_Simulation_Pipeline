@@ -1,0 +1,42 @@
+case_id,run_id,line_number,severity,message
+CH_A_2BR_S0,run_CH_A_2BR_S0,2,Warning,Timestep: Requested number (2) is less than the suggested minimum of 4.
+CH_A_2BR_S0,run_CH_A_2BR_S0,5,Warning,GetSurfaceData: Entered Zone Floor Areas differ from calculated Zone Floor Area(s).
+CH_A_2BR_S0,run_CH_A_2BR_S0,8,Warning,Entered Zone Volumes differ from calculated zone volume(s).
+CH_A_2BR_S0,run_CH_A_2BR_S0,10,Warning,CheckUsedConstructions: There are 6 nominally unused constructions in input.
+CH_A_2BR_S0,run_CH_A_2BR_S0,12,Warning,"GetInternalHeatGains: People=""PEOPLE BLOCK1:APARTMENTXAXNEWXPNX0"" has comfort related schedules but no thermal comfort model selected."
+CH_A_2BR_S0,run_CH_A_2BR_S0,16,Warning,"GetInternalHeatGains: People=""PEOPLE BLOCK1:APARTMENTXAXNEWXPKXP"" has comfort related schedules but no thermal comfort model selected."
+CH_A_2BR_S0,run_CH_A_2BR_S0,20,Warning,"GetInternalHeatGains: People=""PEOPLE BLOCK1:APARTMENTXAXNEWXPNX0Q1"" has comfort related schedules but no thermal comfort model selected."
+CH_A_2BR_S0,run_CH_A_2BR_S0,24,Warning,Calculated design heating load for zone=BLOCK1:APARTMENTXAXNEWXPNX0 is zero.
+CH_A_2BR_S0,run_CH_A_2BR_S0,26,Warning,Calculated design cooling load for zone=BLOCK1:APARTMENTXAXNEWXLOGI is zero.
+CH_A_2BR_S0,run_CH_A_2BR_S0,28,Warning,Calculated design heating load for zone=BLOCK1:APARTMENTXAXNEWXLOGI is zero.
+CH_A_2BR_S0,run_CH_A_2BR_S0,30,Warning,Calculated design heating load for zone=BLOCK1:APARTMENTXAXNEWXPKXP is zero.
+CH_A_2BR_S0,run_CH_A_2BR_S0,32,Warning,Calculated design cooling load for zone=BLOCK1:APARTMENTXAXNEWXWCX0 is zero.
+CH_A_2BR_S0,run_CH_A_2BR_S0,34,Warning,Calculated design heating load for zone=BLOCK1:APARTMENTXAXNEWXWCX0 is zero.
+CH_A_2BR_S0,run_CH_A_2BR_S0,36,Warning,Calculated design heating load for zone=BLOCK1:APARTMENTXAXNEWXPNX0Q1 is zero.
+CH_A_2BR_S0,run_CH_A_2BR_S0,38,Warning,Calculated design cooling load for zone=BLOCK1:APARTMENTXAXNEWXWCX0Q1 is zero.
+CH_A_2BR_S0,run_CH_A_2BR_S0,40,Warning,Calculated design heating load for zone=BLOCK1:APARTMENTXAXNEWXWCX0Q1 is zero.
+CH_A_2BR_S0,run_CH_A_2BR_S0,42,Warning,"Calculated partial vapor pressure is greater than the barometric pressure, so that calculated humidity ratio is invalid (PsyWFnTdpPb)."
+CH_A_2BR_S0,run_CH_A_2BR_S0,46,Warning,"Output:Meter: invalid Key Name=""NATURALGAS:FACILITY"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,47,Warning,"Output:Meter: invalid Key Name=""NATURALGAS:FACILITY"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,48,Warning,"Output:Meter: invalid Key Name=""NATURALGAS:FACILITY"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,49,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPNX0#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,50,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXLOGI#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,51,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPKXP#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,52,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXWCX0#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,53,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPNX0Q1#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,54,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXWCX0Q1#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,55,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPNX0#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,56,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXLOGI#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,57,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPKXP#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,58,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXWCX0#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,59,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPNX0Q1#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,60,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXWCX0Q1#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,61,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPNX0#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,62,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXLOGI#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,63,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPKXP#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,64,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXWCX0#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,65,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPNX0Q1#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,66,Warning,"Output:Meter: invalid Key Name=""ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXWCX0Q1#07:INTERIOREQUIPMENT*"" - not found."
+CH_A_2BR_S0,run_CH_A_2BR_S0,75,Warning,Processing Monthly Tabular Reports: Variable names not valid for this simulation
+CH_A_2BR_S0,run_CH_A_2BR_S0,78,Warning,The following Report Variables were requested but not generated -- check.rdd file
+CH_A_2BR_S0,run_CH_A_2BR_S0,127,Warning,Entered Humidity Ratio invalid (PsyWFnTdpPb)

@@ -1,0 +1,21 @@
+{
+  "run_id": "run_SAMPLE_1BR_S0",
+  "case_id": "SAMPLE_1BR_S0",
+  "batch_id": "batch_20260505_apartment_c_sample",
+  "model_id": "model_Apartment_C",
+  "dataset_id": "dataset_apartment_c_sample",
+  "mapping_set_id": "mapping_set_residential_sample",
+  "run_path": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0",
+  "generated_path": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated",
+  "results_path": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/results",
+  "logs_path": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/logs",
+  "validation_path": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/validation",
+  "status": "ready",
+  "created_at": "2026-05-05",
+  "notes": [
+    "DesignBuilder apply plans, patched IDF evidence, and pre-simulation validation should be placed in generated/.",
+    "EnergyPlus or DesignBuilder simulation outputs should be placed in results/.",
+    "Run logs should be placed in logs/.",
+    "Run-level checks should be placed in validation/."
+  ]
+}

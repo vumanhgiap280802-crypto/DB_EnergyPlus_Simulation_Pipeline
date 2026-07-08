@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "validation_checklist_template",
+  "type": "object",
+  "description": "Row schema for 04_data_library/datasets/dataset_TEMPLATE/validation/validation_checklist_TEMPLATE.csv.",
+  "x_workspace_role": "dataset_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "04_data_library/datasets/dataset_TEMPLATE/validation/validation_checklist_TEMPLATE.csv"
+  ],
+  "properties": {
+    "check_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `check_id` from source data."
+    },
+    "check_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `check_name` from source data."
+    },
+    "target_file": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `target_file` from source data."
+    },
+    "expected_result": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `expected_result` from source data."
+    },
+    "status": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `status` from source data."
+    },
+    "notes": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `notes` from source data."
+    }
+  },
+  "required": [
+    "check_id",
+    "check_name",
+    "target_file",
+    "expected_result",
+    "status",
+    "notes"
+  ],
+  "additionalProperties": false
+}

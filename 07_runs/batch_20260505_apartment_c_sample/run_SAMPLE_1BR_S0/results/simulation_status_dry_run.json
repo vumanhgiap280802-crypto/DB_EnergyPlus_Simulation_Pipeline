@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-05-08T13:55:32",
+  "hook": "after_energy_simulation",
+  "overall_status": "PASS",
+  "status_counts": {
+    "PASS": 6,
+    "DRY_RUN": 4
+  },
+  "source_dir": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_20260505_apartment_c_sample\\run_SAMPLE_1BR_S0\\results",
+  "results_path": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/results",
+  "source_output_mtimes": {
+    "eplusout.sql": "2026-05-07T12:14:30",
+    "eplustbl.csv": "2026-05-07T12:14:30",
+    "eplusout.err": "2026-05-07T12:14:30",
+    "eplusout.end": "2026-05-07T12:14:30"
+  },
+  "dry_run": true
+}

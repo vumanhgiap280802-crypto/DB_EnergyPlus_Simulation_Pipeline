@@ -1,0 +1,3 @@
+mapping_set_id,scope,mapping_path,parameter_mapping,output_mapping,result_kpi_mapping,status,notes
+mapping_set_residential_sample,residential,04_data_library/mappings_global/mapping_set_residential_sample,parameter_mapping.csv,output_mapping.csv,result_kpi_mapping.csv,ready,Sample residential global mapping set validated for hook build
+mapping_set_TEMPLATE,template,04_data_library/mappings_global/mapping_set_TEMPLATE,parameter_mapping.csv,output_mapping.csv,result_kpi_mapping.csv,template,Template mapping folder; copy before creating a real mapping set

@@ -1,0 +1,19 @@
+status,check_group,check_name,source_file,row_count,message,details
+PASS,files,zone_mapping.csv,05_models/model_Apartment_C/mappings_model/zone_mapping.csv,4,Mapping file exists with required columns.,
+PASS,files,load_object_mapping.csv,05_models/model_Apartment_C/mappings_model/load_object_mapping.csv,20,Mapping file exists with required columns.,
+PASS,files,schedule_mapping.csv,05_models/model_Apartment_C/mappings_model/schedule_mapping.csv,13,Mapping file exists with required columns.,
+PASS,files,output_object_mapping.csv,05_models/model_Apartment_C/mappings_model/output_object_mapping.csv,8,Mapping file exists with required columns.,
+PASS,files,kpi_mapping_model.csv,05_models/model_Apartment_C/mappings_model/kpi_mapping_model.csv,8,Mapping file exists with required columns.,
+PASS,files,mapping_build_report.csv,05_models/model_Apartment_C/mappings_model/mapping_build_report.csv,5,Mapping file exists with required columns.,
+PASS,identity,zone_mapping.csv,05_models/model_Apartment_C/mappings_model/zone_mapping.csv,4,Rows point to the selected model_id and dataset_id.,
+PASS,identity,load_object_mapping.csv,05_models/model_Apartment_C/mappings_model/load_object_mapping.csv,20,Rows point to the selected model_id and dataset_id.,
+PASS,identity,schedule_mapping.csv,05_models/model_Apartment_C/mappings_model/schedule_mapping.csv,13,Rows point to the selected model_id and dataset_id.,
+PASS,identity,output_object_mapping.csv,05_models/model_Apartment_C/mappings_model/output_object_mapping.csv,8,Rows point to the selected model_id and dataset_id.,
+PASS,identity,kpi_mapping_model.csv,05_models/model_Apartment_C/mappings_model/kpi_mapping_model.csv,8,Rows point to the selected model_id and dataset_id.,
+PASS,identity,mapping_build_report.csv,05_models/model_Apartment_C/mappings_model/mapping_build_report.csv,5,Rows point to the selected model_id and dataset_id.,
+PASS,zone_mapping,zone_cross_reference,05_models/model_Apartment_C/mappings_model/zone_mapping.csv,4,Zones in mapping match normalized source and baseline IDF inventory.,duplicates=[]; missing_from_mapping=[]; missing_from_idf=[]; flagged_missing=[]
+PASS,load_mapping,load_cross_reference,05_models/model_Apartment_C/mappings_model/load_object_mapping.csv,20,Load mapping points to expected IDF load objects.,expected_rows=20; issues=[]; warnings=[]
+PASS,schedule_mapping,schedule_logic,05_models/model_Apartment_C/mappings_model/schedule_mapping.csv,13,Schedule mapping rules are consistent.,expected_rows=13; issues=[]; warnings=[]
+PASS,output_mapping,output_logic,05_models/model_Apartment_C/mappings_model/output_object_mapping.csv,8,Output mapping is ready.,"expected_rows=8; issues=[]; warnings=[]; planned_actions=['row 2: output will be handled by hook action add_if_missing', 'row 3: output will be handled by hook action add_hourly_if_missing', 'row 4: output will be handled by hook action add_hourly_if_missing', 'row 5: output will be handled by hook action add_hourly_if_missing', 'row 9: output will be handled by hook action add_if_discovery_run']"
+PASS,kpi_mapping,kpi_sources,05_models/model_Apartment_C/mappings_model/kpi_mapping_model.csv,8,KPI mapping sources are available.,expected_rows=8; issues=[]; warnings=[]
+PASS,build_report,row_and_warning_counts,05_models/model_Apartment_C/mappings_model/mapping_build_report.csv,5,mapping_build_report matches actual mapping files.,

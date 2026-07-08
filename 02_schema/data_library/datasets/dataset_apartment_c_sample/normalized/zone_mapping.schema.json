@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "zone_mapping",
+  "type": "object",
+  "description": "Row schema for 04_data_library/datasets/dataset_apartment_c_sample/normalized/zone_mapping.csv.",
+  "x_workspace_role": "dataset_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "04_data_library/datasets/dataset_apartment_c_sample/normalized/zone_mapping.csv"
+  ],
+  "properties": {
+    "model_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `model_id` from source data."
+    },
+    "unit_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `unit_type` from source data."
+    },
+    "zone_group": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `zone_group` from source data."
+    },
+    "zone_function": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `zone_function` from source data."
+    },
+    "idf_zone_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `idf_zone_name` from source data."
+    },
+    "floor_area_m2": {
+      "type": [
+        "number"
+      ],
+      "description": "Column `floor_area_m2` from source data."
+    },
+    "volume_m3": {
+      "type": [
+        "number"
+      ],
+      "description": "Column `volume_m3` from source data."
+    },
+    "apply_people": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `apply_people` from source data."
+    },
+    "apply_lights": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `apply_lights` from source data."
+    },
+    "apply_equipment": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `apply_equipment` from source data."
+    },
+    "apply_infiltration": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `apply_infiltration` from source data."
+    },
+    "apply_setpoint": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `apply_setpoint` from source data."
+    },
+    "note": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "model_id",
+    "unit_type",
+    "zone_group",
+    "zone_function",
+    "idf_zone_name",
+    "floor_area_m2",
+    "volume_m3",
+    "apply_people",
+    "apply_lights",
+    "apply_equipment",
+    "apply_infiltration",
+    "apply_setpoint",
+    "note"
+  ],
+  "additionalProperties": false
+}

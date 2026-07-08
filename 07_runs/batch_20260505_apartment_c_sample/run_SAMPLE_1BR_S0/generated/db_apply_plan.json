@@ -1,0 +1,66 @@
+{
+  "generated_at": "2026-05-08T14:08:36",
+  "plan_status": "WARN",
+  "active_run": {
+    "active_batch_id": "batch_20260505_apartment_c_sample",
+    "active_case_id": "SAMPLE_1BR_S0",
+    "active_run_id": "run_SAMPLE_1BR_S0",
+    "mode": "sample",
+    "fail_fast": true,
+    "workspace_stage": "engine_build"
+  },
+  "ids": {
+    "batch_id": "batch_20260505_apartment_c_sample",
+    "case_id": "SAMPLE_1BR_S0",
+    "run_id": "run_SAMPLE_1BR_S0",
+    "model_id": "model_Apartment_C",
+    "dataset_id": "dataset_apartment_c_sample",
+    "mapping_set_id": "mapping_set_residential_sample"
+  },
+  "sources": {
+    "case_context": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/case_context.json",
+    "preflight_status": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/validation/preflight_status.json",
+    "load_object_mapping": "05_models/model_Apartment_C/mappings_model/load_object_mapping.csv",
+    "schedule_mapping": "05_models/model_Apartment_C/mappings_model/schedule_mapping.csv",
+    "output_object_mapping": "05_models/model_Apartment_C/mappings_model/output_object_mapping.csv",
+    "kpi_mapping_model": "05_models/model_Apartment_C/mappings_model/kpi_mapping_model.csv",
+    "loads_setpoints": "04_data_library/datasets/dataset_apartment_c_sample/normalized/loads_setpoints.csv",
+    "schedule_profile": "04_data_library/datasets/dataset_apartment_c_sample/normalized/schedule_profile.csv",
+    "template_link_discovery": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_template_link_discovery_report.csv"
+  },
+  "outputs": {
+    "zone_loads": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_tables/zone_loads_to_apply.csv",
+    "schedules": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_tables/schedules_to_apply.csv",
+    "template_links": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_tables/template_links_to_apply.csv",
+    "output_requests": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_tables/output_requests_to_apply.csv",
+    "kpis": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_tables/kpis_to_collect.csv",
+    "summary": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_tables/apply_plan_summary.csv",
+    "manifest": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_plan.json"
+  },
+  "counts": {
+    "zone_loads": 20,
+    "schedules": 13,
+    "template_links": 24,
+    "output_requests": 8,
+    "kpis": 8,
+    "loads_setpoints_source_rows": 4,
+    "schedule_profile_source_rows": 24,
+    "warnings": 1
+  },
+  "warnings": [
+    "Some template-aware rows still need DesignBuilder link discovery."
+  ],
+  "stages": {
+    "before_energy_idf_generation": [
+      "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_tables/zone_loads_to_apply.csv",
+      "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_tables/schedules_to_apply.csv",
+      "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_tables/template_links_to_apply.csv"
+    ],
+    "before_energy_simulation": [
+      "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_tables/output_requests_to_apply.csv"
+    ],
+    "after_energy_simulation": [
+      "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_apply_tables/kpis_to_collect.csv"
+    ]
+  }
+}

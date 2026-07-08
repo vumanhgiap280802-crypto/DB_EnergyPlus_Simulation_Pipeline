@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "result_kpi_mapping",
+  "type": "object",
+  "description": "Row schema for 04_data_library/datasets/dataset_apartment_c_sample/normalized/result_kpi_mapping.csv.",
+  "x_workspace_role": "dataset_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "04_data_library/datasets/dataset_apartment_c_sample/normalized/result_kpi_mapping.csv"
+  ],
+  "properties": {
+    "kpi_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `kpi_name` from source data."
+    },
+    "source_file": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `source_file` from source data."
+    },
+    "source_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `source_type` from source data."
+    },
+    "key_value": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `key_value` from source data."
+    },
+    "variable_or_meter": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `variable_or_meter` from source data."
+    },
+    "frequency": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `frequency` from source data."
+    },
+    "aggregation": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `aggregation` from source data."
+    },
+    "unit_in": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `unit_in` from source data."
+    },
+    "unit_out": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `unit_out` from source data."
+    },
+    "conversion": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `conversion` from source data."
+    },
+    "note": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "kpi_name",
+    "source_file",
+    "source_type",
+    "key_value",
+    "variable_or_meter",
+    "frequency",
+    "aggregation",
+    "unit_in",
+    "unit_out",
+    "conversion",
+    "note"
+  ],
+  "additionalProperties": false
+}

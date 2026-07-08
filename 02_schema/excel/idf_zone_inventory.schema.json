@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "excel_idf_zone_inventory",
+  "type": "object",
+  "description": "Row schema for sheet `idf_zone_inventory` in `DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx`. Header row is row 4.",
+  "x_workspace_role": "excel_sheet_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "01_sources/excel/DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx"
+  ],
+  "properties": {
+    "idf_zone_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `idf_zone_name` from source data."
+    },
+    "floor_area_m2": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `floor_area_m2` from source data."
+    },
+    "volume_m3": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `volume_m3` from source data."
+    },
+    "people_object": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `people_object` from source data."
+    },
+    "existing_people_per_m2": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `existing_people_per_m2` from source data."
+    },
+    "lights_object": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `lights_object` from source data."
+    },
+    "existing_lighting_w_m2": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `existing_lighting_w_m2` from source data."
+    },
+    "equipment_object": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `equipment_object` from source data."
+    },
+    "existing_equipment_w_m2": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `existing_equipment_w_m2` from source data."
+    },
+    "infiltration_object": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `infiltration_object` from source data."
+    },
+    "existing_infiltration_method": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `existing_infiltration_method` from source data."
+    },
+    "existing_infiltration_flow_m3s": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `existing_infiltration_flow_m3s` from source data."
+    },
+    "heating_setpoint_schedule": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `heating_setpoint_schedule` from source data."
+    },
+    "cooling_setpoint_schedule": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `cooling_setpoint_schedule` from source data."
+    },
+    "ideal_loads_object": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Column `ideal_loads_object` from source data."
+    }
+  },
+  "required": [
+    "idf_zone_name",
+    "floor_area_m2",
+    "volume_m3",
+    "people_object",
+    "existing_people_per_m2",
+    "lights_object",
+    "existing_lighting_w_m2",
+    "equipment_object",
+    "existing_equipment_w_m2",
+    "infiltration_object",
+    "existing_infiltration_method",
+    "existing_infiltration_flow_m3s",
+    "heating_setpoint_schedule",
+    "cooling_setpoint_schedule",
+    "ideal_loads_object"
+  ],
+  "additionalProperties": false,
+  "x_excel_sheet_name": "idf_zone_inventory",
+  "x_header_row": 4,
+  "x_data_row_count": 4
+}

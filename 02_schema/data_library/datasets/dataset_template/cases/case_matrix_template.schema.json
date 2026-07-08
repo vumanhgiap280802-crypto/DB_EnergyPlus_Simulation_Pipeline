@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "case_matrix_template",
+  "type": "object",
+  "description": "Row schema for 04_data_library/datasets/dataset_TEMPLATE/cases/case_matrix_TEMPLATE.csv.",
+  "x_workspace_role": "dataset_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "04_data_library/datasets/dataset_TEMPLATE/cases/case_matrix_TEMPLATE.csv"
+  ],
+  "properties": {
+    "case_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `case_id` from source data."
+    },
+    "case_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `case_name` from source data."
+    },
+    "model_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `model_id` from source data."
+    },
+    "dataset_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `dataset_id` from source data."
+    },
+    "mapping_set_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `mapping_set_id` from source data."
+    },
+    "status": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `status` from source data."
+    },
+    "notes": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `notes` from source data."
+    }
+  },
+  "required": [
+    "case_id",
+    "case_name",
+    "model_id",
+    "dataset_id",
+    "mapping_set_id",
+    "status",
+    "notes"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,143 @@
+Program Version,EnergyPlus, Version 9.4.0-217a24fc09, YMD=2026.05.09 17:11,
+   ** Warning ** Timestep: Requested number (2) is less than the suggested minimum of 4.
+   **   ~~~   ** Please see entry for Timestep in Input/Output Reference for discussion of considerations.
+   ************* Beginning Zone Sizing Calculations
+   ** Warning ** GetSurfaceData: Entered Zone Floor Areas differ from calculated Zone Floor Area(s).
+   **   ~~~   ** ...use Output:Diagnostics,DisplayExtraWarnings; to show more details on individual zones.
+   ************* Note that the following warning(s) may/will occur if you have not enclosed your zone completely.
+   ** Warning ** Entered Zone Volumes differ from calculated zone volume(s).
+   **   ~~~   ** ...use Output:Diagnostics,DisplayExtraWarnings; to show more details on individual zones.
+   ** Warning ** CheckUsedConstructions: There are 6 nominally unused constructions in input.
+   **   ~~~   ** For explicit details on each unused construction, use Output:Diagnostics,DisplayExtraWarnings;
+   ** Warning ** GetInternalHeatGains: People="PEOPLE BLOCK1:APARTMENTXAXNEWXPNX0" has comfort related schedules but no thermal comfort model selected.
+   **   ~~~   ** If schedules are specified for air velocity, clothing insulation, and/or work efficiency but no thermal comfort
+   **   ~~~   ** thermal comfort model is selected, the schedules will be listed as unused schedules in the .err file.
+   **   ~~~   ** To avoid these errors, select a valid thermal comfort model or eliminate these schedules in the PEOPLE input.
+   ** Warning ** GetInternalHeatGains: People="PEOPLE BLOCK1:APARTMENTXAXNEWXPKXP" has comfort related schedules but no thermal comfort model selected.
+   **   ~~~   ** If schedules are specified for air velocity, clothing insulation, and/or work efficiency but no thermal comfort
+   **   ~~~   ** thermal comfort model is selected, the schedules will be listed as unused schedules in the .err file.
+   **   ~~~   ** To avoid these errors, select a valid thermal comfort model or eliminate these schedules in the PEOPLE input.
+   ** Warning ** GetInternalHeatGains: People="PEOPLE BLOCK1:APARTMENTXAXNEWXPNX0Q1" has comfort related schedules but no thermal comfort model selected.
+   **   ~~~   ** If schedules are specified for air velocity, clothing insulation, and/or work efficiency but no thermal comfort
+   **   ~~~   ** thermal comfort model is selected, the schedules will be listed as unused schedules in the .err file.
+   **   ~~~   ** To avoid these errors, select a valid thermal comfort model or eliminate these schedules in the PEOPLE input.
+   ** Warning ** Calculated design heating load for zone=BLOCK1:APARTMENTXAXNEWXPNX0 is zero.
+   **   ~~~   ** Check Sizing:Zone and ZoneControl:Thermostat inputs.
+   ** Warning ** Calculated design cooling load for zone=BLOCK1:APARTMENTXAXNEWXLOGI is zero.
+   **   ~~~   ** Check Sizing:Zone and ZoneControl:Thermostat inputs.
+   ** Warning ** Calculated design heating load for zone=BLOCK1:APARTMENTXAXNEWXLOGI is zero.
+   **   ~~~   ** Check Sizing:Zone and ZoneControl:Thermostat inputs.
+   ** Warning ** Calculated design heating load for zone=BLOCK1:APARTMENTXAXNEWXPKXP is zero.
+   **   ~~~   ** Check Sizing:Zone and ZoneControl:Thermostat inputs.
+   ** Warning ** Calculated design cooling load for zone=BLOCK1:APARTMENTXAXNEWXWCX0 is zero.
+   **   ~~~   ** Check Sizing:Zone and ZoneControl:Thermostat inputs.
+   ** Warning ** Calculated design heating load for zone=BLOCK1:APARTMENTXAXNEWXWCX0 is zero.
+   **   ~~~   ** Check Sizing:Zone and ZoneControl:Thermostat inputs.
+   ** Warning ** Calculated design heating load for zone=BLOCK1:APARTMENTXAXNEWXPNX0Q1 is zero.
+   **   ~~~   ** Check Sizing:Zone and ZoneControl:Thermostat inputs.
+   ** Warning ** Calculated design cooling load for zone=BLOCK1:APARTMENTXAXNEWXWCX0Q1 is zero.
+   **   ~~~   ** Check Sizing:Zone and ZoneControl:Thermostat inputs.
+   ** Warning ** Calculated design heating load for zone=BLOCK1:APARTMENTXAXNEWXWCX0Q1 is zero.
+   **   ~~~   ** Check Sizing:Zone and ZoneControl:Thermostat inputs.
+   ** Warning ** Calculated partial vapor pressure is greater than the barometric pressure, so that calculated humidity ratio is invalid (PsyWFnTdpPb).
+   **   ~~~   **  Routine=UpdateZoneSizing, During Sizing, Environment=WINTER DESIGN DAY IN UNTITLED (01-01:31-12), at Simulation time=01/15 24:00 - 24:30
+   **   ~~~   **  Dew-Point= 100.00 Barometric Pressure= 101252.94
+   **   ~~~   ** Instead, calculated Humidity Ratio at 99.0 (1 degree less) = 17.8963 will be used. Simulation continues.
+   ** Warning ** Output:Meter: invalid Key Name="NATURALGAS:FACILITY" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="NATURALGAS:FACILITY" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="NATURALGAS:FACILITY" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPNX0#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXLOGI#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPKXP#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXWCX0#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPNX0Q1#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXWCX0Q1#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPNX0#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXLOGI#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPKXP#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXWCX0#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPNX0Q1#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXWCX0Q1#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPNX0#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXLOGI#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPKXP#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXWCX0#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXPNX0Q1#07:INTERIOREQUIPMENT*" - not found.
+   ** Warning ** Output:Meter: invalid Key Name="ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXAXNEWXWCX0Q1#07:INTERIOREQUIPMENT*" - not found.
+   ************* Testing Individual Branch Integrity
+   ************* All Branches passed integrity testing
+   ************* Testing Individual Supply Air Path Integrity
+   ************* All Supply Air Paths passed integrity testing
+   ************* Testing Individual Return Air Path Integrity
+   ************* All Return Air Paths passed integrity testing
+   ************* No node connection errors were found.
+   ************* Beginning Simulation
+   ** Warning ** Processing Monthly Tabular Reports: Variable names not valid for this simulation
+   **   ~~~   ** ...use Output:Diagnostics,DisplayExtraWarnings; to show more details on individual variables.
+   ************* Simulation Error Summary *************
+   ** Warning ** The following Report Variables were requested but not generated -- check.rdd file
+   **   ~~~   ** Either the IDF did not contain these elements, the variable name is misspelled,
+   **   ~~~   ** or the requested variable is an advanced output which requires Output : Diagnostics, DisplayAdvancedReportVariables;
+   ************* Key=*, VarName=ZONE VENTILATION AIR CHANGE RATE, Frequency=Daily
+   ************* Key=*, VarName=ZONE VENTILATION AIR CHANGE RATE, Frequency=Monthly
+   ************* Key=*, VarName=ZONE VENTILATION AIR CHANGE RATE, Frequency=
+   ************* Key=*, VarName=ZONE VENTILATION FAN ELECTRICITY ENERGY, Frequency=Daily
+   ************* Key=*, VarName=FAN ELECTRICITY RATE, Frequency=Daily
+   ************* Key=*, VarName=ZONE RADIANT HVAC HEATING RATE, Frequency=Daily
+   ************* Key=*, VarName=ZONE VENTILATION FAN ELECTRICITY ENERGY, Frequency=Monthly
+   ************* Key=*, VarName=FAN ELECTRICITY RATE, Frequency=Monthly
+   ************* Key=*, VarName=ZONE RADIANT HVAC HEATING RATE, Frequency=Monthly
+   ************* Key=*, VarName=ZONE VENTILATION FAN ELECTRICITY ENERGY, Frequency=
+   ************* Key=*, VarName=FAN ELECTRICITY RATE, Frequency=
+   ************* Key=*, VarName=ZONE RADIANT HVAC HEATING RATE, Frequency=
+   ************* Key=*, VarName=ZONE VENTILATION SENSIBLE HEAT LOSS ENERGY, Frequency=Daily
+   ************* Key=*, VarName=ZONE VENTILATION SENSIBLE HEAT GAIN ENERGY, Frequency=Daily
+   ************* Key=*, VarName=ZONE MIXING SENSIBLE HEAT LOSS ENERGY, Frequency=Daily
+   ************* Key=*, VarName=ZONE MIXING SENSIBLE HEAT GAIN ENERGY, Frequency=Daily
+   ************* Key=*, VarName=ZONE MIXING STANDARD DENSITY VOLUME FLOW RATE, Frequency=Daily
+   ************* Key=*, VarName=ZONE VENTILATION STANDARD DENSITY VOLUME FLOW RATE, Frequency=Daily
+   ************* Key=*, VarName=OTHER EQUIPMENT NATURALGAS RATE, Frequency=Daily
+   ************* Key=*, VarName=ZONE LIGHTS ELECTRIC POWER, Frequency=Daily
+   ************* Key=*, VarName=ZONE VENTILATION SENSIBLE HEAT LOSS ENERGY, Frequency=Monthly
+   ************* Key=*, VarName=ZONE VENTILATION SENSIBLE HEAT GAIN ENERGY, Frequency=Monthly
+   ************* Key=*, VarName=ZONE MIXING SENSIBLE HEAT LOSS ENERGY, Frequency=Monthly
+   ************* Key=*, VarName=ZONE MIXING SENSIBLE HEAT GAIN ENERGY, Frequency=Monthly
+   ************* Key=*, VarName=ZONE MIXING STANDARD DENSITY VOLUME FLOW RATE, Frequency=Monthly
+   ************* Key=*, VarName=ZONE VENTILATION STANDARD DENSITY VOLUME FLOW RATE, Frequency=Monthly
+   ************* Key=*, VarName=OTHER EQUIPMENT NATURALGAS RATE, Frequency=Monthly
+   ************* Key=*, VarName=ZONE LIGHTS ELECTRIC POWER, Frequency=Monthly
+   ************* Key=*, VarName=ZONE VENTILATION SENSIBLE HEAT LOSS ENERGY, Frequency=
+   ************* Key=*, VarName=ZONE VENTILATION SENSIBLE HEAT GAIN ENERGY, Frequency=
+   ************* Key=*, VarName=ZONE MIXING SENSIBLE HEAT LOSS ENERGY, Frequency=
+   ************* Key=*, VarName=ZONE MIXING SENSIBLE HEAT GAIN ENERGY, Frequency=
+   ************* Key=*, VarName=ZONE MIXING STANDARD DENSITY VOLUME FLOW RATE, Frequency=
+   ************* Key=*, VarName=ZONE VENTILATION STANDARD DENSITY VOLUME FLOW RATE, Frequency=
+   ************* Key=*, VarName=OTHER EQUIPMENT NATURALGAS RATE, Frequency=
+   ************* Key=*, VarName=ZONE LIGHTS ELECTRIC POWER, Frequency=
+   ************* There are 1 unused objects in input.
+   ************* Use Output:Diagnostics,DisplayUnusedObjects; to see them.
+   ************* There are 25 unused schedules in input.
+   ************* There are 3 unused week schedules in input.
+   ************* There are 5 unused day schedules in input.
+   ************* Use Output:Diagnostics,DisplayUnusedSchedules; to see them.
+   *************
+   ************* ===== Recurring Error Summary =====
+   ************* The following recurring error messages occurred.
+   *************
+   *************  ** Warning ** Entered Humidity Ratio invalid (PsyWFnTdpPb)
+   *************  **   ~~~   **   This error occurred 3 total times;
+   *************  **   ~~~   **   during Warmup 0 times;
+   *************  **   ~~~   **   during Sizing 3 times.
+   *************  **   ~~~   **   Max=17.896345 []  Min=17.896345 []
+   *************
+   *************
+   ************* ===== Final Error Summary =====
+   ************* The following error categories occurred.  Consider correcting or noting.
+   ************* Nominally Unused Constructions
+   ************* ..The nominally unused constructions warning is provided to alert you to potential conditions that can cause
+   ************* ..extra time during simulation. Each construction is calculated by the algorithm indicated in the HeatBalanceAlgorithm
+   ************* ..object. You may remove the constructions indicated (when you use the DisplayExtraWarnings option).
+   *************
+   ************* EnergyPlus Warmup Error Summary. During Warmup: 0 Warning; 0 Severe Errors.
+   ************* EnergyPlus Sizing Error Summary. During Sizing: 15 Warning; 0 Severe Errors.
+   ************* EnergyPlus Completed Successfully-- 42 Warning; 0 Severe Errors; Elapsed Time=00hr 00min 11.51sec

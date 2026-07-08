@@ -1,0 +1,46 @@
+timestamp,hook,case_id,schedule_id,source_field,target_schedule_name,candidate_table_name,object_level,status,saved_table_path,message
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,occupancy_fraction,res_weekday_sample_occupancy,res_weekday_sample_occupancy,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,,res_weekday_sample,res_weekday_sample,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,lighting_fraction,res_weekday_sample_lighting,res_weekday_sample_lighting,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,equipment_fraction,res_weekday_sample_equipment,res_weekday_sample_equipment,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,cooling_available_fraction,res_weekday_sample_cooling_availability,res_weekday_sample_cooling_availability,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,dhw_fraction,res_weekday_sample_dhw,res_weekday_sample_dhw,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,heating_setpoint_c,BLOCK1:APARTMENTXCXPB Heating Setpoint Schedule,BLOCK1:APARTMENTXCXPB Heating Setpoint Schedule,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,cooling_setpoint_c,BLOCK1:APARTMENTXCXPB Cooling SP Sch,BLOCK1:APARTMENTXCXPB Cooling SP Sch,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,heating_setpoint_c,BLOCK1:APARTMENTXCXPNXPK Heating Setpoint Schedule,BLOCK1:APARTMENTXCXPNXPK Heating Setpoint Schedule,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,cooling_setpoint_c,BLOCK1:APARTMENTXCXPNXPK Cooling SP Sch,BLOCK1:APARTMENTXCXPNXPK Cooling SP Sch,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,heating_setpoint_c,BLOCK1:APARTMENTXCXWCX01 Heating Setpoint Schedule,BLOCK1:APARTMENTXCXWCX01 Heating Setpoint Schedule,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,cooling_setpoint_c,BLOCK1:APARTMENTXCXWCX01 Cooling SP Sch,BLOCK1:APARTMENTXCXWCX01 Cooling SP Sch,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,heating_setpoint_c,BLOCK1:APARTMENTXCXLOGIA Heating Setpoint Schedule,BLOCK1:APARTMENTXCXLOGIA Heating Setpoint Schedule,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,cooling_setpoint_c,BLOCK1:APARTMENTXCXLOGIA Cooling SP Sch,BLOCK1:APARTMENTXCXLOGIA Cooling SP Sch,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Schedules,Schedules,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Schedule,Schedule,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,ActivitySchedules,ActivitySchedules,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,CompactSchedules,CompactSchedules,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,OperationSchedules,OperationSchedules,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Profiles,Profiles,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Activities,Activities,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Activity,Activity,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,ActivityTemplates,ActivityTemplates,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Activity Templates,Activity Templates,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,ActivityData,ActivityData,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Lighting,Lighting,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,LightingTemplates,LightingTemplates,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Lighting Templates,Lighting Templates,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,LightingData,LightingData,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,ElectricLighting,ElectricLighting,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Equipment,Equipment,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,EquipmentTemplates,EquipmentTemplates,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Equipment Templates,Equipment Templates,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,EquipmentData,EquipmentData,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Gains,Gains,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,InternalGains,InternalGains,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Internal Gains,Internal Gains,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Infiltration,Infiltration,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Ventilation,Ventilation,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,NaturalVentilation,NaturalVentilation,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,HVAC,HVAC,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,HVACTemplates,HVACTemplates,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,HVAC Templates,HVAC Templates,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Systems,Systems,Site/Building,DRY_RUN,,DesignBuilder API is not available.
+2026-05-05T17:54:02,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,SystemTemplates,SystemTemplates,Site/Building,DRY_RUN,,DesignBuilder API is not available.

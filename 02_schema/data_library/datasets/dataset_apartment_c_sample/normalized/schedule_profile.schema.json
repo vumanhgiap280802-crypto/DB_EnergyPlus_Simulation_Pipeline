@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "schedule_profile",
+  "type": "object",
+  "description": "Row schema for 04_data_library/datasets/dataset_apartment_c_sample/normalized/schedule_profile.csv.",
+  "x_workspace_role": "dataset_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "04_data_library/datasets/dataset_apartment_c_sample/normalized/schedule_profile.csv"
+  ],
+  "properties": {
+    "schedule_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `schedule_id` from source data."
+    },
+    "day_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `day_type` from source data."
+    },
+    "hour": {
+      "type": [
+        "integer"
+      ],
+      "description": "Column `hour` from source data."
+    },
+    "occupancy_fraction": {
+      "type": [
+        "number"
+      ],
+      "description": "Column `occupancy_fraction` from source data."
+    },
+    "lighting_fraction": {
+      "type": [
+        "number"
+      ],
+      "description": "Column `lighting_fraction` from source data."
+    },
+    "equipment_fraction": {
+      "type": [
+        "number"
+      ],
+      "description": "Column `equipment_fraction` from source data."
+    },
+    "cooling_available_fraction": {
+      "type": [
+        "number"
+      ],
+      "description": "Column `cooling_available_fraction` from source data."
+    },
+    "dhw_fraction": {
+      "type": [
+        "number"
+      ],
+      "description": "Column `dhw_fraction` from source data."
+    },
+    "note": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "schedule_id",
+    "day_type",
+    "hour",
+    "occupancy_fraction",
+    "lighting_fraction",
+    "equipment_fraction",
+    "cooling_available_fraction",
+    "dhw_fraction",
+    "note"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "active_run",
+  "type": "object",
+  "description": "Row schema for 04_data_library/datasets/dataset_apartment_c_sample/normalized/active_run.csv.",
+  "x_workspace_role": "dataset_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "04_data_library/datasets/dataset_apartment_c_sample/normalized/active_run.csv"
+  ],
+  "properties": {
+    "key": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `key` from source data."
+    },
+    "value": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `value` from source data."
+    },
+    "note": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "key",
+    "value",
+    "note"
+  ],
+  "additionalProperties": false
+}

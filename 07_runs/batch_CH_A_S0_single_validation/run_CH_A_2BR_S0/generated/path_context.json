@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-05-12T16:45:53",
+  "active_run": {
+    "active_batch_id": "batch_CH_A_S0_single_validation",
+    "active_case_id": "CH_A_2BR_S0",
+    "active_run_id": "run_CH_A_2BR_S0",
+    "mode": "single_case_validation",
+    "fail_fast": true,
+    "workspace_stage": "engine_build"
+  },
+  "batch": {
+    "batch_id": "batch_CH_A_S0_single_validation",
+    "model_id": "model_CAN_HO_A",
+    "dataset_id": "designbuilder_social_housing_hanoi_input_control",
+    "mapping_set_id": "mapping_set_residential_sample",
+    "batch_path": "07_runs/batch_CH_A_S0_single_validation",
+    "status": "ready",
+    "notes": "Batch for CH_A_2BR_S0 model and Excel dataset"
+  },
+  "case": {
+    "case_id": "CH_A_2BR_S0",
+    "batch_id": "batch_CH_A_S0_single_validation",
+    "model_id": "model_CAN_HO_A",
+    "dataset_id": "designbuilder_social_housing_hanoi_input_control",
+    "mapping_set_id": "mapping_set_residential_sample",
+    "run_path": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0",
+    "status": "ready",
+    "notes": "Case created by init_case_run.py."
+  },
+  "paths": {
+    "workspace_root": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace",
+    "batch_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_CH_A_S0_single_validation",
+    "run_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_CH_A_S0_single_validation\\run_CH_A_2BR_S0",
+    "batch_path_relative": "07_runs/batch_CH_A_S0_single_validation",
+    "run_path_relative": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0",
+    "generated_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_CH_A_S0_single_validation\\run_CH_A_2BR_S0\\generated",
+    "generated_path_relative": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/generated",
+    "results_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_CH_A_S0_single_validation\\run_CH_A_2BR_S0\\results",
+    "results_path_relative": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/results",
+    "logs_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_CH_A_S0_single_validation\\run_CH_A_2BR_S0\\logs",
+    "logs_path_relative": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/logs",
+    "validation_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_CH_A_S0_single_validation\\run_CH_A_2BR_S0\\validation",
+    "validation_path_relative": "07_runs/batch_CH_A_S0_single_validation/run_CH_A_2BR_S0/validation"
+  }
+}

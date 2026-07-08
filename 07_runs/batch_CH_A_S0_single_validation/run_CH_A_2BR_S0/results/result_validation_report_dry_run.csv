@@ -1,0 +1,6 @@
+case_id,run_id,check_name,target,status,value,message
+CH_A_2BR_S0,run_CH_A_2BR_S0,source_folder_exists,C:\Users\ASUS\AppData\Local\DesignBuilder\EnergyPlus,PASS,C:\Users\ASUS\AppData\Local\DesignBuilder\EnergyPlus,EnergyPlus output folder exists.
+CH_A_2BR_S0,run_CH_A_2BR_S0,source_file_exists,eplusout.sql,PASS,eplusout.sql,Source file exists.
+CH_A_2BR_S0,run_CH_A_2BR_S0,source_file_exists,eplustbl.csv,PASS,eplustbl.csv,Source file exists.
+CH_A_2BR_S0,run_CH_A_2BR_S0,source_file_exists,eplusout.err,PASS,eplusout.err,Source file exists.
+CH_A_2BR_S0,run_CH_A_2BR_S0,source_file_exists,eplusout.end,PASS,eplusout.end,Source file exists.

@@ -1,0 +1,78 @@
+schedule_name,object_type
+Roof Irrigation Schedule,Schedule:Compact
+Site Precipitation Schedule,Schedule:Compact
+On,Schedule:Compact
+Off,Schedule:Compact
+Work efficiency,Schedule:Compact
+OpaqueShade,Schedule:Compact
+Zone Comfort Control Type Sched,Schedule:Compact
+Design Days Only,Schedule:Compact
+0,Schedule:Day:Hourly
+50,Schedule:Day:Hourly
+Off,Schedule:Day:Hourly
+Off,Schedule:Week:Daily
+Summer Control Type Day Sch,Schedule:Day:Hourly
+Winter Control Type Day Sch,Schedule:Day:Hourly
+Summer Control Type Day Sch - cool,Schedule:Day:Hourly
+Winter Control Type Day Sch - heat,Schedule:Day:Hourly
+Summer Control Type Week Sch,Schedule:Week:Daily
+Winter Control Type Week Sch,Schedule:Week:Daily
+Summer Control Type Week Sch - cool,Schedule:Week:Daily
+Winter Control Type Week Sch - heat,Schedule:Week:Daily
+TypOperativeTempControlSch,Schedule:Compact
+OnWinterDesignDay,Schedule:Compact
+OnSummerDesignDay,Schedule:Compact
+On 24/7,Schedule:Compact
+Office_OpenOff_Occ,Schedule:Compact
+Office_OpenOff_Equip,Schedule:Compact
+Office_OpenOff_Light,Schedule:Compact
+Default Air Velocity for Comfort Calculations,Schedule:Compact
+Activity Schedule 166,Schedule:Compact
+Clothing Schedule 166,Schedule:Compact
+DHW Supply Temperature BLOCK1:APARTMENTXAXNEWXPNX0,Schedule:Compact
+DHW Mains Temperature BLOCK1:APARTMENTXAXNEWXPNX0,Schedule:Compact
+Activity Schedule 175,Schedule:Compact
+Clothing Schedule 175,Schedule:Compact
+DHW Supply Temperature BLOCK1:APARTMENTXAXNEWXLOGI,Schedule:Compact
+DHW Mains Temperature BLOCK1:APARTMENTXAXNEWXLOGI,Schedule:Compact
+Activity Schedule 182,Schedule:Compact
+Clothing Schedule 182,Schedule:Compact
+DHW Supply Temperature BLOCK1:APARTMENTXAXNEWXPKXP,Schedule:Compact
+DHW Mains Temperature BLOCK1:APARTMENTXAXNEWXPKXP,Schedule:Compact
+Activity Schedule 195,Schedule:Compact
+Clothing Schedule 195,Schedule:Compact
+DHW Supply Temperature BLOCK1:APARTMENTXAXNEWXWCX0,Schedule:Compact
+DHW Mains Temperature BLOCK1:APARTMENTXAXNEWXWCX0,Schedule:Compact
+Activity Schedule 202,Schedule:Compact
+Clothing Schedule 202,Schedule:Compact
+DHW Supply Temperature BLOCK1:APARTMENTXAXNEWXPNX0Q1,Schedule:Compact
+DHW Mains Temperature BLOCK1:APARTMENTXAXNEWXPNX0Q1,Schedule:Compact
+Activity Schedule 210,Schedule:Compact
+Clothing Schedule 210,Schedule:Compact
+DHW Supply Temperature BLOCK1:APARTMENTXAXNEWXWCX0Q1,Schedule:Compact
+DHW Mains Temperature BLOCK1:APARTMENTXAXNEWXWCX0Q1,Schedule:Compact
+Zone Control Type Sched,Schedule:Year
+BLOCK1:APARTMENTXAXNEWXPNX0 Heating Setpoint Schedule,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXPNX0 Heating Availability Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXPNX0 Cooling SP Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXPNX0 Cooling Availability Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXLOGI Heating Setpoint Schedule,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXLOGI Heating Availability Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXLOGI Cooling SP Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXLOGI Cooling Availability Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXPKXP Heating Setpoint Schedule,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXPKXP Heating Availability Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXPKXP Cooling SP Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXPKXP Cooling Availability Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXWCX0 Heating Setpoint Schedule,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXWCX0 Heating Availability Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXWCX0 Cooling SP Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXWCX0 Cooling Availability Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXPNX0Q1 Heating Setpoint Schedule,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXPNX0Q1 Heating Availability Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXPNX0Q1 Cooling SP Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXPNX0Q1 Cooling Availability Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXWCX0Q1 Heating Setpoint Schedule,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXWCX0Q1 Heating Availability Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXWCX0Q1 Cooling SP Sch,Schedule:Compact
+BLOCK1:APARTMENTXAXNEWXWCX0Q1 Cooling Availability Sch,Schedule:Compact

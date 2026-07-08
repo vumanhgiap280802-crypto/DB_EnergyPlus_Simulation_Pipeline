@@ -1,0 +1,9 @@
+model_id,dataset_id,kpi_name,source_file,source_type,key_value,variable_or_meter,frequency,aggregation,unit_in,unit_out,conversion,source_available,found_in_sqlite_dictionary,note
+model_CAN_HO_A,designbuilder_social_housing_hanoi_input_control,electricity_facility_kwh,eplusout.sql,Meter,,Electricity:Facility,RunPeriod,sum,J,kWh,/3600000,no,no,Main energy KPI.
+model_CAN_HO_A,designbuilder_social_housing_hanoi_input_control,lighting_kwh,eplusout.sql,Meter,,InteriorLights:Electricity,RunPeriod,sum,J,kWh,/3600000,no,no,Lighting end use.
+model_CAN_HO_A,designbuilder_social_housing_hanoi_input_control,equipment_kwh,eplusout.sql,Meter,,InteriorEquipment:Electricity,RunPeriod,sum,J,kWh,/3600000,no,no,Equipment end use.
+model_CAN_HO_A,designbuilder_social_housing_hanoi_input_control,eui_kwh_m2,calculated,KPI,,electricity_facility_kwh / idf_total_floor_area,Annual,divide,kWh and mÂ²,kWh/mÂ²,energy / 32.7638,calculated,,Use IDF total floor area for sample.
+model_CAN_HO_A,designbuilder_social_housing_hanoi_input_control,max_operative_temp_c,eplusout.sql,Variable,*,Zone Operative Temperature,Hourly,max,C,C,none,no,no,Debug thermal output.
+model_CAN_HO_A,designbuilder_social_housing_hanoi_input_control,max_cooling_rate_kw,eplusout.sql,Variable,*,Zone Ideal Loads Supply Air Total Cooling Rate,Hourly,max,W,kW,/1000,no,no,Optional; output requested hourly.
+model_CAN_HO_A,designbuilder_social_housing_hanoi_input_control,fatal_count,eplusout.err,ErrorLog,,Fatal,n/a,count,count,count,none,no,,Pass/fail validation.
+model_CAN_HO_A,designbuilder_social_housing_hanoi_input_control,severe_count,eplusout.err,ErrorLog,,Severe,n/a,count,count,count,none,no,,Review required if >0.

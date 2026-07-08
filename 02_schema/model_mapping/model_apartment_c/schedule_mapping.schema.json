@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "schedule_mapping",
+  "type": "object",
+  "description": "Row schema for 05_models/model_Apartment_C/mappings_model/schedule_mapping.csv.",
+  "x_workspace_role": "model_mapping_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "05_models/model_Apartment_C/mappings_model/schedule_mapping.csv"
+  ],
+  "properties": {
+    "model_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `model_id` from source data."
+    },
+    "dataset_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `dataset_id` from source data."
+    },
+    "mapping_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `mapping_type` from source data."
+    },
+    "schedule_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `schedule_id` from source data."
+    },
+    "zone_group": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `zone_group` from source data."
+    },
+    "idf_zone_name": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `idf_zone_name` from source data."
+    },
+    "source_field": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `source_field` from source data."
+    },
+    "target_schedule_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `target_schedule_name` from source data."
+    },
+    "target_object_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `target_object_type` from source data."
+    },
+    "target_value": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Column `target_value` from source data."
+    },
+    "unit": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `unit` from source data."
+    },
+    "schedule_exists": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `schedule_exists` from source data."
+    },
+    "action": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `action` from source data."
+    },
+    "note": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "model_id",
+    "dataset_id",
+    "mapping_type",
+    "schedule_id",
+    "zone_group",
+    "idf_zone_name",
+    "source_field",
+    "target_schedule_name",
+    "target_object_type",
+    "target_value",
+    "unit",
+    "schedule_exists",
+    "action",
+    "note"
+  ],
+  "additionalProperties": false
+}

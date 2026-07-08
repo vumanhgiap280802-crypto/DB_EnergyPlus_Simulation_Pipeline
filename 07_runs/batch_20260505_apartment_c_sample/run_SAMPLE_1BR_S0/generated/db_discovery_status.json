@@ -1,0 +1,35 @@
+{
+  "active_run": {
+    "active_case_id": "SAMPLE_1BR_S0", 
+    "active_run_id": "run_SAMPLE_1BR_S0", 
+    "active_batch_id": "batch_20260505_apartment_c_sample", 
+    "fail_fast": true, 
+    "mode": "sample", 
+    "workspace_stage": "engine_build"
+  }, 
+  "generated_at": "2026-05-06T10:05:57", 
+  "ids": {
+    "mapping_set_id": "mapping_set_residential_sample", 
+    "case_id": "SAMPLE_1BR_S0", 
+    "run_id": "run_SAMPLE_1BR_S0", 
+    "dataset_id": "dataset_apartment_c_sample", 
+    "batch_id": "batch_20260505_apartment_c_sample", 
+    "model_id": "model_Apartment_C"
+  }, 
+  "schedule_table_report": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_schedule_table_discovery_report.csv", 
+  "template_link_report": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_template_link_discovery_report.csv", 
+  "hook": "discover_designbuilder_attributes", 
+  "overall_status": "PASS", 
+  "notes": [
+    "READ_OK means the attribute/table can be read from the current DesignBuilder model.", 
+    "This discovery script does not set model values.", 
+    "The template link report probes Zone to template attributes and table-level links between ActivityTemplates, LightingTemplates, Schedules, and Profiles.", 
+    "Use the reports to update before_energy_idf_generation.py with confirmed mappings."
+  ], 
+  "attribute_report": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_attribute_discovery_report.csv", 
+  "status_counts": {
+    "READ_OK": 35, 
+    "READ_FAIL": 85, 
+    "MISSING_OBJECT": 432
+  }
+}

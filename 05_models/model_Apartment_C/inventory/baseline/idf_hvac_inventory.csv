@@ -1,0 +1,37 @@
+object_type,object_name,zone_name
+Sizing:Zone,BLOCK1:APARTMENTXCXPB,SupplyAirTemperature
+DesignSpecification:ZoneAirDistribution,BLOCK1:APARTMENTXCXPB,1
+DesignSpecification:OutdoorAir,BLOCK1:APARTMENTXCXPB,Sum
+ZoneControl:Thermostat,BLOCK1:APARTMENTXCXPB Thermostat,BLOCK1:APARTMENTXCXPB
+ThermostatSetpoint:DualSetpoint,Dual Setpoint - Zone BLOCK1:APARTMENTXCXPB,BLOCK1:APARTMENTXCXPB Heating Setpoint Schedule
+ZoneHVAC:EquipmentConnections,BLOCK1:APARTMENTXCXPB,BLOCK1:APARTMENTXCXPB Equipment
+ZoneHVAC:EquipmentList,BLOCK1:APARTMENTXCXPB Equipment,SequentialLoad
+ZoneHVAC:IdealLoadsAirSystem,BLOCK1:APARTMENTXCXPB Ideal Loads Air,
+NodeList,BLOCK1:APARTMENTXCXPB Inlets,Node BLOCK1:APARTMENTXCXPB In
+Sizing:Zone,BLOCK1:APARTMENTXCXPNXPK,SupplyAirTemperature
+DesignSpecification:ZoneAirDistribution,BLOCK1:APARTMENTXCXPNXPK,1
+DesignSpecification:OutdoorAir,BLOCK1:APARTMENTXCXPNXPK,Sum
+ZoneControl:Thermostat,BLOCK1:APARTMENTXCXPNXPK Thermostat,BLOCK1:APARTMENTXCXPNXPK
+ThermostatSetpoint:DualSetpoint,Dual Setpoint - Zone BLOCK1:APARTMENTXCXPNXPK,BLOCK1:APARTMENTXCXPNXPK Heating Setpoint Schedule
+ZoneHVAC:EquipmentConnections,BLOCK1:APARTMENTXCXPNXPK,BLOCK1:APARTMENTXCXPNXPK Equipment
+ZoneHVAC:EquipmentList,BLOCK1:APARTMENTXCXPNXPK Equipment,SequentialLoad
+ZoneHVAC:IdealLoadsAirSystem,BLOCK1:APARTMENTXCXPNXPK Ideal Loads Air,
+NodeList,BLOCK1:APARTMENTXCXPNXPK Inlets,Node BLOCK1:APARTMENTXCXPNXPK In
+Sizing:Zone,BLOCK1:APARTMENTXCXWCX01,SupplyAirTemperature
+DesignSpecification:ZoneAirDistribution,BLOCK1:APARTMENTXCXWCX01,1
+DesignSpecification:OutdoorAir,BLOCK1:APARTMENTXCXWCX01,Sum
+ZoneControl:Thermostat,BLOCK1:APARTMENTXCXWCX01 Thermostat,BLOCK1:APARTMENTXCXWCX01
+ThermostatSetpoint:DualSetpoint,Dual Setpoint - Zone BLOCK1:APARTMENTXCXWCX01,BLOCK1:APARTMENTXCXWCX01 Heating Setpoint Schedule
+ZoneHVAC:EquipmentConnections,BLOCK1:APARTMENTXCXWCX01,BLOCK1:APARTMENTXCXWCX01 Equipment
+ZoneHVAC:EquipmentList,BLOCK1:APARTMENTXCXWCX01 Equipment,SequentialLoad
+ZoneHVAC:IdealLoadsAirSystem,BLOCK1:APARTMENTXCXWCX01 Ideal Loads Air,
+NodeList,BLOCK1:APARTMENTXCXWCX01 Inlets,Node BLOCK1:APARTMENTXCXWCX01 In
+Sizing:Zone,BLOCK1:APARTMENTXCXLOGIA,SupplyAirTemperature
+DesignSpecification:ZoneAirDistribution,BLOCK1:APARTMENTXCXLOGIA,1
+DesignSpecification:OutdoorAir,BLOCK1:APARTMENTXCXLOGIA,Sum
+ZoneControl:Thermostat,BLOCK1:APARTMENTXCXLOGIA Thermostat,BLOCK1:APARTMENTXCXLOGIA
+ThermostatSetpoint:DualSetpoint,Dual Setpoint - Zone BLOCK1:APARTMENTXCXLOGIA,BLOCK1:APARTMENTXCXLOGIA Heating Setpoint Schedule
+ZoneHVAC:EquipmentConnections,BLOCK1:APARTMENTXCXLOGIA,BLOCK1:APARTMENTXCXLOGIA Equipment
+ZoneHVAC:EquipmentList,BLOCK1:APARTMENTXCXLOGIA Equipment,SequentialLoad
+ZoneHVAC:IdealLoadsAirSystem,BLOCK1:APARTMENTXCXLOGIA Ideal Loads Air,
+NodeList,BLOCK1:APARTMENTXCXLOGIA Inlets,Node BLOCK1:APARTMENTXCXLOGIA In

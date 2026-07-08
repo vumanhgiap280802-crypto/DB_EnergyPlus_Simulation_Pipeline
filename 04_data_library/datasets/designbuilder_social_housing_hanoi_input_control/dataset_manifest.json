@@ -1,0 +1,13 @@
+{
+  "dataset_id": "designbuilder_social_housing_hanoi_input_control",
+  "model_id": "model_CAN_HO_A",
+  "source_file": "01_sources/excel/DB_CAN_HO_A_SCRIPT.xlsx",
+  "scope": "case",
+  "case_id": "CH_A_2BR_S0",
+  "status": "ready",
+  "notes": [
+    "Dataset folder for CH_A_2BR_S0.",
+    "source_snapshot stores copied source files used to create normalized data.",
+    "normalized, cases, and validation are populated by import_excel_dataset.py."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-05-08T14:08:27",
+  "overall_status": "PASS",
+  "status_counts": {
+    "PASS": 52
+  },
+  "active_run": {
+    "active_batch_id": "batch_20260505_apartment_c_sample",
+    "active_case_id": "SAMPLE_1BR_S0",
+    "active_run_id": "run_SAMPLE_1BR_S0",
+    "mode": "sample",
+    "fail_fast": true,
+    "workspace_stage": "engine_build"
+  },
+  "ids": {
+    "batch_id": "batch_20260505_apartment_c_sample",
+    "case_id": "SAMPLE_1BR_S0",
+    "run_id": "run_SAMPLE_1BR_S0",
+    "model_id": "model_Apartment_C",
+    "dataset_id": "dataset_apartment_c_sample",
+    "mapping_set_id": "mapping_set_residential_sample"
+  },
+  "report_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_20260505_apartment_c_sample\\run_SAMPLE_1BR_S0\\validation\\preflight_report.csv"
+}

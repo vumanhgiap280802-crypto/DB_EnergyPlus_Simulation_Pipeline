@@ -1,0 +1,14 @@
+material_name,object_type
+LinearBridgingLayer,Material:NoMass
+IRTMaterial,Material:InfraredTransparent
+IDF External Rendering_.025 - mat1_.025,Material
+IDF MW Stone Wool (rolls)_.1025 - mat2_.102,Material
+IDF Timber Flooring_.005 - mat3_.005,Material
+IDF Cast Concrete (Dense)_.1 - mat4_.1,Material
+IDF IBST_CEMENT_MORTAR_15_.015 - mat7_.015,Material
+IDF IBST_BRICK_CLAY_110_.11 - mat6_.11,Material
+IDF Painted Oak_.035 - mat5_.035,Material
+IDF IBST_BRICK_CLAY_150_.15 - mat8_.15,Material
+Painted Oak_.035,Material
+Simple IDF Perfectly Clear - 1002 wintype4 - 1001,WindowMaterial:SimpleGlazingSystem
+Simple IDF Perfectly Clear - 1002 wintype3 - 1002,WindowMaterial:SimpleGlazingSystem

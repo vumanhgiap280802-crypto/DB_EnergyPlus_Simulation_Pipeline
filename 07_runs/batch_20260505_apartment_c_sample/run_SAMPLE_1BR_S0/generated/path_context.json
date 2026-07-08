@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-05-08T14:08:36",
+  "active_run": {
+    "active_batch_id": "batch_20260505_apartment_c_sample",
+    "active_case_id": "SAMPLE_1BR_S0",
+    "active_run_id": "run_SAMPLE_1BR_S0",
+    "mode": "sample",
+    "fail_fast": true,
+    "workspace_stage": "engine_build"
+  },
+  "batch": {
+    "batch_id": "batch_20260505_apartment_c_sample",
+    "model_id": "model_Apartment_C",
+    "dataset_id": "dataset_apartment_c_sample",
+    "mapping_set_id": "mapping_set_residential_sample",
+    "batch_path": "07_runs/batch_20260505_apartment_c_sample",
+    "status": "ready",
+    "notes": "Batch folder created for current sample case SAMPLE_1BR_S0; waiting for engine/simulation run"
+  },
+  "case": {
+    "case_id": "SAMPLE_1BR_S0",
+    "batch_id": "batch_20260505_apartment_c_sample",
+    "model_id": "model_Apartment_C",
+    "dataset_id": "dataset_apartment_c_sample",
+    "mapping_set_id": "mapping_set_residential_sample",
+    "run_path": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0",
+    "status": "ready",
+    "notes": "Case assigned to current batch; waiting for engine/simulation run"
+  },
+  "paths": {
+    "workspace_root": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace",
+    "batch_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_20260505_apartment_c_sample",
+    "run_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_20260505_apartment_c_sample\\run_SAMPLE_1BR_S0",
+    "batch_path_relative": "07_runs/batch_20260505_apartment_c_sample",
+    "run_path_relative": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0",
+    "generated_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_20260505_apartment_c_sample\\run_SAMPLE_1BR_S0\\generated",
+    "generated_path_relative": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated",
+    "results_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_20260505_apartment_c_sample\\run_SAMPLE_1BR_S0\\results",
+    "results_path_relative": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/results",
+    "logs_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_20260505_apartment_c_sample\\run_SAMPLE_1BR_S0\\logs",
+    "logs_path_relative": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/logs",
+    "validation_path": "C:\\Users\\ASUS\\Desktop\\Design Builder\\Script\\DB_Generic_Simulation_Workspace\\07_runs\\batch_20260505_apartment_c_sample\\run_SAMPLE_1BR_S0\\validation",
+    "validation_path_relative": "07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/validation"
+  }
+}

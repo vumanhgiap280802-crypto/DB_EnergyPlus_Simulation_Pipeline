@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "output_object_mapping",
+  "type": "object",
+  "description": "Row schema for 05_models/model_Apartment_C/mappings_model/output_object_mapping.csv.",
+  "x_workspace_role": "model_mapping_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "05_models/model_Apartment_C/mappings_model/output_object_mapping.csv"
+  ],
+  "properties": {
+    "model_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `model_id` from source data."
+    },
+    "dataset_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `dataset_id` from source data."
+    },
+    "object_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `object_type` from source data."
+    },
+    "key_value": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `key_value` from source data."
+    },
+    "variable_or_option": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `variable_or_option` from source data."
+    },
+    "frequency": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `frequency` from source data."
+    },
+    "required": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `required` from source data."
+    },
+    "idf_current_status": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `idf_current_status` from source data."
+    },
+    "script_action": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `script_action` from source data."
+    },
+    "exists_in_idf_inventory": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `exists_in_idf_inventory` from source data."
+    },
+    "available_in_output_dictionary": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "Column `available_in_output_dictionary` from source data."
+    },
+    "match_status": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `match_status` from source data."
+    },
+    "note": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "model_id",
+    "dataset_id",
+    "object_type",
+    "key_value",
+    "variable_or_option",
+    "frequency",
+    "required",
+    "idf_current_status",
+    "script_action",
+    "exists_in_idf_inventory",
+    "available_in_output_dictionary",
+    "match_status",
+    "note"
+  ],
+  "additionalProperties": false
+}

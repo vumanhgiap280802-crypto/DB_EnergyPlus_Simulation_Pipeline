@@ -1,0 +1,6 @@
+model_id,dataset_id,mapping_file,row_count,warning_count,status,built_at
+model_Apartment_C,dataset_apartment_c_sample,zone_mapping.csv,4,0,ready,2026-05-07T10:12:02
+model_Apartment_C,dataset_apartment_c_sample,load_object_mapping.csv,20,0,ready,2026-05-07T10:12:02
+model_Apartment_C,dataset_apartment_c_sample,schedule_mapping.csv,13,0,ready,2026-05-07T10:12:02
+model_Apartment_C,dataset_apartment_c_sample,output_object_mapping.csv,8,5,ready,2026-05-07T10:12:02
+model_Apartment_C,dataset_apartment_c_sample,kpi_mapping_model.csv,8,0,ready,2026-05-07T10:12:02

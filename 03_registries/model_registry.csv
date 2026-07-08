@@ -1,0 +1,4 @@
+model_id,model_path,base_path,original_idf,baseline_idf,status,notes
+model_Apartment_C,05_models/model_Apartment_C,05_models/model_Apartment_C/base,original.idf,baseline_export_from_DB.idf,ready,Apartment C sample model with base IDFs and validated bootstrap inventory
+model_CAN_HO_A,05_models/model_CAN_HO_A,05_models/model_CAN_HO_A/base,original.idf,baseline_export_from_DB.idf,ready,CAN HO A model from new DesignBuilder input IDFs
+model_TEMPLATE,05_models/model_TEMPLATE,05_models/model_TEMPLATE/base,,,template,Template folder for new models

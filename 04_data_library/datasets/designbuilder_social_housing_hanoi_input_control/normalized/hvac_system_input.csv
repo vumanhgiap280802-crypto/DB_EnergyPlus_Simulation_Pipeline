@@ -1,0 +1,19 @@
+parameter,selected_value,unit,status,note
+Cooling system type,Split DX / room AC,,imported,EDGE report page 17 implies room AC with COP 3.5.
+Cooling COP,3.5,W/W,imported,EDGE report page 17; baseline and proposal shown at COP 3.5.
+Heating system,None / no active heating modeled,,input,User to confirm whether active heating is modeled for Hanoi winter.
+Ceiling fan installed,No,,imported,EDGE report page 16; proposal installs ceiling fan in dining + living room.
+Lighting efficacy,95,lm/W,imported,EDGE report page 18; 95 lm/W assumed.
+DHW system,Boiler 100%,,imported,EDGE report page 15; no solar or heat-pump share in proposal.
+Solar hot water share,0,%,imported,EDGE report page 15.
+Heat-pump hot water share,0,%,imported,EDGE report page 15.
+Onsite PV generation,0,kWh/year,imported,EDGE report page 27 (advanced case).
+Natural ventilation lower temp,20,°C,input,Placeholder control value. Adjust to project protocol.
+Natural ventilation upper temp,32,°C,input,Placeholder control value. Adjust to project protocol.
+Operable window fraction,0.5,-,input,Placeholder user input for mixed-mode operation.
+Apartment_2BR lighting density,4,W/m²,input,From Excel Apartment_2BR row.
+Apartment_2BR equipment density,4.5,W/m²,input,From Excel Apartment_2BR row.
+Apartment_2BR infiltration,0.5,ACH,input,From Excel Apartment_2BR row.
+Apartment_2BR fresh air,7.5,L/s.person,input,From Excel Apartment_2BR row.
+Apartment_2BR cooling setpoint,26,°C,input,From Excel Apartment_2BR row.
+Apartment_2BR heating setpoint,20,°C,input,From Excel Apartment_2BR row.

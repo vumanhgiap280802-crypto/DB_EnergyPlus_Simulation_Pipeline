@@ -1,0 +1,19 @@
+parameter,value,unit,note
+Apartment code,CH-A,,Excel UnitMix.
+Layout,2BR + 2WC,,Excel UnitMix.
+Net area / unit,54.5,m²,Excel UnitMix.
+Gross area / unit,60.8,m²,Excel UnitMix.
+Units / floor,9,units/floor,Excel UnitMix.
+People / unit,2,persons/unit,Excel UnitMix; used as total target people for occupied IDF zones.
+Residential floors,18,floors,Excel UnitMix.
+Total units,162,units,Excel UnitMix.
+Total people,324,persons,Excel UnitMix.
+Total net area,8829,m²,Excel UnitMix.
+Total gross area,9849.6,m²,Excel UnitMix.
+Archetype,Apartment_2BR,,Excel archetype used for loads/HVAC mapping.
+Archetype avg gross area,60.709523809523802,m²,Excel archetype reference only.
+Archetype people / zone,2.0476190476190474,persons,Excel archetype reference only; CH-A row uses 2 persons/unit.
+IDF zone floor area total,51.4681,m²,Extracted from IDF Zone objects.
+IDF zone volume total,169.84469999999999,m³,Extracted from IDF Zone objects.
+Area check: IDF zone area / CH-A net area,0.94440000000000002,ratio,Use this to check geometry scope before comparing outputs.
+Area check: IDF zone area / CH-A gross area,0.84650000000000003,ratio,Use this to check whether IDF excludes walls/common areas.

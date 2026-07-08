@@ -1,0 +1,5 @@
+model_id,dataset_id,unit_type,zone_group,zone_function,idf_zone_name,idf_zone_exists,floor_area_m2,volume_m3,apply_people,apply_lights,apply_equipment,apply_infiltration,apply_setpoint,note
+model_Apartment_C,dataset_apartment_c_sample,1BR,service_pb,service/kitchen_or_buffer,BLOCK1:APARTMENTXCXPB,yes,6.5402,21.5827,no,yes,yes,yes,yes,PB zone from IDF; keep low equipment for sample.
+model_Apartment_C,dataset_apartment_c_sample,1BR,living_bedroom,main_occupied_zone,BLOCK1:APARTMENTXCXPNXPK,yes,19.2249,63.4421,yes,yes,yes,yes,yes,Main 1BR zone; 1 person distributed here to fit IDF area.
+model_Apartment_C,dataset_apartment_c_sample,1BR,bathroom_wc,bathroom,BLOCK1:APARTMENTXCXWCX01,yes,3.5211,11.6196,yes,yes,yes,yes,yes,Set people/equipment to zero; simple light load only.
+model_Apartment_C,dataset_apartment_c_sample,1BR,logia,logia/balcony,BLOCK1:APARTMENTXCXLOGIA,yes,3.4776,11.4761,yes,yes,yes,yes,no,Semi-outdoor/logia; zero internal load for sample.

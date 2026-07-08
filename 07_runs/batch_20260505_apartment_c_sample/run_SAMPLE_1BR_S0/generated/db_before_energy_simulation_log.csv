@@ -1,0 +1,10 @@
+timestamp,hook,category,target,action,status,message
+2026-05-07T12:14:07,before_energy_simulation,hook,07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated,load_idf_and_apply_plan,PASS,Loaded IDF C:\Users\ASUS\AppData\Local\DesignBuilder\EnergyPlus\in.idf with 414 parsed objects for case SAMPLE_1BR_S0.
+2026-05-07T12:14:07,before_energy_simulation,output_request,Output:SQLite:SimpleAndTabular,add_if_missing,PATCHED,Updated existing Output:SQLite from Simple to SimpleAndTabular.
+2026-05-07T12:14:07,before_energy_simulation,output_request,Output:Variable:Zone Mean Air Temperature,add_hourly_if_missing,PATCHED,Output request will be added if missing.
+2026-05-07T12:14:07,before_energy_simulation,output_request,Output:Variable:Zone Operative Temperature,add_hourly_if_missing,PATCHED,Output request will be added if missing.
+2026-05-07T12:14:07,before_energy_simulation,output_request,Output:Variable:Zone Ideal Loads Supply Air Total Cooling Rate,add_hourly_if_missing,PATCHED,Output request will be added if missing.
+2026-05-07T12:14:07,before_energy_simulation,output_request,Output:Meter:Electricity:Facility,ensure,SKIPPED,Output request already exists.
+2026-05-07T12:14:07,before_energy_simulation,output_request,Output:Meter:InteriorLights:Electricity,ensure,SKIPPED,Output request already exists.
+2026-05-07T12:14:07,before_energy_simulation,output_request,Output:Meter:InteriorEquipment:Electricity,ensure,SKIPPED,Output request already exists.
+2026-05-07T12:14:07,before_energy_simulation,output_request,Output:VariableDictionary:IDF,add_if_discovery_run,SKIPPED,Set DB_OUTPUT_DISCOVERY_RUN=1 to add this discovery object.

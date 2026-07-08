@@ -1,0 +1,4 @@
+schema_name,reason,needed_data,recommended_location
+eplusout_csv_timeseries_schema,File eplusout.csv is not present in the current DesignBuilder/EnergyPlus output copy.,"Run simulation with CSV time-series output enabled, then copy eplusout.csv into baseline_results/designbuilder_baseline_eplusout.",05_models/model_Apartment_C/baseline_results/designbuilder_baseline_eplusout/eplusout.csv
+weather_reference_schema,01_sources/weather_reference does not contain a weather source file in the current workspace.,Add EPW/DDY or weather metadata source file if weather schema is needed.,01_sources/weather_reference/
+detailed_dxf_geometry_semantic_schema,"A generic DXF file schema can be built, but detailed CAD geometry semantics require a dedicated DXF parser and geometry rules.",Define which DXF entities and geometry fields must be validated.,02_schema/energyplus/ or a future geometry schema folder

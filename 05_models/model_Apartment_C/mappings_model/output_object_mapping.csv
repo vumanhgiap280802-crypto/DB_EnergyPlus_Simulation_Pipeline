@@ -1,0 +1,9 @@
+model_id,dataset_id,object_type,key_value,variable_or_option,frequency,required,idf_current_status,script_action,exists_in_idf_inventory,available_in_output_dictionary,match_status,note
+model_Apartment_C,dataset_apartment_c_sample,Output:SQLite,,SimpleAndTabular,,yes,missing,add_if_missing,no,yes,needs_action,Required for after_simulation SQL reader.
+model_Apartment_C,dataset_apartment_c_sample,Output:Variable,*,Zone Mean Air Temperature,Hourly,yes,monthly/runperiod existing,add_hourly_if_missing,no,yes,needs_action,Temperature QA and comfort debug.
+model_Apartment_C,dataset_apartment_c_sample,Output:Variable,*,Zone Operative Temperature,Hourly,yes,monthly/runperiod existing,add_hourly_if_missing,no,yes,needs_action,Used for max operative temperature KPI.
+model_Apartment_C,dataset_apartment_c_sample,Output:Variable,*,Zone Ideal Loads Supply Air Total Cooling Rate,Hourly,no,monthly/runperiod existing,add_hourly_if_missing,no,yes,needs_action,Optional peak cooling rate KPI.
+model_Apartment_C,dataset_apartment_c_sample,Output:Meter,,Electricity:Facility,RunPeriod,yes,existing runperiod,ensure,yes,yes,matched,Main annual electricity KPI.
+model_Apartment_C,dataset_apartment_c_sample,Output:Meter,,InteriorLights:Electricity,RunPeriod,yes,existing runperiod,ensure,yes,yes,matched,Lighting energy KPI.
+model_Apartment_C,dataset_apartment_c_sample,Output:Meter,,InteriorEquipment:Electricity,RunPeriod,yes,existing runperiod,ensure,yes,yes,matched,Equipment energy KPI.
+model_Apartment_C,dataset_apartment_c_sample,Output:VariableDictionary,,IDF,,no,not checked,add_if_discovery_run,no,,needs_action,Use only for discovery; can disable later.

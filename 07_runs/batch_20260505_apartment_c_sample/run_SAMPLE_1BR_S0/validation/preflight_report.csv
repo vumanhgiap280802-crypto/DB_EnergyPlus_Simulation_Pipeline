@@ -1,0 +1,53 @@
+status,check_group,check_name,source_file,message,details
+PASS,case_context,active_case_loaded,active_run.json,Active batch/case/run context loaded.,"{""batch_id"": ""batch_20260505_apartment_c_sample"", ""case_id"": ""SAMPLE_1BR_S0"", ""run_id"": ""run_SAMPLE_1BR_S0"", ""model_id"": ""model_Apartment_C"", ""dataset_id"": ""dataset_apartment_c_sample"", ""mapping_set_id"": ""mapping_set_residential_sample""}"
+PASS,case_context,case_matrix_match,04_data_library/datasets/dataset_apartment_c_sample/cases/case_matrix.csv,Case matrix row matches active case_id.,
+PASS,registry_status,batch,03_registries/batch_registry.csv,batch is ready.,"{""batch_id"": ""batch_20260505_apartment_c_sample"", ""model_id"": ""model_Apartment_C"", ""dataset_id"": ""dataset_apartment_c_sample"", ""mapping_set_id"": ""mapping_set_residential_sample"", ""batch_path"": ""07_runs/batch_20260505_apartment_c_sample"", ""status"": ""ready"", ""notes"": ""Batch folder created for current sample case SAMPLE_1BR_S0; waiting for engine/simulation run""}"
+PASS,registry_status,case,03_registries/case_registry.csv,case is ready.,"{""case_id"": ""SAMPLE_1BR_S0"", ""batch_id"": ""batch_20260505_apartment_c_sample"", ""model_id"": ""model_Apartment_C"", ""dataset_id"": ""dataset_apartment_c_sample"", ""mapping_set_id"": ""mapping_set_residential_sample"", ""run_path"": ""07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0"", ""status"": ""ready"", ""notes"": ""Case assigned to current batch; waiting for engine/simulation run""}"
+PASS,registry_status,model,03_registries/model_registry.csv,model is ready.,"{""model_id"": ""model_Apartment_C"", ""model_path"": ""05_models/model_Apartment_C"", ""base_path"": ""05_models/model_Apartment_C/base"", ""original_idf"": ""original.idf"", ""baseline_idf"": ""baseline_export_from_DB.idf"", ""status"": ""ready"", ""notes"": ""Apartment C sample model with base IDFs and validated bootstrap inventory""}"
+PASS,registry_status,dataset,03_registries/dataset_registry.csv,dataset is ready.,"{""dataset_id"": ""dataset_apartment_c_sample"", ""scope"": ""sample"", ""model_id"": ""model_Apartment_C"", ""case_id"": ""SAMPLE_1BR_S0"", ""dataset_path"": ""04_data_library/datasets/dataset_apartment_c_sample"", ""source_file"": ""01_sources/excel/DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx"", ""status"": ""ready"", ""notes"": ""Initial Apartment C sample dataset normalized for hook build""}"
+PASS,registry_status,mapping_set,03_registries/mapping_set_registry.csv,mapping_set is ready.,"{""mapping_set_id"": ""mapping_set_residential_sample"", ""scope"": ""residential"", ""mapping_path"": ""04_data_library/mappings_global/mapping_set_residential_sample"", ""parameter_mapping"": ""parameter_mapping.csv"", ""output_mapping"": ""output_mapping.csv"", ""result_kpi_mapping"": ""result_kpi_mapping.csv"", ""status"": ""ready"", ""notes"": ""Sample residential global mapping set validated for hook build""}"
+PASS,run_paths,generated_path,07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated,Required folder exists.,
+PASS,run_paths,results_path,07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/results,Required folder exists.,
+PASS,run_paths,logs_path,07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/logs,Required folder exists.,
+PASS,run_paths,validation_path,07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/validation,Required folder exists.,
+PASS,required_files,original_idf,05_models/model_Apartment_C/base/original.idf,Required file exists.,
+PASS,required_files,baseline_idf,05_models/model_Apartment_C/base/baseline_export_from_DB.idf,Required file exists.,
+PASS,required_files,dataset_manifest,04_data_library/datasets/dataset_apartment_c_sample/dataset_manifest.json,Required file exists.,
+PASS,required_files,dataset_source_file,01_sources/excel/DB_Apartment_C_SAMPLE_1BR_S0_data.xlsx,Required file exists.,
+PASS,required_files,case_matrix,04_data_library/datasets/dataset_apartment_c_sample/cases/case_matrix.csv,Required file exists.,
+PASS,required_files,parameter_mapping,04_data_library/mappings_global/mapping_set_residential_sample/parameter_mapping.csv,Required file exists.,
+PASS,required_files,output_mapping,04_data_library/mappings_global/mapping_set_residential_sample/output_mapping.csv,Required file exists.,
+PASS,required_files,result_kpi_mapping,04_data_library/mappings_global/mapping_set_residential_sample/result_kpi_mapping.csv,Required file exists.,
+PASS,required_folders,mappings_model_path,05_models/model_Apartment_C/mappings_model,Required folder exists.,
+PASS,required_folders,baseline_results_path,05_models/model_Apartment_C/baseline_results/designbuilder_baseline_eplusout,Required folder exists.,
+PASS,required_folders,normalized_path,04_data_library/datasets/dataset_apartment_c_sample/normalized,Required folder exists.,
+PASS,normalized_data,active_run.csv,04_data_library/datasets/dataset_apartment_c_sample/normalized/active_run.csv,CSV is readable.,rows=13
+PASS,normalized_data,idf_zone_inventory.csv,04_data_library/datasets/dataset_apartment_c_sample/normalized/idf_zone_inventory.csv,CSV is readable.,rows=4
+PASS,normalized_data,zone_mapping.csv,04_data_library/datasets/dataset_apartment_c_sample/normalized/zone_mapping.csv,CSV is readable.,rows=4
+PASS,normalized_data,loads_setpoints.csv,04_data_library/datasets/dataset_apartment_c_sample/normalized/loads_setpoints.csv,CSV is readable.,rows=4
+PASS,normalized_data,schedule_profile.csv,04_data_library/datasets/dataset_apartment_c_sample/normalized/schedule_profile.csv,CSV is readable.,rows=24
+PASS,normalized_data,output_mapping.csv,04_data_library/datasets/dataset_apartment_c_sample/normalized/output_mapping.csv,CSV is readable.,rows=8
+PASS,normalized_data,result_kpi_mapping.csv,04_data_library/datasets/dataset_apartment_c_sample/normalized/result_kpi_mapping.csv,CSV is readable.,rows=8
+PASS,model_mapping,zone_mapping.csv,05_models/model_Apartment_C/mappings_model/zone_mapping.csv,CSV is readable.,rows=4
+PASS,model_mapping,load_object_mapping.csv,05_models/model_Apartment_C/mappings_model/load_object_mapping.csv,CSV is readable.,rows=20
+PASS,model_mapping,schedule_mapping.csv,05_models/model_Apartment_C/mappings_model/schedule_mapping.csv,CSV is readable.,rows=13
+PASS,model_mapping,output_object_mapping.csv,05_models/model_Apartment_C/mappings_model/output_object_mapping.csv,CSV is readable.,rows=8
+PASS,model_mapping,kpi_mapping_model.csv,05_models/model_Apartment_C/mappings_model/kpi_mapping_model.csv,CSV is readable.,rows=8
+PASS,model_mapping,mapping_build_report.csv,05_models/model_Apartment_C/mappings_model/mapping_build_report.csv,CSV is readable.,rows=5
+PASS,model_mapping,mapping_logic_validation_report.csv,05_models/model_Apartment_C/mappings_model/mapping_logic_validation_report.csv,CSV is readable.,rows=18
+PASS,baseline_inventory,idf_zone_inventory.csv,05_models/model_Apartment_C/inventory/baseline/idf_zone_inventory.csv,CSV is readable.,rows=4
+PASS,baseline_inventory,idf_surface_inventory.csv,05_models/model_Apartment_C/inventory/baseline/idf_surface_inventory.csv,CSV is readable.,rows=26
+PASS,baseline_inventory,idf_opening_inventory.csv,05_models/model_Apartment_C/inventory/baseline/idf_opening_inventory.csv,CSV is readable.,rows=10
+PASS,baseline_inventory,idf_construction_inventory.csv,05_models/model_Apartment_C/inventory/baseline/idf_construction_inventory.csv,CSV is readable.,rows=20
+PASS,baseline_inventory,idf_material_inventory.csv,05_models/model_Apartment_C/inventory/baseline/idf_material_inventory.csv,CSV is readable.,rows=13
+PASS,baseline_inventory,idf_load_inventory.csv,05_models/model_Apartment_C/inventory/baseline/idf_load_inventory.csv,CSV is readable.,rows=20
+PASS,baseline_inventory,idf_schedule_inventory.csv,05_models/model_Apartment_C/inventory/baseline/idf_schedule_inventory.csv,CSV is readable.,rows=61
+PASS,baseline_inventory,idf_output_inventory.csv,05_models/model_Apartment_C/inventory/baseline/idf_output_inventory.csv,CSV is readable.,rows=194
+PASS,baseline_outputs,eplusout.sql,05_models/model_Apartment_C/baseline_results/designbuilder_baseline_eplusout/eplusout.sql,Required file exists.,
+PASS,baseline_outputs,eplusout.err,05_models/model_Apartment_C/baseline_results/designbuilder_baseline_eplusout/eplusout.err,Required file exists.,
+PASS,baseline_outputs,eplusout.end,05_models/model_Apartment_C/baseline_results/designbuilder_baseline_eplusout/eplusout.end,Required file exists.,
+PASS,baseline_outputs,eplusout.rdd,05_models/model_Apartment_C/baseline_results/designbuilder_baseline_eplusout/eplusout.rdd,Required file exists.,
+PASS,baseline_outputs,eplusout.mdd,05_models/model_Apartment_C/baseline_results/designbuilder_baseline_eplusout/eplusout.mdd,Required file exists.,
+PASS,baseline_outputs,eplustbl.csv,05_models/model_Apartment_C/baseline_results/designbuilder_baseline_eplusout/eplustbl.csv,Required file exists.,
+PASS,validation_reports,schema_validation_report,02_schema/schema_validation_report.csv,Schema validation has no FAIL rows; optional unbuildable schemas are tracked separately.,"{""PASS"": 79, ""UNBUILDABLE"": 3}"
+PASS,validation_reports,mapping_logic_validation_report,05_models/model_Apartment_C/mappings_model/mapping_logic_validation_report.csv,Mapping logic validation has no FAIL rows.,"{""PASS"": 18}"

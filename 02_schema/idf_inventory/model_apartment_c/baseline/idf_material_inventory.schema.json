@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "idf_material_inventory",
+  "type": "object",
+  "description": "Row schema for 05_models/model_Apartment_C/inventory/baseline/idf_material_inventory.csv.",
+  "x_workspace_role": "idf_inventory_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "05_models/model_Apartment_C/inventory/baseline/idf_material_inventory.csv"
+  ],
+  "properties": {
+    "material_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `material_name` from source data."
+    },
+    "object_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `object_type` from source data."
+    }
+  },
+  "required": [
+    "material_name",
+    "object_type"
+  ],
+  "additionalProperties": false
+}

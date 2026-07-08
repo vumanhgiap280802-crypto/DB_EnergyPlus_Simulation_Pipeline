@@ -1,0 +1,379 @@
+case_id,run_id,report_data_dictionary_index,is_meter,type,index_group,timestep_type,key_value,name,reporting_frequency,schedule_name,units
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,7,0,Avg,Zone,Zone,Environment,Site Outdoor Air Drybulb Temperature,Daily,,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,8,0,Avg,Zone,Zone,Environment,Site Outdoor Air Drybulb Temperature,Monthly,,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,9,0,Avg,Zone,Zone,Environment,Site Outdoor Air Drybulb Temperature,Run Period,,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,10,0,Avg,Zone,Zone,Environment,Site Outdoor Air Dewpoint Temperature,Daily,,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,11,0,Avg,Zone,Zone,Environment,Site Outdoor Air Dewpoint Temperature,Monthly,,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,12,0,Avg,Zone,Zone,Environment,Site Outdoor Air Dewpoint Temperature,Run Period,,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,13,0,Avg,Zone,Zone,Environment,Site Outdoor Air Barometric Pressure,Daily,,Pa
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,14,0,Avg,Zone,Zone,Environment,Site Outdoor Air Barometric Pressure,Monthly,,Pa
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,15,0,Avg,Zone,Zone,Environment,Site Outdoor Air Barometric Pressure,Run Period,,Pa
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,16,0,Avg,Zone,Zone,Environment,Site Wind Speed,Daily,,m/s
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,17,0,Avg,Zone,Zone,Environment,Site Wind Speed,Monthly,,m/s
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,18,0,Avg,Zone,Zone,Environment,Site Wind Speed,Run Period,,m/s
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,19,0,Avg,Zone,Zone,Environment,Site Wind Direction,Daily,,deg
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,20,0,Avg,Zone,Zone,Environment,Site Wind Direction,Monthly,,deg
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,21,0,Avg,Zone,Zone,Environment,Site Wind Direction,Run Period,,deg
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,22,0,Avg,Zone,Zone,Environment,Site Diffuse Solar Radiation Rate per Area,Daily,,W/m2
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,23,0,Avg,Zone,Zone,Environment,Site Diffuse Solar Radiation Rate per Area,Monthly,,W/m2
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,24,0,Avg,Zone,Zone,Environment,Site Diffuse Solar Radiation Rate per Area,Run Period,,W/m2
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,25,0,Avg,Zone,Zone,Environment,Site Direct Solar Radiation Rate per Area,Daily,,W/m2
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,26,0,Avg,Zone,Zone,Environment,Site Direct Solar Radiation Rate per Area,Monthly,,W/m2
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,27,0,Avg,Zone,Zone,Environment,Site Direct Solar Radiation Rate per Area,Run Period,,W/m2
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,28,0,Avg,Zone,Zone,Environment,Site Solar Azimuth Angle,Daily,,deg
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,29,0,Avg,Zone,Zone,Environment,Site Solar Azimuth Angle,Monthly,,deg
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,30,0,Avg,Zone,Zone,Environment,Site Solar Azimuth Angle,Run Period,,deg
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,31,0,Avg,Zone,Zone,Environment,Site Solar Altitude Angle,Daily,,deg
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,32,0,Avg,Zone,Zone,Environment,Site Solar Altitude Angle,Monthly,,deg
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,33,0,Avg,Zone,Zone,Environment,Site Solar Altitude Angle,Run Period,,deg
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,34,0,Sum,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Total Internal Latent Gain Energy,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,35,0,Sum,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Total Internal Latent Gain Energy,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,36,0,Sum,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Total Internal Latent Gain Energy,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,37,0,Sum,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Total Internal Latent Gain Energy,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,38,0,Sum,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Total Internal Latent Gain Energy,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,39,0,Sum,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Total Internal Latent Gain Energy,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,40,0,Sum,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Total Internal Latent Gain Energy,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,41,0,Sum,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Total Internal Latent Gain Energy,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,42,0,Sum,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Total Internal Latent Gain Energy,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,43,0,Sum,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Total Internal Latent Gain Energy,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,44,0,Sum,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Total Internal Latent Gain Energy,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,45,0,Sum,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Total Internal Latent Gain Energy,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,46,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone People Sensible Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,47,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone People Sensible Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,48,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone People Sensible Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,52,1,Sum,Facility:Electricity,Zone,,Electricity:Facility,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,53,1,Sum,Facility:Electricity,Zone,,Electricity:Facility,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,55,1,Sum,Facility:Electricity,Zone,,Electricity:Facility,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,88,1,Sum,Facility:Electricity:InteriorLights,Zone,,InteriorLights:Electricity,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,89,1,Sum,Facility:Electricity:InteriorLights,Zone,,InteriorLights:Electricity,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,91,1,Sum,Facility:Electricity:InteriorLights,Zone,,InteriorLights:Electricity,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,112,1,Sum,Facility:Electricity:InteriorLights:ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPB#GeneralLights,Zone,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPB#GeneralLights:InteriorLights:Electricity,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,113,1,Sum,Facility:Electricity:InteriorLights:ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPB#GeneralLights,Zone,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPB#GeneralLights:InteriorLights:Electricity,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,115,1,Sum,Facility:Electricity:InteriorLights:ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPB#GeneralLights,Zone,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPB#GeneralLights:InteriorLights:Electricity,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,149,1,Sum,Facility:Electricity:InteriorLights:ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPNXPK#GeneralLights,Zone,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPNXPK#GeneralLights:InteriorLights:Electricity,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,150,1,Sum,Facility:Electricity:InteriorLights:ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPNXPK#GeneralLights,Zone,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPNXPK#GeneralLights:InteriorLights:Electricity,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,152,1,Sum,Facility:Electricity:InteriorLights:ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPNXPK#GeneralLights,Zone,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXPNXPK#GeneralLights:InteriorLights:Electricity,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,186,1,Sum,Facility:Electricity:InteriorLights:ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXWCX01#GeneralLights,Zone,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXWCX01#GeneralLights:InteriorLights:Electricity,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,187,1,Sum,Facility:Electricity:InteriorLights:ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXWCX01#GeneralLights,Zone,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXWCX01#GeneralLights:InteriorLights:Electricity,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,189,1,Sum,Facility:Electricity:InteriorLights:ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXWCX01#GeneralLights,Zone,,ELECTRIC EQUIPMENT#BLOCK1:APARTMENTXCXWCX01#GeneralLights:InteriorLights:Electricity,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,196,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB EQUIPMENT GAIN,Other Equipment Electricity Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,197,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB EQUIPMENT GAIN,Other Equipment Electricity Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,198,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB EQUIPMENT GAIN,Other Equipment Electricity Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,202,1,Sum,Facility:Electricity:InteriorEquipment,Zone,,InteriorEquipment:Electricity,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,203,1,Sum,Facility:Electricity:InteriorEquipment,Zone,,InteriorEquipment:Electricity,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,205,1,Sum,Facility:Electricity:InteriorEquipment,Zone,,InteriorEquipment:Electricity,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,236,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB EQUIPMENT GAIN,Other Equipment Lost Heat Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,237,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB EQUIPMENT GAIN,Other Equipment Lost Heat Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,238,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB EQUIPMENT GAIN,Other Equipment Lost Heat Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,239,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB EQUIPMENT GAIN,Other Equipment Total Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,240,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB EQUIPMENT GAIN,Other Equipment Total Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,241,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB EQUIPMENT GAIN,Other Equipment Total Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,242,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK EQUIPMENT GAIN,Other Equipment Electricity Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,243,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK EQUIPMENT GAIN,Other Equipment Electricity Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,244,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK EQUIPMENT GAIN,Other Equipment Electricity Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,258,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK EQUIPMENT GAIN,Other Equipment Lost Heat Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,259,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK EQUIPMENT GAIN,Other Equipment Lost Heat Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,260,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK EQUIPMENT GAIN,Other Equipment Lost Heat Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,261,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK EQUIPMENT GAIN,Other Equipment Total Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,262,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK EQUIPMENT GAIN,Other Equipment Total Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,263,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK EQUIPMENT GAIN,Other Equipment Total Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,264,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Windows Total Transmitted Solar Radiation Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,265,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Windows Total Transmitted Solar Radiation Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,266,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Windows Total Transmitted Solar Radiation Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,267,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Interior Windows Total Transmitted Beam Solar Radiation Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,268,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Interior Windows Total Transmitted Beam Solar Radiation Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,269,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Interior Windows Total Transmitted Beam Solar Radiation Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,270,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Interior Windows Total Transmitted Diffuse Solar Radiation Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,271,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Interior Windows Total Transmitted Diffuse Solar Radiation Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,272,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Interior Windows Total Transmitted Diffuse Solar Radiation Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,273,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Windows Total Transmitted Solar Radiation Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,274,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Windows Total Transmitted Solar Radiation Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,275,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Windows Total Transmitted Solar Radiation Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,276,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Interior Windows Total Transmitted Beam Solar Radiation Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,277,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Interior Windows Total Transmitted Beam Solar Radiation Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,278,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Interior Windows Total Transmitted Beam Solar Radiation Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,279,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Interior Windows Total Transmitted Diffuse Solar Radiation Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,280,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Interior Windows Total Transmitted Diffuse Solar Radiation Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,281,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Interior Windows Total Transmitted Diffuse Solar Radiation Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,282,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Windows Total Transmitted Solar Radiation Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,283,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Windows Total Transmitted Solar Radiation Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,284,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Windows Total Transmitted Solar Radiation Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,285,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Interior Windows Total Transmitted Beam Solar Radiation Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,286,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Interior Windows Total Transmitted Beam Solar Radiation Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,287,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Interior Windows Total Transmitted Beam Solar Radiation Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,288,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Interior Windows Total Transmitted Diffuse Solar Radiation Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,289,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Interior Windows Total Transmitted Diffuse Solar Radiation Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,290,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Interior Windows Total Transmitted Diffuse Solar Radiation Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,291,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Windows Total Transmitted Solar Radiation Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,292,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Windows Total Transmitted Solar Radiation Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,293,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Windows Total Transmitted Solar Radiation Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,294,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Interior Windows Total Transmitted Beam Solar Radiation Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,295,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Interior Windows Total Transmitted Beam Solar Radiation Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,296,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Interior Windows Total Transmitted Beam Solar Radiation Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,297,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Interior Windows Total Transmitted Diffuse Solar Radiation Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,298,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Interior Windows Total Transmitted Diffuse Solar Radiation Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,299,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Interior Windows Total Transmitted Diffuse Solar Radiation Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,300,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Mean Radiant Temperature,Daily,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,301,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Mean Radiant Temperature,Monthly,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,302,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Mean Radiant Temperature,Run Period,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,303,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Mean Radiant Temperature,Daily,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,304,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Mean Radiant Temperature,Monthly,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,305,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Mean Radiant Temperature,Run Period,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,306,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Mean Radiant Temperature,Daily,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,307,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Mean Radiant Temperature,Monthly,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,308,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Mean Radiant Temperature,Run Period,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,309,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Mean Radiant Temperature,Daily,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,310,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Mean Radiant Temperature,Monthly,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,311,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Mean Radiant Temperature,Run Period,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,312,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Mean Air Temperature,Daily,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,313,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Mean Air Temperature,Monthly,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,314,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Mean Air Temperature,Run Period,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,315,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Mean Air Temperature,Hourly,,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,316,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Operative Temperature,Daily,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,317,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Operative Temperature,Monthly,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,318,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Operative Temperature,Run Period,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,319,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPB,Zone Operative Temperature,Hourly,,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,320,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Mean Air Temperature,Daily,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,321,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Mean Air Temperature,Monthly,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,322,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Mean Air Temperature,Run Period,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,323,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Mean Air Temperature,Hourly,,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,324,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Operative Temperature,Daily,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,325,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Operative Temperature,Monthly,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,326,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Operative Temperature,Run Period,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,327,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXPNXPK,Zone Operative Temperature,Hourly,,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,328,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Mean Air Temperature,Daily,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,329,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Mean Air Temperature,Monthly,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,330,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Mean Air Temperature,Run Period,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,331,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Mean Air Temperature,Hourly,,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,332,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Operative Temperature,Daily,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,333,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Operative Temperature,Monthly,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,334,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Operative Temperature,Run Period,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,335,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXWCX01,Zone Operative Temperature,Hourly,,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,336,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Mean Air Temperature,Daily,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,337,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Mean Air Temperature,Monthly,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,338,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Mean Air Temperature,Run Period,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,339,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Mean Air Temperature,Hourly,,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,340,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Operative Temperature,Daily,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,341,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Operative Temperature,Monthly,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,342,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Operative Temperature,Run Period,ON,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,343,0,Avg,Zone,Zone,BLOCK1:APARTMENTXCXLOGIA,Zone Operative Temperature,Hourly,,C
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,344,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Infiltration Sensible Heat Loss Energy,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,345,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Infiltration Sensible Heat Loss Energy,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,346,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Infiltration Sensible Heat Loss Energy,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,347,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Infiltration Sensible Heat Gain Energy,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,348,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Infiltration Sensible Heat Gain Energy,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,349,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Infiltration Sensible Heat Gain Energy,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,350,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Infiltration Air Change Rate,Daily,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,351,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Infiltration Air Change Rate,Monthly,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,352,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Infiltration Air Change Rate,Run Period,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,353,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Infiltration Sensible Heat Loss Energy,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,354,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Infiltration Sensible Heat Loss Energy,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,355,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Infiltration Sensible Heat Loss Energy,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,356,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Infiltration Sensible Heat Gain Energy,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,357,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Infiltration Sensible Heat Gain Energy,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,358,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Infiltration Sensible Heat Gain Energy,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,359,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Infiltration Air Change Rate,Daily,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,360,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Infiltration Air Change Rate,Monthly,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,361,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Infiltration Air Change Rate,Run Period,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,362,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Infiltration Sensible Heat Loss Energy,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,363,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Infiltration Sensible Heat Loss Energy,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,364,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Infiltration Sensible Heat Loss Energy,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,365,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Infiltration Sensible Heat Gain Energy,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,366,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Infiltration Sensible Heat Gain Energy,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,367,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Infiltration Sensible Heat Gain Energy,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,368,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Infiltration Air Change Rate,Daily,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,369,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Infiltration Air Change Rate,Monthly,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,370,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Infiltration Air Change Rate,Run Period,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,371,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Infiltration Sensible Heat Loss Energy,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,372,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Infiltration Sensible Heat Loss Energy,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,373,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Infiltration Sensible Heat Loss Energy,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,374,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Infiltration Sensible Heat Gain Energy,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,375,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Infiltration Sensible Heat Gain Energy,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,376,0,Sum,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Infiltration Sensible Heat Gain Energy,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,377,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Infiltration Air Change Rate,Daily,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,378,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Infiltration Air Change Rate,Monthly,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,379,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Infiltration Air Change Rate,Run Period,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,490,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Air System Sensible Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,491,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Air System Sensible Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,492,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Air System Sensible Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,493,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Air System Sensible Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,494,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Air System Sensible Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,495,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Air System Sensible Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,496,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Air Relative Humidity,Daily,ON,%
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,497,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Air Relative Humidity,Monthly,ON,%
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,498,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Air Relative Humidity,Run Period,ON,%
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,537,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Air System Sensible Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,538,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Air System Sensible Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,539,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Air System Sensible Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,540,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Air System Sensible Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,541,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Air System Sensible Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,542,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Air System Sensible Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,543,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Air Relative Humidity,Daily,ON,%
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,544,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Air Relative Humidity,Monthly,ON,%
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,545,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Air Relative Humidity,Run Period,ON,%
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,584,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Air System Sensible Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,585,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Air System Sensible Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,586,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Air System Sensible Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,587,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Air System Sensible Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,588,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Air System Sensible Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,589,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Air System Sensible Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,590,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Air Relative Humidity,Daily,ON,%
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,591,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Air Relative Humidity,Monthly,ON,%
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,592,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Air Relative Humidity,Run Period,ON,%
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,631,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Air System Sensible Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,632,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Air System Sensible Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,633,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Air System Sensible Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,634,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Air System Sensible Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,635,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Air System Sensible Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,636,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Air System Sensible Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,637,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Air Relative Humidity,Daily,ON,%
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,638,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Air Relative Humidity,Monthly,ON,%
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,639,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Air Relative Humidity,Run Period,ON,%
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,738,0,Avg,System,HVAC System,DHW BLOCK1:APARTMENTXCXPB,Water Use Equipment Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,739,0,Avg,System,HVAC System,DHW BLOCK1:APARTMENTXCXPB,Water Use Equipment Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,740,0,Avg,System,HVAC System,DHW BLOCK1:APARTMENTXCXPB,Water Use Equipment Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,744,1,Sum,Facility:DistrictHeating,Zone,,DistrictHeating:Facility,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,745,1,Sum,Facility:DistrictHeating,Zone,,DistrictHeating:Facility,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,747,1,Sum,Facility:DistrictHeating,Zone,,DistrictHeating:Facility,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,816,0,Avg,System,HVAC System,DHW BLOCK1:APARTMENTXCXPNXPK,Water Use Equipment Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,817,0,Avg,System,HVAC System,DHW BLOCK1:APARTMENTXCXPNXPK,Water Use Equipment Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,818,0,Avg,System,HVAC System,DHW BLOCK1:APARTMENTXCXPNXPK,Water Use Equipment Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,858,0,Avg,System,HVAC System,DHW BLOCK1:APARTMENTXCXWCX01,Water Use Equipment Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,859,0,Avg,System,HVAC System,DHW BLOCK1:APARTMENTXCXWCX01,Water Use Equipment Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,860,0,Avg,System,HVAC System,DHW BLOCK1:APARTMENTXCXWCX01,Water Use Equipment Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,900,0,Avg,System,HVAC System,DHW BLOCK1:APARTMENTXCXLOGIA,Water Use Equipment Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,901,0,Avg,System,HVAC System,DHW BLOCK1:APARTMENTXCXLOGIA,Water Use Equipment Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,902,0,Avg,System,HVAC System,DHW BLOCK1:APARTMENTXCXLOGIA,Water Use Equipment Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1063,0,Sum,System,HVAC System,Whole Building,Facility Total Produced Electricity Energy,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1064,0,Sum,System,HVAC System,Whole Building,Facility Total Produced Electricity Energy,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1065,0,Sum,System,HVAC System,Whole Building,Facility Total Produced Electricity Energy,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1106,1,Sum,Facility:DistrictCooling,Zone,,DistrictCooling:Facility,Daily,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1107,1,Sum,Facility:DistrictCooling,Zone,,DistrictCooling:Facility,Monthly,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1109,1,Sum,Facility:DistrictCooling,Zone,,DistrictCooling:Facility,Run Period,,J
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1152,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Supply Air Latent Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1153,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Supply Air Latent Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1154,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Supply Air Latent Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1155,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1156,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1157,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1158,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Supply Air Sensible Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1159,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Supply Air Sensible Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1160,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Supply Air Sensible Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1161,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1162,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1163,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1164,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Cooling Rate,Hourly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1165,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1166,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1167,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1168,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1169,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1170,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1171,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1172,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1173,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1174,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1175,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1176,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPB IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1179,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Supply Air Latent Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1180,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Supply Air Latent Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1181,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Supply Air Latent Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1182,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1183,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1184,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1185,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Supply Air Sensible Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1186,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Supply Air Sensible Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1187,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Supply Air Sensible Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1188,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1189,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1190,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1191,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Cooling Rate,Hourly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1192,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1193,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1194,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1195,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1196,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1197,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1198,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1199,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1200,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1201,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1202,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1203,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXPNXPK IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1206,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Supply Air Latent Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1207,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Supply Air Latent Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1208,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Supply Air Latent Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1209,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1210,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1211,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1212,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Supply Air Sensible Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1213,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Supply Air Sensible Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1214,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Supply Air Sensible Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1215,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1216,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1217,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1218,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Cooling Rate,Hourly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1219,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1220,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1221,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1222,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1223,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1224,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1225,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1226,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1227,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1228,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1229,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1230,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXWCX01 IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1233,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Supply Air Latent Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1234,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Supply Air Latent Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1235,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Supply Air Latent Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1236,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1237,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1238,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1239,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Supply Air Sensible Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1240,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Supply Air Sensible Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1241,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Supply Air Sensible Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1242,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1243,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1244,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1245,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Supply Air Total Cooling Rate,Hourly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1246,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1247,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1248,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1249,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Heating Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1250,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Heating Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1251,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Heating Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1252,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1253,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1254,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Sensible Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1255,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Cooling Rate,Daily,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1256,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Cooling Rate,Monthly,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1257,0,Avg,System,HVAC System,BLOCK1:APARTMENTXCXLOGIA IDEAL LOADS AIR,Zone Ideal Loads Heat Recovery Total Cooling Rate,Run Period,,W
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1261,1,Sum,Facility:Carbon Equivalent,Zone,,Carbon Equivalent:Facility,Daily,,kg
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1262,1,Sum,Facility:Carbon Equivalent,Zone,,Carbon Equivalent:Facility,Monthly,,kg
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1264,1,Sum,Facility:Carbon Equivalent,Zone,,Carbon Equivalent:Facility,Run Period,,kg
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1285,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Mechanical Ventilation Standard Density Volume Flow Rate,Daily,,m3/s
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1286,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Mechanical Ventilation Standard Density Volume Flow Rate,Monthly,,m3/s
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1287,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Mechanical Ventilation Standard Density Volume Flow Rate,Run Period,,m3/s
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1288,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Mechanical Ventilation Air Changes per Hour,Daily,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1289,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Mechanical Ventilation Air Changes per Hour,Monthly,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1290,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXPB,Zone Mechanical Ventilation Air Changes per Hour,Run Period,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1291,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Mechanical Ventilation Standard Density Volume Flow Rate,Daily,,m3/s
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1292,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Mechanical Ventilation Standard Density Volume Flow Rate,Monthly,,m3/s
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1293,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Mechanical Ventilation Standard Density Volume Flow Rate,Run Period,,m3/s
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1294,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Mechanical Ventilation Air Changes per Hour,Daily,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1295,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Mechanical Ventilation Air Changes per Hour,Monthly,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1296,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXPNXPK,Zone Mechanical Ventilation Air Changes per Hour,Run Period,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1297,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Mechanical Ventilation Standard Density Volume Flow Rate,Daily,,m3/s
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1298,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Mechanical Ventilation Standard Density Volume Flow Rate,Monthly,,m3/s
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1299,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Mechanical Ventilation Standard Density Volume Flow Rate,Run Period,,m3/s
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1300,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Mechanical Ventilation Air Changes per Hour,Daily,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1301,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Mechanical Ventilation Air Changes per Hour,Monthly,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1302,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXWCX01,Zone Mechanical Ventilation Air Changes per Hour,Run Period,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1303,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Mechanical Ventilation Standard Density Volume Flow Rate,Daily,,m3/s
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1304,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Mechanical Ventilation Standard Density Volume Flow Rate,Monthly,,m3/s
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1305,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Mechanical Ventilation Standard Density Volume Flow Rate,Run Period,,m3/s
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1306,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Mechanical Ventilation Air Changes per Hour,Daily,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1307,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Mechanical Ventilation Air Changes per Hour,Monthly,,ach
+SAMPLE_1BR_S0,run_SAMPLE_1BR_S0,1308,0,Avg,HVAC,HVAC System,BLOCK1:APARTMENTXCXLOGIA,Zone Mechanical Ventilation Air Changes per Hour,Run Period,,ach

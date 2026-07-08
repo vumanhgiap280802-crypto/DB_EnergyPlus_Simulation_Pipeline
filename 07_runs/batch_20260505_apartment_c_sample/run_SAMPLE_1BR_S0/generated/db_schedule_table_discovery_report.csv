@@ -1,0 +1,91 @@
+timestamp,hook,case_id,schedule_id,source_field,target_schedule_name,candidate_table_name,object_level,status,saved_table_path,message
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,occupancy_fraction,res_weekday_sample_occupancy,res_weekday_sample_occupancy,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,occupancy_fraction,res_weekday_sample_occupancy,res_weekday_sample_occupancy,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,,res_weekday_sample,res_weekday_sample,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,,res_weekday_sample,res_weekday_sample,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,lighting_fraction,res_weekday_sample_lighting,res_weekday_sample_lighting,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,lighting_fraction,res_weekday_sample_lighting,res_weekday_sample_lighting,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,equipment_fraction,res_weekday_sample_equipment,res_weekday_sample_equipment,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,equipment_fraction,res_weekday_sample_equipment,res_weekday_sample_equipment,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,cooling_available_fraction,res_weekday_sample_cooling_availability,res_weekday_sample_cooling_availability,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,cooling_available_fraction,res_weekday_sample_cooling_availability,res_weekday_sample_cooling_availability,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,dhw_fraction,res_weekday_sample_dhw,res_weekday_sample_dhw,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,dhw_fraction,res_weekday_sample_dhw,res_weekday_sample_dhw,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,heating_setpoint_c,BLOCK1:APARTMENTXCXPB Heating Setpoint Schedule,BLOCK1:APARTMENTXCXPB Heating Setpoint Schedule,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,heating_setpoint_c,BLOCK1:APARTMENTXCXPB Heating Setpoint Schedule,BLOCK1:APARTMENTXCXPB Heating Setpoint Schedule,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,cooling_setpoint_c,BLOCK1:APARTMENTXCXPB Cooling SP Sch,BLOCK1:APARTMENTXCXPB Cooling SP Sch,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,cooling_setpoint_c,BLOCK1:APARTMENTXCXPB Cooling SP Sch,BLOCK1:APARTMENTXCXPB Cooling SP Sch,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,heating_setpoint_c,BLOCK1:APARTMENTXCXPNXPK Heating Setpoint Schedule,BLOCK1:APARTMENTXCXPNXPK Heating Setpoint Schedule,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,heating_setpoint_c,BLOCK1:APARTMENTXCXPNXPK Heating Setpoint Schedule,BLOCK1:APARTMENTXCXPNXPK Heating Setpoint Schedule,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,cooling_setpoint_c,BLOCK1:APARTMENTXCXPNXPK Cooling SP Sch,BLOCK1:APARTMENTXCXPNXPK Cooling SP Sch,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,cooling_setpoint_c,BLOCK1:APARTMENTXCXPNXPK Cooling SP Sch,BLOCK1:APARTMENTXCXPNXPK Cooling SP Sch,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,heating_setpoint_c,BLOCK1:APARTMENTXCXWCX01 Heating Setpoint Schedule,BLOCK1:APARTMENTXCXWCX01 Heating Setpoint Schedule,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,heating_setpoint_c,BLOCK1:APARTMENTXCXWCX01 Heating Setpoint Schedule,BLOCK1:APARTMENTXCXWCX01 Heating Setpoint Schedule,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,cooling_setpoint_c,BLOCK1:APARTMENTXCXWCX01 Cooling SP Sch,BLOCK1:APARTMENTXCXWCX01 Cooling SP Sch,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,cooling_setpoint_c,BLOCK1:APARTMENTXCXWCX01 Cooling SP Sch,BLOCK1:APARTMENTXCXWCX01 Cooling SP Sch,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,heating_setpoint_c,BLOCK1:APARTMENTXCXLOGIA Heating Setpoint Schedule,BLOCK1:APARTMENTXCXLOGIA Heating Setpoint Schedule,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,heating_setpoint_c,BLOCK1:APARTMENTXCXLOGIA Heating Setpoint Schedule,BLOCK1:APARTMENTXCXLOGIA Heating Setpoint Schedule,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,cooling_setpoint_c,BLOCK1:APARTMENTXCXLOGIA Cooling SP Sch,BLOCK1:APARTMENTXCXLOGIA Cooling SP Sch,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:54,discover_designbuilder_attributes,SAMPLE_1BR_S0,res_weekday_sample,cooling_setpoint_c,BLOCK1:APARTMENTXCXLOGIA Cooling SP Sch,BLOCK1:APARTMENTXCXLOGIA Cooling SP Sch,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Schedules,Schedules,Site,READ_OK,07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_schedule_table_dumps/Site__Schedules.txt,Table read succeeded. Table saved for format review.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Schedules,Schedules,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Schedule,Schedule,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Schedule,Schedule,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,ActivitySchedules,ActivitySchedules,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,ActivitySchedules,ActivitySchedules,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,CompactSchedules,CompactSchedules,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,CompactSchedules,CompactSchedules,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,OperationSchedules,OperationSchedules,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,OperationSchedules,OperationSchedules,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Profiles,Profiles,Site,READ_OK,07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_schedule_table_dumps/Site__Profiles.txt,Table read succeeded. Table saved for format review.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Profiles,Profiles,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Activities,Activities,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Activities,Activities,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Activity,Activity,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Activity,Activity,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,ActivityTemplates,ActivityTemplates,Site,READ_OK,07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_schedule_table_dumps/Site__ActivityTemplates.txt,Table read succeeded. Table saved for format review.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,ActivityTemplates,ActivityTemplates,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Activity Templates,Activity Templates,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Activity Templates,Activity Templates,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,ActivityData,ActivityData,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,ActivityData,ActivityData,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Lighting,Lighting,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Lighting,Lighting,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,LightingTemplates,LightingTemplates,Site,READ_OK,07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_schedule_table_dumps/Site__LightingTemplates.txt,Table read succeeded. Table saved for format review.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,LightingTemplates,LightingTemplates,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Lighting Templates,Lighting Templates,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Lighting Templates,Lighting Templates,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,LightingData,LightingData,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,LightingData,LightingData,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,ElectricLighting,ElectricLighting,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,ElectricLighting,ElectricLighting,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Equipment,Equipment,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Equipment,Equipment,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,EquipmentTemplates,EquipmentTemplates,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,EquipmentTemplates,EquipmentTemplates,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Equipment Templates,Equipment Templates,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Equipment Templates,Equipment Templates,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,EquipmentData,EquipmentData,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,EquipmentData,EquipmentData,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Gains,Gains,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Gains,Gains,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,InternalGains,InternalGains,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,InternalGains,InternalGains,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Internal Gains,Internal Gains,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Internal Gains,Internal Gains,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Infiltration,Infiltration,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Infiltration,Infiltration,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Ventilation,Ventilation,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Ventilation,Ventilation,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,NaturalVentilation,NaturalVentilation,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,NaturalVentilation,NaturalVentilation,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,HVAC,HVAC,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,HVAC,HVAC,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,HVACTemplates,HVACTemplates,Site,READ_OK,07_runs/batch_20260505_apartment_c_sample/run_SAMPLE_1BR_S0/generated/db_schedule_table_dumps/Site__HVACTemplates.txt,Table read succeeded. Table saved for format review.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,HVACTemplates,HVACTemplates,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,HVAC Templates,HVAC Templates,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,HVAC Templates,HVAC Templates,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Systems,Systems,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,Systems,Systems,Building_1,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,SystemTemplates,SystemTemplates,Site,READ_FAIL,,GetTable returned empty.
+2026-05-06T10:05:55,discover_designbuilder_attributes,SAMPLE_1BR_S0,,,SystemTemplates,SystemTemplates,Building_1,READ_FAIL,,GetTable returned empty.

@@ -1,0 +1,10 @@
+﻿object_type,key_value,variable_or_option,frequency,required,idf_current_status,script_action,note
+Output:SQLite,,SimpleAndTabular,,yes,missing,add_if_missing,Required for after_simulation SQL reader.
+Output:Variable,*,Zone Mean Air Temperature,Hourly,yes,monthly/runperiod existing,add_hourly_if_missing,Temperature QA and comfort debug.
+Output:Variable,*,Zone Operative Temperature,Hourly,yes,monthly/runperiod existing,add_hourly_if_missing,Used for max operative temperature KPI.
+Output:Variable,*,Zone Ideal Loads Supply Air Total Cooling Rate,Hourly,no,monthly/runperiod existing,add_hourly_if_missing,Optional peak cooling rate KPI.
+Output:Meter,,Electricity:Facility,RunPeriod,yes,existing runperiod,ensure,Main annual electricity KPI.
+Output:Meter,,InteriorLights:Electricity,RunPeriod,yes,existing runperiod,ensure,Lighting energy KPI.
+Output:Meter,,InteriorEquipment:Electricity,RunPeriod,yes,existing runperiod,ensure,Equipment energy KPI.
+Output:VariableDictionary,,IDF,,no,not checked,add_if_discovery_run,Use only for discovery; can disable later.
+

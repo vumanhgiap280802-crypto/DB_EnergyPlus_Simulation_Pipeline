@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "idf_surface_inventory",
+  "type": "object",
+  "description": "Row schema for 05_models/model_Apartment_C/inventory/original/idf_surface_inventory.csv.",
+  "x_workspace_role": "idf_inventory_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "05_models/model_Apartment_C/inventory/original/idf_surface_inventory.csv"
+  ],
+  "properties": {
+    "surface_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `surface_name` from source data."
+    },
+    "surface_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `surface_type` from source data."
+    },
+    "construction_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `construction_name` from source data."
+    },
+    "zone_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `zone_name` from source data."
+    },
+    "outside_boundary_condition": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `outside_boundary_condition` from source data."
+    }
+  },
+  "required": [
+    "surface_name",
+    "surface_type",
+    "construction_name",
+    "zone_name",
+    "outside_boundary_condition"
+  ],
+  "additionalProperties": false
+}

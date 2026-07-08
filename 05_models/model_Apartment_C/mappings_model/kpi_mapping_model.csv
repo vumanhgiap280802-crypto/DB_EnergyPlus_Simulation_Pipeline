@@ -1,0 +1,9 @@
+model_id,dataset_id,kpi_name,source_file,source_type,key_value,variable_or_meter,frequency,aggregation,unit_in,unit_out,conversion,source_available,found_in_sqlite_dictionary,note
+model_Apartment_C,dataset_apartment_c_sample,electricity_facility_kwh,eplusout.sql,Meter,,Electricity:Facility,RunPeriod,sum,J,kWh,/3600000,yes,yes,Main energy KPI.
+model_Apartment_C,dataset_apartment_c_sample,lighting_kwh,eplusout.sql,Meter,,InteriorLights:Electricity,RunPeriod,sum,J,kWh,/3600000,yes,yes,Lighting end use.
+model_Apartment_C,dataset_apartment_c_sample,equipment_kwh,eplusout.sql,Meter,,InteriorEquipment:Electricity,RunPeriod,sum,J,kWh,/3600000,yes,yes,Equipment end use.
+model_Apartment_C,dataset_apartment_c_sample,eui_kwh_m2,calculated,KPI,,electricity_facility_kwh / idf_total_floor_area,Annual,divide,kWh and m²,kWh/m²,energy / 32.7638,calculated,,Use IDF total floor area for sample.
+model_Apartment_C,dataset_apartment_c_sample,max_operative_temp_c,eplusout.sql,Variable,*,Zone Operative Temperature,Hourly,max,C,C,none,yes,yes,Debug thermal output.
+model_Apartment_C,dataset_apartment_c_sample,max_cooling_rate_kw,eplusout.sql,Variable,*,Zone Ideal Loads Supply Air Total Cooling Rate,Hourly,max,W,kW,/1000,yes,yes,Optional; output requested hourly.
+model_Apartment_C,dataset_apartment_c_sample,fatal_count,eplusout.err,ErrorLog,,Fatal,n/a,count,count,count,none,yes,,Pass/fail validation.
+model_Apartment_C,dataset_apartment_c_sample,severe_count,eplusout.err,ErrorLog,,Severe,n/a,count,count,count,none,yes,,Review required if >0.

@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "load_object_mapping",
+  "type": "object",
+  "description": "Row schema for 05_models/model_Apartment_C/mappings_model/load_object_mapping.csv.",
+  "x_workspace_role": "model_mapping_csv_row",
+  "x_generated_at": "2026-05-05T17:08:20",
+  "x_source_files": [
+    "05_models/model_Apartment_C/mappings_model/load_object_mapping.csv"
+  ],
+  "properties": {
+    "model_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `model_id` from source data."
+    },
+    "dataset_id": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `dataset_id` from source data."
+    },
+    "load_variant": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `load_variant` from source data."
+    },
+    "zone_group": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `zone_group` from source data."
+    },
+    "idf_zone_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `idf_zone_name` from source data."
+    },
+    "load_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `load_type` from source data."
+    },
+    "apply_to_zone": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `apply_to_zone` from source data."
+    },
+    "target_object_type": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `target_object_type` from source data."
+    },
+    "target_object_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `target_object_name` from source data."
+    },
+    "target_schedule_name": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `target_schedule_name` from source data."
+    },
+    "source_value_field": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `source_value_field` from source data."
+    },
+    "target_value_field": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `target_value_field` from source data."
+    },
+    "target_value": {
+      "type": [
+        "number"
+      ],
+      "description": "Column `target_value` from source data."
+    },
+    "unit": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `unit` from source data."
+    },
+    "match_status": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `match_status` from source data."
+    },
+    "note": {
+      "type": [
+        "string"
+      ],
+      "description": "Column `note` from source data."
+    }
+  },
+  "required": [
+    "model_id",
+    "dataset_id",
+    "load_variant",
+    "zone_group",
+    "idf_zone_name",
+    "load_type",
+    "apply_to_zone",
+    "target_object_type",
+    "target_object_name",
+    "target_schedule_name",
+    "source_value_field",
+    "target_value_field",
+    "target_value",
+    "unit",
+    "match_status",
+    "note"
+  ],
+  "additionalProperties": false
+}

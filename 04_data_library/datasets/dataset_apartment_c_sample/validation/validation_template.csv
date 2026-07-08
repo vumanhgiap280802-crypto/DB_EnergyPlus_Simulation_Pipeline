@@ -1,0 +1,10 @@
+stage,check_id,check_description,expected_result,required,status,note
+pre_simulation,V001,All idf_zone_name in zone_mapping exists in IDF inventory,pass,yes,,
+pre_simulation,V002,Required People/Lights/OtherEquipment/Infiltration objects exist for every mapped zone,pass,yes,,
+pre_simulation,V003,Output:SQLite request exists in output_mapping,pass,yes,,
+pre_simulation,V004,Only one ready case exists for initial sample,pass,yes,,
+pre_simulation,V005,No 2BR/S1-S4 data included in sample workbook,pass,yes,,
+post_simulation,R001,eplusout.err exists,pass,yes,,
+post_simulation,R002,Fatal count = 0,pass,yes,,
+post_simulation,R003,eplusout.sql exists,pass,yes,,
+post_simulation,R004,KPI values are not null/NaN,pass,yes,,
